@@ -132,7 +132,7 @@
   <div id="loading-splash" class="fixed inset-0 z-50 flex flex-col items-center justify-center gap-3 bg-[var(--background)]">
     <div class="w-10 h-10 rounded-full border-2 border-[var(--border)] border-t-[var(--primary)] animate-spin"></div>
     <div class="font-display text-lg font-semibold text-[var(--foreground)]">Friedman · Belfer · Lawrence</div>
-    <div class="text-xs text-[var(--muted-foreground)]">Loading 339 relatives, 47 portraits &amp; 393 archive records…</div>
+    <div class="text-xs text-[var(--muted-foreground)]">Loading 351 relatives, 71 portraits &amp; 395 archive records…</div>
   </div>
 
   <!-- STICKY FULL-WIDTH APP SHELL HEADER -->
@@ -147,7 +147,7 @@
           Friedman · Belfer · Lawrence
         </div>
         <div id="header-sub" class="text-[11px] text-[var(--muted-foreground)] truncate hidden sm:block">
-          12 Generations (1645–2027) · 339 People · 47 Portraits
+          12 Generations (1645–2027) · 351 People · 71 Portraits
         </div>
       </div>
     </div>
@@ -161,10 +161,10 @@
         Heritage Map <span class="opacity-75 font-mono text-[11px]" id="nav-cnt-places">(44)</span>
       </button>
       <button class="tab-btn px-2.5 sm:px-3 py-1.5 rounded-lg text-xs font-semibold border border-transparent text-[var(--foreground)] hover:bg-[var(--accent)] whitespace-nowrap" data-tab="docs" data-active="false">
-        Originals <span class="opacity-75 font-mono text-[11px]" id="nav-cnt-docs">(12)</span>
+        Originals <span class="opacity-75 font-mono text-[11px]" id="nav-cnt-docs">(14)</span>
       </button>
       <button class="tab-btn px-2.5 sm:px-3 py-1.5 rounded-lg text-xs font-semibold border border-transparent text-[var(--foreground)] hover:bg-[var(--accent)] whitespace-nowrap" data-tab="records" data-active="false">
-        Records <span class="opacity-75 font-mono text-[11px]" id="nav-cnt-recs">(393)</span>
+        Records <span class="opacity-75 font-mono text-[11px]" id="nav-cnt-recs">(395)</span>
       </button>
       <button class="tab-btn px-2.5 sm:px-3 py-1.5 rounded-lg text-xs font-semibold border border-transparent text-[var(--foreground)] hover:bg-[var(--accent)] whitespace-nowrap" data-tab="timeline" data-active="false">
         Timeline
@@ -218,13 +218,13 @@
           Brett's Pedigree (56)
         </button>
         <button class="pill-btn tree-mode-btn px-2.5 py-1 rounded-lg text-xs font-medium border border-[var(--border)] bg-[var(--content)] text-[var(--foreground)] whitespace-nowrap" data-mode="cousins" data-active="false">
-          Friedman·Bloom·Grover Cousins (54)
+          Friedman·Bloom·Grover Cousins (56)
         </button>
         <button class="pill-btn tree-mode-btn px-2.5 py-1 rounded-lg text-xs font-medium border border-[var(--border)] bg-[var(--content)] text-[var(--foreground)] whitespace-nowrap" data-mode="belfer" data-active="false">
-          Esther Belfer Pedigree (22)
+          Esther Belfer Pedigree (24)
         </button>
         <button class="pill-btn tree-mode-btn px-2.5 py-1 rounded-lg text-xs font-medium border border-[var(--border)] bg-[var(--content)] text-[var(--foreground)] whitespace-nowrap" data-mode="belfer_clan" data-active="false">
-          Belfer·Skop·Pozdnyakov Clan (51)
+          Belfer·Skop·Pozdnyakov Clan (53)
         </button>
         <button class="pill-btn tree-mode-btn px-2.5 py-1 rounded-lg text-xs font-medium border border-[var(--border)] bg-[var(--content)] text-[var(--foreground)] whitespace-nowrap" data-mode="lawrence" data-active="false">
           Stephen Lawrence UK (77)
@@ -236,7 +236,7 @@
           Frank–Ames Clan (30)
         </button>
         <button class="pill-btn tree-mode-btn px-2.5 py-1 rounded-lg text-xs font-medium border border-[var(--border)] bg-[var(--content)] text-[var(--foreground)] whitespace-nowrap" data-mode="roster" data-active="false">
-          All 339 Roster
+          All 351 Roster
         </button>
       </div>
 
@@ -249,15 +249,15 @@
           <div id="search-results-pop" class="hidden absolute right-0 sm:left-0 mt-1 w-72 max-h-72 overflow-y-auto rounded-xl border border-[var(--border)] bg-[var(--card)] p-1 z-40 text-xs" style="box-shadow: var(--shadow-md);"></div>
         </div>
         <button id="btn-photos-only" class="pill-btn px-2.5 py-1 rounded-lg text-xs font-medium border border-[var(--border)] bg-[var(--content)] text-[var(--foreground)] whitespace-nowrap" data-active="false">
-          Photos (47)
+          Photos (71)
         </button>
         <select id="tree-branch-select" class="px-2 py-1 rounded-lg text-xs border border-[var(--border)] bg-[var(--content)] text-[var(--foreground)] focus:outline-none">
-          <option value="all">All 6 Lines (339)</option>
+          <option value="all">All 6 Lines (351)</option>
           <option value="friedman">Friedman</option>
           <option value="kornreich">Kornreich / Werner / Frank</option>
           <option value="bloom">Bloom / Schechter</option>
           <option value="grover">Grover / Schwartz / Glaser</option>
-          <option value="belfer">Belfer / Skop / Pozdnyakov (49)</option>
+          <option value="belfer">Belfer / Skop / Pozdnyakov (51)</option>
           <option value="lawrence">Lawrence / Collins / Kemp UK (184)</option>
         </select>
         <button id="btn-toggle-drawer" class="hidden lg:inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-xs font-medium border border-[var(--border)] bg-[var(--content)] hover:bg-[var(--accent)] text-[var(--foreground)] whitespace-nowrap">
@@ -295,7 +295,7 @@
         </div>
       </div>
 
-      <!-- Roster View (when "All 339 Roster" selected) -->
+      <!-- Roster View (when "All 351 Roster" selected) -->
       <div id="tree-roster-wrap" class="hidden flex-1 min-w-0 h-full overflow-y-auto p-4 sm:p-6 bg-[var(--background)] space-y-5"></div>
 
       <!-- Collapsible Right-Hand Person Inspector Drawer (Desktop) -->
@@ -851,7 +851,7 @@
         renderHorizontalPedigree(svg, LAYOUTS.COUSINS_POS, [
           "Next Gen (-1) · Kids & Babies", "Gen 0 · Brett, Michelle & Cousins", "Gen 1 · Parents, Aunts & Uncles", "Gen 2 · Grandparents & Sibs"
         ], [
-          ["P101","P001"],["P002","P201"],["P003","P004"],["P302","P303"],["P010","P011"],["P014","P019"],
+          ["P101","P001"],["P002","P201"],["P003","P004"],["P005","P339"],["P310","P338"],["P302","P303"],["P010","P011"],["P014","P019"],
           ["P007","P320"],["P012","P013"],["P016","P323"],["P330","P331"],["P335","P336"],["P017","P018"],["P092","P094"],["P036","P037"]
         ], {
           bandLabels: [
@@ -866,23 +866,23 @@
         renderHorizontalPedigree(svg, LAYOUTS.BELFER_POS, [
           "Next Gen (-1) · Baby Boy", "Gen 0 · Brett & Wife Esther", "Gen 1 · Parents & Half-Bro",
           "Gen 2 · All 4 Grandparents", "Gen 3 · 5 Great-Grandparents", "Gen 4 · 2x Great-Grandfather"
-        ], [["P001","P101"],["P134","P131"],["P131","P130"],["P104","P105"],["P106","P107"],["P140","P141"]], {
+        ], [["P001","P101"],["P135","P154"],["P134","P131"],["P131","P130"],["P104","P105"],["P106","P107"],["P140","P141"]], {
           dashedPairs: [["P130","P132"]],
-          footerNote: "Switch to 'Belfer·Skop·Pozdnyakov Clan (51)' to see all Joutovsky, Gandelman, Roitman & Losef cousins!"
+          footerNote: "Switch to 'Belfer·Skop·Pozdnyakov Clan (53)' to see all Joutovsky, Gandelman, Roitman & Losef cousins!"
         });
       } else if (m === "belfer_clan") {
         renderHorizontalPedigree(svg, LAYOUTS.BELFER_CLAN_POS, [
           "Next Gen (-1) · Kids", "Gen 0 · Cousins & Esther", "Gen 1 · Parents & 1st Cousins",
           "Gen 2 · Grandparents & Sibs", "Gen 3 · Great-Grandparents", "Gen 4 · Patriarch"
         ], [
-          ["P001","P101"],["P134","P131"],["P131","P130"],["P116","P117"],["P120","P121"],["P114","P115"],
+          ["P001","P101"],["P135","P154"],["P134","P131"],["P131","P130"],["P116","P117"],["P120","P121"],["P114","P115"],
           ["P111","P112"],["P106","P107"],["P142","P143"],["P146","P147"],["P151","P152"],["P140","P141"]
         ], {
           nw: 250, colStep: 284, dashedPairs: [["P130","P132"],["P124","P106"],["P124","P107"]],
           bandLabels: [
             { row: 0.35, text: "BAND 1 · BELFER & MELMAN–JOUTOVSKY (Chaim -> Eliyahu -> Leib Belfer + Ruhel Melman -> Alexei & Gennedy Joutovsky -> Dr. Mikhail, Leonid, Dr. Boris)" },
-            { row: 5.95, text: "BAND 2 · SKOP · LIFSHITZ · SENDERSKY · GANDELMAN · ROITMAN (Uri Skop & Leah Lifshitz -> Getzel, Leib, Chaya Sendersky -> Gandelmans + Raisa Roitman)" },
-            { row: 15.85, text: "BAND 3 · POZDNYAKOV · SHANIN · LOSEF (Naftul Pozdnyakov & Ruhel Shanin -> Fayina, Leib & Proskovia [Nadezhda], Yakov, Genya & Anatoliy Losef)" },
+            { row: 7.15, text: "BAND 2 · SKOP · LIFSHITZ · SENDERSKY · GANDELMAN · ROITMAN (Uri Skop & Leah Lifshitz -> Getzel, Leib, Chaya Sendersky -> Gandelmans + Raisa Roitman)" },
+            { row: 17.05, text: "BAND 3 · POZDNYAKOV · SHANIN · LOSEF (Naftul Pozdnyakov & Ruhel Shanin -> Fayina, Leib & Proskovia [Nadezhda], Yakov, Genya & Anatoliy Losef)" },
           ]
         });
       } else if (m === "lawrence") {
@@ -1437,7 +1437,7 @@
       const filters = [
         { id: "all", label: `All (${DATA.docs.length})` },
         { id: "friedman", label: "Friedman (2)" },
-        { id: "kornreich", label: "Kornreich & Frank (5)" },
+        { id: "kornreich", label: "Kornreich & Frank (7)" },
         { id: "bloom", label: "Bloom (1)" },
         { id: "grover", label: "Grover (2)" },
         { id: "lawrence", label: "Lawrence UK (2)" },
