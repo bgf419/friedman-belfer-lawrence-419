@@ -1,0 +1,1720 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex" />
+  <meta name="googlebot" content="noindex, nofollow" />
+  <title>Friedman · Belfer · Lawrence — Family Ancestry Archive</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* Warm Archival Linen Light Theme (Default) */
+    html[data-theme="light"] {
+      --background: #F8F4EC;
+      --card: #FFFFFF;
+      --content: #F3EDE2;
+      --accent: #EAE1D3;
+      --border: #DDD3C3;
+      --card-border: #E7DFD2;
+      --foreground: #1F1B16;
+      --muted-foreground: #665D52;
+      --placeholder: #8B8074;
+      --primary: #8C4A27;
+      --primary-foreground: #FFFFFF;
+      --success: #1F7A4D;
+      --warning: #B45309;
+      --error: #B91C1C;
+      --chart-1: #B45309; /* Kornreich amber */
+      --chart-2: #0F766E; /* Bloom teal */
+      --chart-3: #1D4ED8; /* Grover sapphire */
+      --chart-4: #991B1B; /* Friedman crimson */
+      --chart-5: #7E22CE; /* Belfer plum */
+      --chart-6: #15803D; /* Lawrence UK forest */
+      --shadow-sm: 0 1px 3px rgba(31,27,22,0.06);
+      --shadow-md: 0 8px 24px rgba(31,27,22,0.10);
+    }
+
+    /* Midnight Library Dark Theme */
+    html[data-theme="dark"] {
+      --background: #0F1218;
+      --card: #171B24;
+      --content: #12161E;
+      --accent: #222938;
+      --border: #2C3446;
+      --card-border: #232A38;
+      --foreground: #F4EFE6;
+      --muted-foreground: #9DA5B8;
+      --placeholder: #6F788C;
+      --primary: #E08A54;
+      --primary-foreground: #12161E;
+      --success: #34D399;
+      --warning: #F59E0B;
+      --error: #F87171;
+      --chart-1: #F59E0B;
+      --chart-2: #2DD4BF;
+      --chart-3: #60A5FA;
+      --chart-4: #F87171;
+      --chart-5: #C084FC;
+      --chart-6: #4ADE80;
+      --shadow-sm: 0 1px 3px rgba(0,0,0,0.35);
+      --shadow-md: 0 10px 30px rgba(0,0,0,0.5);
+    }
+
+    * { box-sizing: border-box; }
+    html, body {
+      height: 100%;
+      margin: 0;
+      padding: 0;
+      background: var(--background);
+      color: var(--foreground);
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    .font-display { font-family: "Fraunces", Georgia, serif; }
+    .font-mono { font-family: "JetBrains Mono", ui-monospace, monospace; }
+
+    .tab-btn, .pill-btn {
+      transition: background-color 140ms ease, color 140ms ease, border-color 140ms ease, transform 120ms ease;
+    }
+    .tab-btn[data-active="true"], .pill-btn[data-active="true"] {
+      background: var(--primary);
+      color: var(--primary-foreground);
+      border-color: var(--primary);
+    }
+    .svg-grab { cursor: grab; touch-action: pan-x pan-y; }
+    .svg-grab:active { cursor: grabbing; }
+    .node-card { cursor: pointer; transition: filter 140ms ease; }
+    .node-card:hover { filter: brightness(1.04); }
+    .pin-group { cursor: pointer; }
+    .pin-group:hover .pin-dot { transform: scale(1.18); }
+    .pin-dot { transform-box: fill-box; transform-origin: center; transition: transform 140ms ease; }
+    @keyframes pulseRing {
+      0% { transform: scale(0.95); opacity: 0.85; }
+      70% { transform: scale(1.8); opacity: 0; }
+      100% { transform: scale(1.8); opacity: 0; }
+    }
+    .pin-pulse { transform-box: fill-box; transform-origin: center; animation: pulseRing 2s ease-out infinite; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+    /* Subtle archival dot grid on full-screen tree canvas */
+    .canvas-grid {
+      background-color: var(--content);
+      background-image: radial-gradient(color-mix(in srgb, var(--muted-foreground) 22%, transparent) 1px, transparent 1px);
+      background-size: 22px 22px;
+    }
+
+    /* Fullscreen viewport sizing for Tree & Map workspaces */
+    .tree-workspace {
+      height: calc(100vh - 108px);
+      height: calc(100dvh - 108px);
+      min-height: 520px;
+    }
+    @media (max-width: 1023px) {
+      .tree-workspace {
+        height: calc(100dvh - 142px);
+        min-height: 440px;
+      }
+    }
+
+    /* Lightbox image zoom */
+    .lightbox-img { transition: transform 180ms ease; cursor: zoom-in; }
+    .lightbox-img.zoomed { transform: scale(2.05); cursor: zoom-out; transform-origin: center top; }
+  </style>
+</head>
+<body class="overflow-x-hidden">
+
+  <!-- LOADING SPLASH -->
+  <div id="loading-splash" class="fixed inset-0 z-50 flex flex-col items-center justify-center gap-3 bg-[var(--background)]">
+    <div class="w-10 h-10 rounded-full border-2 border-[var(--border)] border-t-[var(--primary)] animate-spin"></div>
+    <div class="font-display text-lg font-semibold text-[var(--foreground)]">Friedman · Belfer · Lawrence</div>
+    <div class="text-xs text-[var(--muted-foreground)]">Loading 339 relatives, 47 portraits &amp; 393 archive records…</div>
+  </div>
+
+  <!-- STICKY FULL-WIDTH APP SHELL HEADER -->
+  <header class="sticky top-0 z-30 h-14 border-b border-[var(--border)] bg-[var(--card)]/95 backdrop-blur px-3 sm:px-5 flex items-center justify-between gap-2 sm:gap-4" style="box-shadow: var(--shadow-sm);">
+    <!-- Brand -->
+    <div class="flex items-center gap-2.5 min-w-0 shrink-0">
+      <div class="w-8 h-8 rounded-lg flex items-center justify-center font-display font-bold text-sm shrink-0" style="background: var(--primary); color: var(--primary-foreground);">
+        F
+      </div>
+      <div class="min-w-0 leading-tight">
+        <div class="font-display font-bold text-sm sm:text-base tracking-tight text-[var(--foreground)] truncate">
+          Friedman · Belfer · Lawrence
+        </div>
+        <div id="header-sub" class="text-[11px] text-[var(--muted-foreground)] truncate hidden sm:block">
+          12 Generations (1645–2027) · 339 People · 47 Portraits
+        </div>
+      </div>
+    </div>
+
+    <!-- Primary Navigation Tabs -->
+    <nav class="flex items-center gap-1 overflow-x-auto no-scrollbar py-1" role="tablist" aria-label="Archive views">
+      <button class="tab-btn px-2.5 sm:px-3 py-1.5 rounded-lg text-xs font-semibold border border-transparent text-[var(--foreground)] hover:bg-[var(--accent)] whitespace-nowrap" data-tab="tree" data-active="true">
+        Family Tree
+      </button>
+      <button class="tab-btn px-2.5 sm:px-3 py-1.5 rounded-lg text-xs font-semibold border border-transparent text-[var(--foreground)] hover:bg-[var(--accent)] whitespace-nowrap" data-tab="map" data-active="false">
+        Heritage Map <span class="opacity-75 font-mono text-[11px]" id="nav-cnt-places">(44)</span>
+      </button>
+      <button class="tab-btn px-2.5 sm:px-3 py-1.5 rounded-lg text-xs font-semibold border border-transparent text-[var(--foreground)] hover:bg-[var(--accent)] whitespace-nowrap" data-tab="docs" data-active="false">
+        Originals <span class="opacity-75 font-mono text-[11px]" id="nav-cnt-docs">(12)</span>
+      </button>
+      <button class="tab-btn px-2.5 sm:px-3 py-1.5 rounded-lg text-xs font-semibold border border-transparent text-[var(--foreground)] hover:bg-[var(--accent)] whitespace-nowrap" data-tab="records" data-active="false">
+        Records <span class="opacity-75 font-mono text-[11px]" id="nav-cnt-recs">(393)</span>
+      </button>
+      <button class="tab-btn px-2.5 sm:px-3 py-1.5 rounded-lg text-xs font-semibold border border-transparent text-[var(--foreground)] hover:bg-[var(--accent)] whitespace-nowrap" data-tab="timeline" data-active="false">
+        Timeline
+      </button>
+      <button class="tab-btn px-2.5 sm:px-3 py-1.5 rounded-lg text-xs font-semibold border border-transparent text-[var(--foreground)] hover:bg-[var(--accent)] whitespace-nowrap" data-tab="gaps" data-active="false">
+        Story &amp; Audit
+      </button>
+    </nav>
+
+    <!-- Utilities -->
+    <div class="flex items-center gap-1.5 shrink-0">
+      <button id="btn-fullscreen" class="hidden sm:inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-xs font-medium border border-[var(--border)] bg-[var(--content)] hover:bg-[var(--accent)] text-[var(--foreground)]" title="Toggle Full Screen">
+        <span id="fs-icon">⛶</span><span class="hidden md:inline" id="fs-label">Full Screen</span>
+      </button>
+      <button id="btn-theme" class="px-2.5 py-1.5 rounded-lg text-xs font-medium border border-[var(--border)] bg-[var(--content)] hover:bg-[var(--accent)] text-[var(--foreground)]" title="Switch Light / Dark Theme">
+        <span id="theme-icon">🌙</span>
+      </button>
+      <div class="relative">
+        <button id="btn-exports-menu" class="px-2.5 py-1.5 rounded-lg text-xs font-medium border border-[var(--border)] bg-[var(--content)] hover:bg-[var(--accent)] text-[var(--foreground)]">
+          Export ▾
+        </button>
+        <div id="exports-dropdown" class="hidden absolute right-0 mt-1.5 w-52 rounded-xl border border-[var(--border)] bg-[var(--card)] p-1.5 space-y-1 z-40 text-xs" style="box-shadow: var(--shadow-md);">
+          <a href="assets/friedman_ancestry.ged" download="friedman_ancestry.ged" class="block w-full text-left px-3 py-2 rounded-lg hover:bg-[var(--accent)] text-[var(--foreground)] font-medium">
+            Download Family GEDCOM (.ged)
+          </a>
+          <button id="btn-export-csv" class="block w-full text-left px-3 py-2 rounded-lg hover:bg-[var(--accent)] text-[var(--foreground)] font-medium">
+            Download 393 Records (.csv)
+          </button>
+          <div class="border-t border-[var(--card-border)] my-1"></div>
+          <button id="btn-export-photos" class="block w-full text-left px-3 py-2 rounded-lg hover:bg-[var(--accent)] text-[var(--foreground)]">
+            Backup Custom Photos (.json)
+          </button>
+          <label class="block w-full text-left px-3 py-2 rounded-lg hover:bg-[var(--accent)] text-[var(--foreground)] cursor-pointer">
+            Restore Custom Photos (.json)
+            <input id="input-import-photos" type="file" accept="application/json" class="hidden" />
+          </label>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ====================================================================== -->
+  <!-- TAB 1: FULL-SCREEN INTERACTIVE FAMILY TREE                             -->
+  <!-- ====================================================================== -->
+  <section id="panel-tree" class="w-full flex flex-col">
+    <!-- Compact Control Ribbon -->
+    <div class="border-b border-[var(--border)] bg-[var(--card)] px-3 sm:px-5 py-2 flex flex-wrap items-center justify-between gap-2">
+      <!-- View Selector Pills -->
+      <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar max-w-full">
+        <button class="pill-btn tree-mode-btn px-2.5 py-1 rounded-lg text-xs font-medium border border-[var(--border)] bg-[var(--content)] text-[var(--foreground)] whitespace-nowrap" data-mode="pedigree" data-active="true">
+          Brett's Pedigree (56)
+        </button>
+        <button class="pill-btn tree-mode-btn px-2.5 py-1 rounded-lg text-xs font-medium border border-[var(--border)] bg-[var(--content)] text-[var(--foreground)] whitespace-nowrap" data-mode="cousins" data-active="false">
+          Friedman·Bloom·Grover Cousins (54)
+        </button>
+        <button class="pill-btn tree-mode-btn px-2.5 py-1 rounded-lg text-xs font-medium border border-[var(--border)] bg-[var(--content)] text-[var(--foreground)] whitespace-nowrap" data-mode="belfer" data-active="false">
+          Esther Belfer Pedigree (22)
+        </button>
+        <button class="pill-btn tree-mode-btn px-2.5 py-1 rounded-lg text-xs font-medium border border-[var(--border)] bg-[var(--content)] text-[var(--foreground)] whitespace-nowrap" data-mode="belfer_clan" data-active="false">
+          Belfer·Skop·Pozdnyakov Clan (51)
+        </button>
+        <button class="pill-btn tree-mode-btn px-2.5 py-1 rounded-lg text-xs font-medium border border-[var(--border)] bg-[var(--content)] text-[var(--foreground)] whitespace-nowrap" data-mode="lawrence" data-active="false">
+          Stephen Lawrence UK (77)
+        </button>
+        <button class="pill-btn tree-mode-btn px-2.5 py-1 rounded-lg text-xs font-medium border border-[var(--border)] bg-[var(--content)] text-[var(--foreground)] whitespace-nowrap" data-mode="lawrence_clan" data-active="false">
+          Lawrence &amp; Collins Clan (95)
+        </button>
+        <button class="pill-btn tree-mode-btn px-2.5 py-1 rounded-lg text-xs font-medium border border-[var(--border)] bg-[var(--content)] text-[var(--foreground)] whitespace-nowrap" data-mode="clan" data-active="false">
+          Frank–Ames Clan (30)
+        </button>
+        <button class="pill-btn tree-mode-btn px-2.5 py-1 rounded-lg text-xs font-medium border border-[var(--border)] bg-[var(--content)] text-[var(--foreground)] whitespace-nowrap" data-mode="roster" data-active="false">
+          All 339 Roster
+        </button>
+      </div>
+
+      <!-- Search + Quick Filters + Inspector Toggle -->
+      <div class="flex items-center gap-2 flex-wrap sm:flex-nowrap ml-auto">
+        <div class="relative">
+          <input id="tree-search" type="search" autocomplete="off"
+            placeholder="Find anyone (e.g. Colin, Ingrid, Murray, Bayliss)…"
+            class="w-48 sm:w-60 px-3 py-1 rounded-lg text-xs bg-[var(--content)] border border-[var(--border)] text-[var(--foreground)] placeholder:text-[var(--placeholder)] focus:outline-none focus:border-[var(--primary)]" />
+          <div id="search-results-pop" class="hidden absolute right-0 sm:left-0 mt-1 w-72 max-h-72 overflow-y-auto rounded-xl border border-[var(--border)] bg-[var(--card)] p-1 z-40 text-xs" style="box-shadow: var(--shadow-md);"></div>
+        </div>
+        <button id="btn-photos-only" class="pill-btn px-2.5 py-1 rounded-lg text-xs font-medium border border-[var(--border)] bg-[var(--content)] text-[var(--foreground)] whitespace-nowrap" data-active="false">
+          Photos (47)
+        </button>
+        <select id="tree-branch-select" class="px-2 py-1 rounded-lg text-xs border border-[var(--border)] bg-[var(--content)] text-[var(--foreground)] focus:outline-none">
+          <option value="all">All 6 Lines (339)</option>
+          <option value="friedman">Friedman</option>
+          <option value="kornreich">Kornreich / Werner / Frank</option>
+          <option value="bloom">Bloom / Schechter</option>
+          <option value="grover">Grover / Schwartz / Glaser</option>
+          <option value="belfer">Belfer / Skop / Pozdnyakov (49)</option>
+          <option value="lawrence">Lawrence / Collins / Kemp UK (184)</option>
+        </select>
+        <button id="btn-toggle-drawer" class="hidden lg:inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-xs font-medium border border-[var(--border)] bg-[var(--content)] hover:bg-[var(--accent)] text-[var(--foreground)] whitespace-nowrap">
+          Hide Panel ⇥
+        </button>
+      </div>
+    </div>
+
+    <!-- Edge-to-Edge Canvas + Collapsible Desktop Inspector -->
+    <div id="tree-workspace-grid" class="tree-workspace w-full flex min-w-0 relative">
+      <!-- Main SVG Canvas Area -->
+      <div id="tree-svg-wrap" class="flex-1 min-w-0 h-full relative canvas-grid overflow-hidden">
+        <div id="tree-viewport" class="w-full h-full overflow-auto svg-grab">
+          <svg id="tree-svg" class="block"></svg>
+        </div>
+
+        <!-- Floating Legend Pill (Top-Left) -->
+        <div class="hidden md:flex items-center gap-3 absolute top-3 left-3 px-3 py-1.5 rounded-full border border-[var(--border)] bg-[var(--card)]/92 backdrop-blur text-[11px] text-[var(--muted-foreground)] pointer-events-none" style="box-shadow: var(--shadow-sm);">
+          <span class="inline-flex items-center gap-1"><span class="w-2 h-2 rounded-full" style="background: var(--chart-4);"></span>Friedman</span>
+          <span class="inline-flex items-center gap-1"><span class="w-2 h-2 rounded-full" style="background: var(--chart-1);"></span>Kornreich/Frank</span>
+          <span class="inline-flex items-center gap-1"><span class="w-2 h-2 rounded-full" style="background: var(--chart-2);"></span>Bloom</span>
+          <span class="inline-flex items-center gap-1"><span class="w-2 h-2 rounded-full" style="background: var(--chart-3);"></span>Grover/Schwartz</span>
+          <span class="inline-flex items-center gap-1"><span class="w-2 h-2 rounded-full" style="background: var(--chart-5);"></span>Belfer/Skop</span>
+          <span class="inline-flex items-center gap-1"><span class="w-2 h-2 rounded-full" style="background: var(--chart-6);"></span>Lawrence UK</span>
+        </div>
+
+        <!-- Floating Zoom & Pan Toolbar (Bottom-Left) -->
+        <div id="tree-zoom-controls" class="absolute bottom-4 left-4 flex items-center gap-1 px-2 py-1.5 rounded-xl border border-[var(--border)] bg-[var(--card)]/95 backdrop-blur text-xs" style="box-shadow: var(--shadow-md);">
+          <button id="zoom-out" class="w-7 h-7 rounded-lg hover:bg-[var(--accent)] font-bold text-sm text-[var(--foreground)]" title="Zoom out">−</button>
+          <span id="zoom-label" class="font-mono tabular-nums text-[var(--muted-foreground)] w-11 text-center">80%</span>
+          <button id="zoom-in" class="w-7 h-7 rounded-lg hover:bg-[var(--accent)] font-bold text-sm text-[var(--foreground)]" title="Zoom in">+</button>
+          <div class="w-px h-4 bg-[var(--border)] mx-0.5"></div>
+          <button id="zoom-fit" class="px-2 py-1 rounded-lg hover:bg-[var(--accent)] font-medium text-[var(--foreground)]" title="Fit entire tree to screen">Fit</button>
+          <button id="zoom-center" class="px-2 py-1 rounded-lg hover:bg-[var(--accent)] font-medium text-[var(--foreground)] hidden sm:inline" title="Center on selected person">Center</button>
+        </div>
+
+        <!-- Floating Hint (Bottom-Right) -->
+        <div class="hidden xl:block absolute bottom-4 right-4 px-3 py-1.5 rounded-full border border-[var(--border)] bg-[var(--card)]/90 backdrop-blur text-[11px] text-[var(--muted-foreground)] pointer-events-none">
+          Drag to pan · Pinch / Ctrl+Scroll to zoom · Click any card for bio &amp; records
+        </div>
+      </div>
+
+      <!-- Roster View (when "All 339 Roster" selected) -->
+      <div id="tree-roster-wrap" class="hidden flex-1 min-w-0 h-full overflow-y-auto p-4 sm:p-6 bg-[var(--background)] space-y-5"></div>
+
+      <!-- Collapsible Right-Hand Person Inspector Drawer (Desktop) -->
+      <aside id="person-detail-desktop" class="hidden lg:block w-[380px] shrink-0 h-full overflow-y-auto border-l border-[var(--border)] bg-[var(--card)] p-4 sm:p-5 space-y-4"></aside>
+    </div>
+  </section>
+
+  <!-- ====================================================================== -->
+  <!-- TAB 2: FULL-SCREEN INTERACTIVE HERITAGE MAP (44 PLACES)                -->
+  <!-- ====================================================================== -->
+  <section id="panel-map" class="hidden w-full max-w-[1680px] mx-auto p-3 sm:p-5 space-y-4">
+    <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-3 sm:p-4 space-y-3" style="box-shadow: var(--shadow-sm);">
+      <div class="flex flex-wrap items-center justify-between gap-2.5">
+        <div id="map-region-tabs" class="flex flex-wrap items-center gap-1.5 text-xs">
+          <button class="pill-btn map-region-btn px-3 py-1.5 rounded-lg font-medium border border-[var(--border)] bg-[var(--content)]" data-region="overview" data-active="true">
+            Transatlantic Trail (44)
+          </button>
+          <button class="pill-btn map-region-btn px-3 py-1.5 rounded-lg font-medium border border-[var(--border)] bg-[var(--content)]" data-region="nynj" data-active="false">
+            NYC, Long Island &amp; NJ
+          </button>
+          <button class="pill-btn map-region-btn px-3 py-1.5 rounded-lg font-medium border border-[var(--border)] bg-[var(--content)]" data-region="pa" data-active="false">
+            Scranton &amp; PA
+          </button>
+          <button class="pill-btn map-region-btn px-3 py-1.5 rounded-lg font-medium border border-[var(--border)] bg-[var(--content)]" data-region="uk" data-active="false">
+            England — Kent, Solihull &amp; Norfolk (9)
+          </button>
+          <button class="pill-btn map-region-btn px-3 py-1.5 rounded-lg font-medium border border-[var(--border)] bg-[var(--content)]" data-region="europe" data-active="false">
+            Eastern Europe &amp; Russia
+          </button>
+        </div>
+        <div id="map-branch-filters" class="flex flex-wrap items-center gap-1.5 text-xs"></div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-[1.45fr_1fr] gap-4 items-start">
+        <div class="space-y-3 min-w-0">
+          <div class="rounded-xl border border-[var(--card-border)] bg-[var(--content)] overflow-hidden">
+            <div class="px-3.5 py-2 border-b border-[var(--card-border)] flex items-center justify-between gap-2 text-xs">
+              <span id="map-caption" class="font-medium text-[var(--foreground)]"></span>
+              <span class="text-[var(--muted-foreground)] shrink-0">Click any pin</span>
+            </div>
+            <div class="p-2">
+              <svg id="heritage-map-svg" viewBox="0 0 760 440" class="w-full h-auto block"></svg>
+            </div>
+          </div>
+          <div id="place-detail-card" class="rounded-xl border border-[var(--card-border)] bg-[var(--content)] p-4 space-y-2.5"></div>
+        </div>
+        <div class="space-y-2 min-w-0">
+          <div class="flex items-center justify-between text-xs text-[var(--muted-foreground)] px-1">
+            <span id="places-count-label">Showing 44 visitable places</span>
+            <span>All pins include Google Maps links</span>
+          </div>
+          <div id="places-list" class="space-y-2 max-h-[680px] overflow-y-auto pr-1"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================================================================== -->
+  <!-- TAB 3: ORIGINAL DOCUMENTS & HISTORIC PHOTOS (12 VERIFIED SCANS)        -->
+  <!-- ====================================================================== -->
+  <section id="panel-docs" class="hidden w-full max-w-[1520px] mx-auto p-3 sm:p-5 space-y-4">
+    <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-4 sm:p-5 space-y-4" style="box-shadow: var(--shadow-sm);">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-3">
+        <div class="space-y-1">
+          <h2 class="font-display text-xl sm:text-2xl font-bold text-[var(--foreground)]">Original Historic Documents &amp; Family Photographs</h2>
+          <p class="text-xs sm:text-sm text-[var(--muted-foreground)] max-w-3xl">
+            Click any scan to open a <strong>full-screen zoomable viewer</strong> — read the original 1950 U.S. Federal Census handwriting for all four of Brett's grandparent lines, Murray's signed 1946 WWII Draft Card, and historic Kent photographs of <em>R. Lawrence &amp; Sons</em> and <em>Matterdale</em>.
+          </p>
+        </div>
+        <div id="docs-branch-filters" class="flex flex-wrap items-center gap-1.5 text-xs"></div>
+      </div>
+      <div id="docs-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+    </div>
+  </section>
+
+  <!-- ====================================================================== -->
+  <!-- TAB 4: RECORD VAULT (393 AUDITED RECORDS)                              -->
+  <!-- ====================================================================== -->
+  <section id="panel-records" class="hidden w-full max-w-[1520px] mx-auto p-3 sm:p-5 space-y-4">
+    <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-4 sm:p-5 space-y-3" style="box-shadow: var(--shadow-sm);">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2.5">
+        <div class="flex flex-wrap items-center gap-2 flex-1 min-w-0">
+          <input id="rec-search" type="search" placeholder="Search 393 records (person, Barming, Matterdale, Kindertransport, Joutovsky, Eastern Pkwy)…"
+            class="w-full sm:w-96 px-3.5 py-2 rounded-lg text-xs bg-[var(--content)] border border-[var(--border)] text-[var(--foreground)] placeholder:text-[var(--placeholder)] focus:outline-none focus:border-[var(--primary)]" />
+          <select id="rec-archive-select" class="px-3 py-2 rounded-lg text-xs bg-[var(--content)] border border-[var(--border)] text-[var(--foreground)]">
+            <option value="all">All Archives</option>
+          </select>
+        </div>
+        <div class="flex items-center gap-2 text-xs">
+          <button id="btn-export-filtered" class="px-3 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--content)] hover:bg-[var(--accent)] font-medium text-[var(--foreground)]">
+            Export Filtered CSV
+          </button>
+        </div>
+      </div>
+      <div class="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-[var(--card-border)] text-xs">
+        <div id="rec-tier-filters" class="flex flex-wrap items-center gap-1.5"></div>
+        <div id="rec-branch-filters" class="flex flex-wrap items-center gap-1.5"></div>
+      </div>
+      <div id="rec-count-banner" class="text-xs text-[var(--muted-foreground)] font-medium"></div>
+      <div id="records-list" class="grid grid-cols-1 md:grid-cols-2 gap-2.5"></div>
+      <div class="flex justify-center gap-2 pt-2">
+        <button id="rec-load-more" class="hidden px-4 py-2 rounded-lg text-xs font-medium border border-[var(--border)] bg-[var(--content)] hover:bg-[var(--accent)]">Load More</button>
+        <button id="rec-load-all" class="hidden px-4 py-2 rounded-lg text-xs font-medium border border-[var(--border)] bg-[var(--content)] hover:bg-[var(--accent)]">Show All Matching</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================================================================== -->
+  <!-- TAB 5: TIMELINE (1645–2027)                                            -->
+  <!-- ====================================================================== -->
+  <section id="panel-timeline" class="hidden w-full max-w-4xl mx-auto p-3 sm:p-5 space-y-4">
+    <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-4 sm:p-6 space-y-4" style="box-shadow: var(--shadow-sm);">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3">
+        <div>
+          <h2 class="font-display text-xl sm:text-2xl font-bold text-[var(--foreground)]">Four Centuries of Family History (1645–2027)</h2>
+          <p class="text-xs sm:text-sm text-[var(--muted-foreground)]">From Worcestershire &amp; Kent parishes and Galician shtetls to Brooklyn, Scranton, Chernivtsi, and the next generation in 2026–2027.</p>
+        </div>
+      </div>
+      <div id="timeline-branch-filters" class="flex flex-wrap items-center gap-1.5 text-xs"></div>
+      <div id="timeline-list" class="relative pl-6 sm:pl-8 space-y-3 border-l-2 border-[var(--border)] ml-2"></div>
+    </div>
+  </section>
+
+  <!-- ====================================================================== -->
+  <!-- TAB 6: STORY, SCORECARD & CROSS-TREE AUDIT                             -->
+  <!-- ====================================================================== -->
+  <section id="panel-gaps" class="hidden w-full max-w-6xl mx-auto p-3 sm:p-5 space-y-5">
+    <!-- Hero KPI Banner -->
+    <div id="story-kpis" class="grid grid-cols-2 lg:grid-cols-4 gap-3"></div>
+
+    <!-- 6-Line Scorecard -->
+    <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-4 sm:p-6 space-y-3" style="box-shadow: var(--shadow-sm);">
+      <h2 class="font-display text-xl font-bold text-[var(--foreground)]">All Six Unified Family Lines — Complete Summary</h2>
+      <div id="scorecard-grid" class="grid grid-cols-1 md:grid-cols-2 gap-3"></div>
+    </div>
+
+    <!-- 10 Cross-Tree Forensic Audits -->
+    <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-4 sm:p-6 space-y-3" style="box-shadow: var(--shadow-sm);">
+      <div class="space-y-1">
+        <h2 class="font-display text-xl font-bold text-[var(--foreground)]">Cross-Tree Forensic Audit (All 3 Ancestry Trees)</h2>
+        <p class="text-xs sm:text-sm text-[var(--muted-foreground)]">Duplicates and chronology conflicts caught across Michelle's, Barbara's, and Peter's Ancestry trees — already cleaned in this archive.</p>
+      </div>
+      <div id="audits-list" class="space-y-2.5"></div>
+    </div>
+
+    <!-- Open Leads -->
+    <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-4 sm:p-6 space-y-3" style="box-shadow: var(--shadow-sm);">
+      <h2 class="font-display text-xl font-bold text-[var(--foreground)]">Open Research Leads &amp; Next Steps</h2>
+      <div id="gaps-list" class="space-y-2.5"></div>
+    </div>
+  </section>
+
+  <!-- MOBILE PERSON DETAIL BOTTOM SHEET -->
+  <div id="person-modal" class="hidden fixed inset-0 z-50 bg-black/50 backdrop-blur-xs flex items-end lg:hidden">
+    <div class="w-full max-h-[84vh] overflow-y-auto rounded-t-2xl bg-[var(--card)] border-t border-[var(--border)] p-4 pb-8 space-y-3" style="box-shadow: var(--shadow-md);">
+      <div class="flex items-center justify-between">
+        <span class="text-xs font-semibold uppercase tracking-wider text-[var(--muted-foreground)]">Person Profile</span>
+        <button id="close-person-modal" class="px-3 py-1 rounded-lg text-xs font-semibold border border-[var(--border)] bg-[var(--content)]">Close ✕</button>
+      </div>
+      <div id="person-detail-mobile"></div>
+    </div>
+  </div>
+
+  <!-- FULL-SCREEN DOCUMENT LIGHTBOX -->
+  <div id="doc-lightbox" class="hidden fixed inset-0 z-50 bg-black/90 backdrop-blur-sm flex flex-col">
+    <div class="flex items-center justify-between gap-3 px-4 py-3 border-b border-white/15 text-[#F4EFE6]">
+      <div class="min-w-0">
+        <div id="lb-title" class="font-display font-bold text-sm sm:text-base truncate"></div>
+        <div id="lb-citation" class="text-xs opacity-75 truncate"></div>
+      </div>
+      <div class="flex items-center gap-2 shrink-0 text-xs">
+        <button id="lb-zoom" class="px-3 py-1.5 rounded-lg bg-white/10 hover:bg-white/20 font-medium">Zoom 2×</button>
+        <button id="lb-prev" class="px-2.5 py-1.5 rounded-lg bg-white/10 hover:bg-white/20 font-bold">←</button>
+        <button id="lb-next" class="px-2.5 py-1.5 rounded-lg bg-white/10 hover:bg-white/20 font-bold">→</button>
+        <button id="lb-close" class="px-3 py-1.5 rounded-lg bg-white/15 hover:bg-white/25 font-semibold">Close ✕</button>
+      </div>
+    </div>
+    <div id="lb-stage" class="flex-1 overflow-auto flex items-start justify-center p-4">
+      <img id="lb-img" src="" alt="" class="lightbox-img max-w-full max-h-full rounded-lg shadow-2xl" />
+    </div>
+    <div id="lb-caption" class="px-4 py-2.5 text-center text-xs sm:text-sm text-[#E5DFD3] bg-black/60 border-t border-white/10"></div>
+  </div>
+
+  <script>
+    // =========================================================================
+    // THEME & FULLSCREEN HELPERS
+    // =========================================================================
+    (function initTheme() {
+      const saved = localStorage.getItem("fbl_theme");
+      const theme = saved || (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+      document.documentElement.setAttribute("data-theme", theme);
+      document.getElementById("theme-icon").textContent = theme === "dark" ? "☀️" : "🌙";
+    })();
+
+    document.getElementById("btn-theme").addEventListener("click", () => {
+      const cur = document.documentElement.getAttribute("data-theme");
+      const nxt = cur === "dark" ? "light" : "dark";
+      document.documentElement.setAttribute("data-theme", nxt);
+      localStorage.setItem("fbl_theme", nxt);
+      document.getElementById("theme-icon").textContent = nxt === "dark" ? "☀️" : "🌙";
+    });
+
+    document.getElementById("btn-fullscreen").addEventListener("click", () => {
+      if (!document.fullscreenElement) {
+        document.documentElement.requestFullscreen?.().catch(() => {});
+      } else {
+        document.exitFullscreen?.().catch(() => {});
+      }
+    });
+    document.addEventListener("fullscreenchange", () => {
+      const isFs = !!document.fullscreenElement;
+      document.getElementById("fs-label").textContent = isFs ? "Exit Full" : "Full Screen";
+    });
+
+    // Exports menu dropdown
+    const expBtn = document.getElementById("btn-exports-menu");
+    const expDrop = document.getElementById("exports-dropdown");
+    expBtn.addEventListener("click", e => { e.stopPropagation(); expDrop.classList.toggle("hidden"); });
+    document.addEventListener("click", () => expDrop.classList.add("hidden"));
+
+    // =========================================================================
+    // GLOBAL DATA & STATE
+    // =========================================================================
+    let DATA = null;
+    let LAYOUTS = null;
+    let peopleById = {};
+
+    const BRANCH_META = {
+      self:      { label: "Self & Next Gen",                          short: "Self / Next Gen", color: "var(--primary)" },
+      friedman:  { label: "Friedman (Murray · Isidore & Beatrice)",   short: "Friedman",        color: "var(--chart-4)" },
+      kornreich: { label: "Kornreich · Werner · Ames · Frank",        short: "Kornreich/Frank", color: "var(--chart-1)" },
+      bloom:     { label: "Bloom · Broder · Schechter",               short: "Bloom/Schechter", color: "var(--chart-2)" },
+      grover:    { label: "Grover · Cohen · Schwartz · Glaser",       short: "Grover/Schwartz", color: "var(--chart-3)" },
+      belfer:    { label: "Belfer · Melman · Skop · Pozdnyakov",      short: "Belfer / Skop",   color: "var(--chart-5)" },
+      lawrence:  { label: "Lawrence · Collins · Bayliss · Kemp (UK)", short: "Lawrence UK",     color: "var(--chart-6)" },
+    };
+
+    const PHOTO_STORAGE_KEY = "friedman_ancestry_custom_photos_v5";
+    let customPhotos = {};
+    try { customPhotos = JSON.parse(localStorage.getItem(PHOTO_STORAGE_KEY) || "{}"); } catch (_) { customPhotos = {}; }
+    function saveCustomPhotos() { try { localStorage.setItem(PHOTO_STORAGE_KEY, JSON.stringify(customPhotos)); } catch (_) {} }
+    function getPhoto(p) { return (p && (customPhotos[p.id] || p.photo)) || ""; }
+    function getPhotoCaption(p) { return !p ? "" : (customPhotos[p.id] ? "Custom family photo (saved in your browser)" : (p.photo_caption || "")); }
+    function countAllPhotos() { return DATA ? DATA.people.filter(p => !!getPhoto(p)).length : 0; }
+    function getInitials(p) {
+      const clean = (p.name || "?").replace(/\(.*?\)/g, "").replace(/['"“”]/g, "").trim();
+      const parts = clean.split(/\s+/).filter(Boolean);
+      if (parts.length === 1) return parts[0].slice(0, 2).toUpperCase();
+      return (parts[0][0] + parts[parts.length - 1][0]).toUpperCase();
+    }
+    function resizePhotoFile(file, cb) {
+      const reader = new FileReader();
+      reader.onload = () => {
+        const img = new Image();
+        img.onload = () => {
+          const size = 200;
+          const canvas = document.createElement("canvas");
+          canvas.width = size; canvas.height = size;
+          const ctx = canvas.getContext("2d");
+          const side = Math.min(img.width, img.height);
+          const sx = (img.width - side) / 2;
+          const sy = Math.max(0, (img.height - side) * 0.25);
+          ctx.drawImage(img, sx, sy, side, side, 0, 0, size, size);
+          cb(canvas.toDataURL("image/jpeg", 0.85));
+        };
+        img.src = reader.result;
+      };
+      reader.readAsDataURL(file);
+    }
+
+    const state = {
+      activeTab: "tree",
+      treeMode: "pedigree",
+      treeBranch: "all",
+      treePhotosOnly: false,
+      treeSearch: "",
+      selectedPersonId: "P001",
+      drawerOpen: true,
+      zoom: 0.82,
+      mapRegion: "overview",
+      mapBranch: "all",
+      selectedPlaceId: "PL41",
+      docsBranch: "all",
+      lightboxIdx: -1,
+      recTier: "all",
+      recBranch: "all",
+      recArchive: "all",
+      recSearch: "",
+      recLimit: 40,
+      timelineBranch: "all",
+    };
+
+    const esc = s => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+    const trunc = (str, n) => !str ? "" : (str.length > n ? str.slice(0, n - 1) + "…" : str);
+    const branchColor = b => (BRANCH_META[b] || BRANCH_META.self).color;
+    const isSecondaryStatus = s => ["GEDCOM Cited", "Family Chronicle", "Research Lead", "Ancestry Member Tree (Parish Era)"].includes(s);
+    const genLabelShort = g => g === -1 ? "Next Gen (-1)" : `Gen ${g}`;
+    function shortDates(p) {
+      const b = (p.birth_date || "").replace(/\(.*?\)/g, "").trim();
+      if (b.startsWith("Due ")) return b.replace("2027-02-05", "Feb 5, 2027").replace("~2027-02", "~Feb 2027");
+      const d = (p.death_date || "").replace(/\(.*?\)/g, "").trim();
+      const by = (b.match(/\d{4}/) || [""])[0] || b.slice(0, 12);
+      const dy = (d.match(/\d{4}/) || [""])[0] || (d === "Deceased" ? "Dec." : d.slice(0, 10));
+      if (by && dy) return `${by} – ${dy}`;
+      if (by) return `b. ${by}`;
+      if (dy) return `d. ${dy}`;
+      return p.living ? "Living" : "Dates open";
+    }
+    function branchBadgeHtml(b) {
+      const m = BRANCH_META[b] || BRANCH_META.self;
+      return `<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[11px] font-semibold" style="background: color-mix(in srgb, ${m.color} 15%, transparent); color:${m.color}; border: 1px solid color-mix(in srgb, ${m.color} 32%, transparent);">${esc(m.short)}</span>`;
+    }
+    function statusBadgeHtml(s) {
+      const ok = ["Direct Verified", "Ancestry Tree Verified", "Family Verified", "Primary Verified"].includes(s);
+      const col = ok ? "var(--success)" : "var(--warning)";
+      return `<span class="inline-flex items-center px-2 py-0.5 rounded-full text-[11px] font-medium" style="background: color-mix(in srgb, ${col} 14%, transparent); color:${col};">${esc(s || "Documented")}</span>`;
+    }
+
+    // =========================================================================
+    // TAB & VIEW SWITCHING
+    // =========================================================================
+    function switchTab(tab) {
+      state.activeTab = tab;
+      document.querySelectorAll(".tab-btn").forEach(b => b.dataset.active = (b.dataset.tab === tab) ? "true" : "false");
+      ["tree", "map", "docs", "records", "timeline", "gaps"].forEach(t => {
+        const el = document.getElementById(`panel-${t}`);
+        if (el) el.classList.toggle("hidden", t !== tab);
+      });
+      if (tab === "map") renderMapAndPlaces();
+      if (tab === "docs") renderDocs();
+      if (tab === "records") renderRecords();
+      if (tab === "timeline") renderTimeline();
+      if (tab === "gaps") renderGaps();
+    }
+
+    function switchTreeMode(mode) {
+      state.treeMode = mode;
+      document.querySelectorAll(".tree-mode-btn").forEach(b => b.dataset.active = (b.dataset.mode === mode) ? "true" : "false");
+      state.zoom = (mode === "belfer_clan" || mode === "cousins" || mode === "lawrence_clan" || mode === "lawrence") ? 0.76 : 0.86;
+      renderTree();
+      const vp = document.getElementById("tree-viewport");
+      if (vp) { vp.scrollLeft = 0; vp.scrollTop = 0; }
+    }
+
+    function activePosMap() {
+      if (!LAYOUTS) return {};
+      const m = state.treeMode;
+      if (m === "pedigree") return LAYOUTS.PEDIGREE_POS;
+      if (m === "cousins") return LAYOUTS.COUSINS_POS;
+      if (m === "belfer") return LAYOUTS.BELFER_POS;
+      if (m === "belfer_clan") return LAYOUTS.BELFER_CLAN_POS;
+      if (m === "lawrence") return LAYOUTS.LAWRENCE_POS;
+      if (m === "lawrence_clan") return LAYOUTS.LAWRENCE_CLAN_POS;
+      if (m === "clan") return LAYOUTS.CLAN_POS;
+      return {};
+    }
+
+    function personMatchesFilter(p) {
+      if (state.treeBranch !== "all" && p.branch !== state.treeBranch && p.branch !== "self") return false;
+      if (state.treePhotosOnly && !getPhoto(p)) return false;
+      if (state.treeSearch) {
+        const q = state.treeSearch.toLowerCase();
+        const hay = `${p.name} ${p.birth_place} ${p.death_place} ${p.occupation} ${p.bio}`.toLowerCase();
+        if (!hay.includes(q)) return false;
+      }
+      return true;
+    }
+
+    // =========================================================================
+    // TAB 1: FULL-SCREEN SVG TREE RENDERER
+    // =========================================================================
+    let lastRenderedCoords = {};
+
+    function buildSvgNode(p, x, y, nw, nh) {
+      const col = branchColor(p.branch);
+      const sel = state.selectedPersonId === p.id;
+      const match = personMatchesFilter(p);
+      const op = match ? 1 : 0.22;
+      const dash = isSecondaryStatus(p.status) ? `stroke-dasharray="5 3"` : "";
+      const photo = getPhoto(p);
+      const cx = x + 33, cy = y + nh / 2, r = 21;
+      const avatar = photo
+        ? `<image href="${photo}" x="${cx - r}" y="${cy - r}" width="${r*2}" height="${r*2}" preserveAspectRatio="xMidYMid slice" clip-path="url(#av-${p.id})"/><circle cx="${cx}" cy="${cy}" r="${r}" fill="none" stroke="${col}" stroke-width="2"/>`
+        : `<circle cx="${cx}" cy="${cy}" r="${r}" fill="color-mix(in srgb, ${col} 16%, var(--card))" stroke="${col}" stroke-width="1.8"/><text x="${cx}" y="${cy + 4.5}" text-anchor="middle" font-size="12" font-weight="700" fill="${col}">${esc(getInitials(p))}</text>`;
+      const sub = p.occupation ? trunc(p.occupation, 26) : trunc(p.birth_place || p.death_place || BRANCH_META[p.branch]?.short || "", 26);
+      return `
+        <g class="node-card" data-person-id="${p.id}" opacity="${op}">
+          <rect x="${x}" y="${y}" width="${nw}" height="${nh}" rx="11" fill="var(--card)"
+            stroke="${sel ? "var(--primary)" : "var(--border)"}" stroke-width="${sel ? 2.6 : 1.2}" ${dash} />
+          <rect x="${x}" y="${y}" width="5" height="${nh}" rx="2.5" fill="${col}"/>
+          ${avatar}
+          <text x="${x + 63}" y="${y + 24}" font-size="13" font-weight="700" fill="var(--foreground)">${esc(trunc(p.name, 22))}</text>
+          <text x="${x + 63}" y="${y + 43}" font-size="12" font-family="JetBrains Mono, monospace" fill="var(--muted-foreground)">${esc(shortDates(p))}</text>
+          <text x="${x + 63}" y="${y + 61}" font-size="12" fill="var(--muted-foreground)">${esc(sub)}</text>
+        </g>
+      `;
+    }
+
+    function renderHorizontalPedigree(svg, posMap, genHeaders, spousePairs, opts = {}) {
+      const NW = opts.nw || 252, NH = opts.nh || 76, COL_STEP = opts.colStep || 286, ROW_STEP = opts.rowStep || 88;
+      const PAD_X = 32, PAD_Y = 64;
+      const maxCol = Math.max(...Object.values(posMap).map(v => v.col));
+      const maxRow = Math.max(...Object.values(posMap).map(v => v.row));
+      const width = PAD_X * 2 + maxCol * COL_STEP + NW;
+      const height = PAD_Y + (maxRow + 1.45) * ROW_STEP + (opts.extraBottom || 44);
+      svg.setAttribute("data-base-w", width);
+      svg.setAttribute("data-base-h", height);
+      svg.setAttribute("viewBox", `0 0 ${width} ${height}`);
+
+      const coords = {};
+      Object.entries(posMap).forEach(([id, pos]) => {
+        coords[id] = { x: PAD_X + pos.col * COL_STEP, y: PAD_Y + pos.row * ROW_STEP, w: NW, h: NH };
+      });
+      lastRenderedCoords = coords;
+
+      let defs = `<defs>`;
+      Object.keys(posMap).forEach(id => {
+        const c = coords[id];
+        defs += `<clipPath id="av-${id}"><circle cx="${c.x + 33}" cy="${c.y + NH / 2}" r="21"/></clipPath>`;
+      });
+      defs += `</defs>`;
+
+      let html = defs + `<g>`;
+      genHeaders.forEach((lbl, i) => {
+        const gx = PAD_X + i * COL_STEP;
+        html += `<text x="${gx + 4}" y="42" font-size="12" font-weight="600" fill="var(--muted-foreground)">${esc(lbl)}</text>`;
+        html += `<line x1="${gx}" y1="50" x2="${gx + NW}" y2="50" stroke="var(--border)" stroke-width="1"/>`;
+      });
+      (opts.bandLabels || []).forEach(b => {
+        const by = PAD_Y + b.row * ROW_STEP - 14;
+        html += `<line x1="${PAD_X}" y1="${by - 14}" x2="${width - PAD_X}" y2="${by - 14}" stroke="var(--border)" stroke-width="1" stroke-dasharray="4 4"/>`;
+        html += `<text x="${PAD_X}" y="${by}" font-size="12" font-weight="700" fill="var(--primary)">${esc(b.text)}</text>`;
+      });
+      html += `</g><g fill="none">`;
+
+      Object.keys(posMap).forEach(cid => {
+        const p = peopleById[cid];
+        if (!p) return;
+        const cPos = coords[cid];
+        (p.parents || []).forEach(pid => {
+          if (!coords[pid]) return;
+          const pPos = coords[pid];
+          const x1 = cPos.x + NW, y1 = cPos.y + NH / 2;
+          const x2 = pPos.x, y2 = pPos.y + NH / 2;
+          const mx = (x1 + x2) / 2;
+          const dimmed = !personMatchesFilter(p) && !personMatchesFilter(peopleById[pid]);
+          const col = branchColor(peopleById[pid].branch);
+          const isUncertain = opts.dashedPairs && opts.dashedPairs.some(([a, b]) => a === cid && b === pid);
+          const dash = (isSecondaryStatus(peopleById[pid].status) || isUncertain) ? `stroke-dasharray="5 4"` : "";
+          html += `<path d="M ${x1} ${y1} C ${mx} ${y1}, ${mx} ${y2}, ${x2} ${y2}" stroke="${col}" stroke-width="${state.selectedPersonId === cid || state.selectedPersonId === pid ? 2.8 : 1.7}" ${dash} opacity="${dimmed ? 0.14 : 0.72}"/>`;
+        });
+      });
+
+      (spousePairs || []).forEach(([a, b]) => {
+        if (!coords[a] || !coords[b]) return;
+        const top = coords[a].y < coords[b].y ? coords[a] : coords[b];
+        const bot = coords[a].y < coords[b].y ? coords[b] : coords[a];
+        const cx = top.x + NW / 2;
+        html += `<line x1="${cx}" y1="${top.y + NH}" x2="${cx}" y2="${bot.y}" stroke="var(--primary)" stroke-width="2" stroke-dasharray="4 3" opacity="0.85"/>`;
+      });
+
+      html += `</g><g>`;
+      Object.keys(posMap).forEach(id => {
+        const p = peopleById[id];
+        if (p) html += buildSvgNode(p, coords[id].x, coords[id].y, NW, NH);
+      });
+      if (opts.footerNote) {
+        html += `<text x="${PAD_X}" y="${height - 14}" font-size="12" fill="var(--muted-foreground)">${esc(opts.footerNote)}</text>`;
+      }
+      html += `</g>`;
+      svg.innerHTML = html;
+      attachNodeListeners(svg);
+    }
+
+    function renderClanSvg(svg) {
+      const posMap = LAYOUTS.CLAN_POS;
+      const NW = 246, NH = 76, COL_STEP = 264, ROW_STEP = 106, PAD_X = 32, PAD_Y = 64;
+      const width = PAD_X * 2 + 5.7 * COL_STEP + NW;
+      const height = PAD_Y + 8.6 * ROW_STEP + 32;
+      svg.setAttribute("data-base-w", width);
+      svg.setAttribute("data-base-h", height);
+      svg.setAttribute("viewBox", `0 0 ${width} ${height}`);
+
+      const coords = {};
+      Object.entries(posMap).forEach(([id, pos]) => {
+        coords[id] = { x: PAD_X + pos.col * COL_STEP, y: PAD_Y + pos.row * ROW_STEP, w: NW, h: NH };
+      });
+      lastRenderedCoords = coords;
+
+      let defs = `<defs>`;
+      Object.keys(posMap).forEach(id => {
+        const c = coords[id];
+        defs += `<clipPath id="av-${id}"><circle cx="${c.x + 33}" cy="${c.y + NH / 2}" r="21"/></clipPath>`;
+      });
+      defs += `</defs>`;
+
+      const bands = [
+        { row: 0, text: "Gen 6 Founders (1820s Galicia): Lizer & Chavid Ames · Herschel & Rivka Frank" },
+        { row: 1.4, text: "Gen 5 Siblings: David Ames (Brett's line!) · Ignatz Ames · Richa (Ames) & Leibusch Frank (Smerek -> Scranton)" },
+        { row: 2.9, text: "Gen 4 Cousins: Myloch & Esther Kornreich · Solomon Werner & Regina Ames · Scranton Frank Cousins" },
+        { row: 4.5, text: "Gen 3: Leo & Frieda (Werner) Kornreich · Max Kornreich · David Werner · Scranton Next Gen" },
+        { row: 6.1, text: "Gen 2: Estelle (Kornreich) Friedman · Stanley Kornreich · Cousin Bernard Kornreich (1067 Eastern Pkwy)" },
+      ];
+      let html = defs + `<g>`;
+      bands.forEach(b => {
+        const y = PAD_Y + b.row * ROW_STEP - 14;
+        html += `<text x="${PAD_X}" y="${y}" font-size="12" font-weight="700" fill="var(--chart-1)">${esc(b.text)}</text>`;
+      });
+      html += `</g><g fill="none">`;
+      Object.keys(posMap).forEach(cid => {
+        const p = peopleById[cid];
+        if (!p) return;
+        const cPos = coords[cid];
+        (p.parents || []).forEach(pid => {
+          if (!coords[pid]) return;
+          const pPos = coords[pid];
+          const x1 = pPos.x + NW / 2, y1 = pPos.y + NH;
+          const x2 = cPos.x + NW / 2, y2 = cPos.y;
+          const my = (y1 + y2) / 2;
+          html += `<path d="M ${x1} ${y1} C ${x1} ${my}, ${x2} ${my}, ${x2} ${y2}" stroke="var(--chart-1)" stroke-width="1.6" opacity="0.68"/>`;
+        });
+      });
+      html += `</g><g>`;
+      Object.keys(posMap).forEach(id => {
+        const p = peopleById[id];
+        if (p) html += buildSvgNode(p, coords[id].x, coords[id].y, NW, NH);
+      });
+      html += `</g>`;
+      svg.innerHTML = html;
+      attachNodeListeners(svg);
+    }
+
+    function renderTree() {
+      const svgWrap = document.getElementById("tree-svg-wrap");
+      const rosterWrap = document.getElementById("tree-roster-wrap");
+      if (state.treeMode === "roster") {
+        svgWrap.classList.add("hidden");
+        rosterWrap.classList.remove("hidden");
+        renderRoster();
+        return;
+      }
+      svgWrap.classList.remove("hidden");
+      rosterWrap.classList.add("hidden");
+      const svg = document.getElementById("tree-svg");
+      const m = state.treeMode;
+      if (m === "pedigree") {
+        renderHorizontalPedigree(svg, LAYOUTS.PEDIGREE_POS, [
+          "Next Gen (-1) · Kids & Nieces", "Gen 0 · Self, Wife & Sister", "Gen 1 · Parents & Aunts/Uncles",
+          "Gen 2 · 4 Grandparents", "Gen 3 · All 8 Great-Grandparents", "Gen 4 · 2x Great-Grandparents",
+          "Gen 5 · 3x Great-Grandparents", "Gen 6 · 4x Great-Grandparents"
+        ], [["P101", "P001"], ["P002", "P201"]]);
+      } else if (m === "cousins") {
+        renderHorizontalPedigree(svg, LAYOUTS.COUSINS_POS, [
+          "Next Gen (-1) · Kids & Babies", "Gen 0 · Brett, Michelle & Cousins", "Gen 1 · Parents, Aunts & Uncles", "Gen 2 · Grandparents & Sibs"
+        ], [
+          ["P101","P001"],["P002","P201"],["P003","P004"],["P302","P303"],["P010","P011"],["P014","P019"],
+          ["P007","P320"],["P012","P013"],["P016","P323"],["P330","P331"],["P335","P336"],["P017","P018"],["P092","P094"],["P036","P037"]
+        ], {
+          bandLabels: [
+            { row: 0.35, text: "BAND 1 · PATERNAL FRIEDMAN COUSINS (Jeffery, Richard, Michael [Stephanie, Jennifer/Feb 2027 baby girl, Ashley] + Morty [Ken, Steven -> Cindy & Zac Schulwolf, Sandy])" },
+            { row: 15.85, text: "BAND 2 · MATERNAL BLOOM FAMILY (David & Carole -> Aunt Lori & Matthew Jefferson [Jordan & Noah]; Grand-Uncle Sid & Roberta Bloom)" },
+            { row: 21.25, text: "BAND 3 · MATERNAL GROVER–JONES FAMILY IN ATLANTA, GA (Joan & John Jones -> Karen & Terrance Harrington [Nicole, Jenna, Matt] + Alan & Jen Jones [Sydney])" },
+            { row: 26.85, text: "BAND 4 · SCHWARTZ–SPITZER PORTRAIT GALLERY (Henry Schwartz & Jeanette Glaser [1918 Wedding] -> Lillian & Murray Spitzer, Milton Schwartz WWII)" },
+          ],
+          footerNote: "All 54 modern Friedman, Bloom, Grover & Schwartz-Spitzer relatives — including both Feb 2027 babies!"
+        });
+      } else if (m === "belfer") {
+        renderHorizontalPedigree(svg, LAYOUTS.BELFER_POS, [
+          "Next Gen (-1) · Baby Boy", "Gen 0 · Brett & Wife Esther", "Gen 1 · Parents & Half-Bro",
+          "Gen 2 · All 4 Grandparents", "Gen 3 · 5 Great-Grandparents", "Gen 4 · 2x Great-Grandfather"
+        ], [["P001","P101"],["P134","P131"],["P131","P130"],["P104","P105"],["P106","P107"],["P140","P141"]], {
+          dashedPairs: [["P130","P132"]],
+          footerNote: "Switch to 'Belfer·Skop·Pozdnyakov Clan (51)' to see all Joutovsky, Gandelman, Roitman & Losef cousins!"
+        });
+      } else if (m === "belfer_clan") {
+        renderHorizontalPedigree(svg, LAYOUTS.BELFER_CLAN_POS, [
+          "Next Gen (-1) · Kids", "Gen 0 · Cousins & Esther", "Gen 1 · Parents & 1st Cousins",
+          "Gen 2 · Grandparents & Sibs", "Gen 3 · Great-Grandparents", "Gen 4 · Patriarch"
+        ], [
+          ["P001","P101"],["P134","P131"],["P131","P130"],["P116","P117"],["P120","P121"],["P114","P115"],
+          ["P111","P112"],["P106","P107"],["P142","P143"],["P146","P147"],["P151","P152"],["P140","P141"]
+        ], {
+          nw: 250, colStep: 284, dashedPairs: [["P130","P132"],["P124","P106"],["P124","P107"]],
+          bandLabels: [
+            { row: 0.35, text: "BAND 1 · BELFER & MELMAN–JOUTOVSKY (Chaim -> Eliyahu -> Leib Belfer + Ruhel Melman -> Alexei & Gennedy Joutovsky -> Dr. Mikhail, Leonid, Dr. Boris)" },
+            { row: 5.95, text: "BAND 2 · SKOP · LIFSHITZ · SENDERSKY · GANDELMAN · ROITMAN (Uri Skop & Leah Lifshitz -> Getzel, Leib, Chaya Sendersky -> Gandelmans + Raisa Roitman)" },
+            { row: 15.85, text: "BAND 3 · POZDNYAKOV · SHANIN · LOSEF (Naftul Pozdnyakov & Ruhel Shanin -> Fayina, Leib & Proskovia [Nadezhda], Yakov, Genya & Anatoliy Losef)" },
+          ]
+        });
+      } else if (m === "lawrence") {
+        renderHorizontalPedigree(svg, LAYOUTS.LAWRENCE_POS, [
+          "Next Gen (-1) · Kids & Nieces", "Gen 0 · Michelle, Stephen & Sibs", "Gen 1 · Parents & Uncle Robert",
+          "Gen 2 · All 4 UK Grandparents", "Gen 3 · All 8 Great-Grandparents", "Gen 4 · All 14 2x Great-GPs",
+          "Gen 5 · 3x Great-Grandparents", "Gen 6–11 · 1645–1892 Kent & Worcs"
+        ], LAYOUTS.LAWRENCE_SPOUSES, {
+          footerNote: "Complete UK Pedigree from Peter James Lawrence's 1,133-person Ancestry tree: Colin Roy (Jul 16, 2026), Roy Clifford (1929–2025), 4 generations of Kent Master Builders, back to 1645!"
+        });
+      } else if (m === "lawrence_clan") {
+        renderHorizontalPedigree(svg, LAYOUTS.LAWRENCE_CLAN_POS, [
+          "Next Gen (-1) · Kids & Nieces", "Gen 0 · Stephen & 29 1st Cousins", "Gen 1 · Parents & 11 Collins Sibs",
+          "Gen 2 · Grandparents & Siblings", "Gen 3 · Great-GPs & Bayliss Sibs", "Gen 4 · Victorian Founders"
+        ], LAYOUTS.LAWRENCE_CLAN_SPOUSES, {
+          nw: 250, colStep: 284,
+          bandLabels: [
+            { row: 0.45, text: "BAND 1 · LAWRENCE, KINDERTRANSPORT SISTER HELENE INGRID GASSMANN (1938/39), KEMP & 5 PICTURED BAYLISS SIBLINGS" },
+            { row: 15.65, text: "BAND 2 · HAROLD ARTHUR & ZILLAH COLLINS'S 11-CHILD KENT CLAN (10 SIBLINGS + JANICE ABOVE, SPOUSES & ALL 27 FIRST COUSINS!)" },
+          ]
+        });
+      } else {
+        renderClanSvg(svg);
+      }
+      applyZoom();
+    }
+
+    function attachNodeListeners(svg) {
+      svg.querySelectorAll(".node-card").forEach(el => {
+        el.addEventListener("click", () => selectPerson(el.dataset.personId, true));
+      });
+    }
+
+    function renderRoster() {
+      const wrap = document.getElementById("tree-roster-wrap");
+      const list = DATA.people.filter(personMatchesFilter);
+      const byGen = {};
+      list.forEach(p => { (byGen[p.gen] = byGen[p.gen] || []).push(p); });
+      const gens = Object.keys(byGen).map(Number).sort((a, b) => a - b);
+      if (!gens.length) {
+        wrap.innerHTML = `<div class="p-8 text-center text-sm text-[var(--muted-foreground)]">No relatives match that filter.</div>`;
+        return;
+      }
+      wrap.innerHTML = gens.map(g => `
+        <div class="space-y-2.5">
+          <div class="flex items-center justify-between border-b border-[var(--border)] pb-1.5">
+            <h3 class="font-display text-sm font-bold text-[var(--foreground)]">${esc(genLabelShort(g))}</h3>
+            <span class="text-xs font-mono text-[var(--muted-foreground)]">${byGen[g].length} people</span>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 2xl:grid-cols-4 gap-2.5">
+            ${byGen[g].map(p => {
+              const col = branchColor(p.branch);
+              const photo = getPhoto(p);
+              const sel = state.selectedPersonId === p.id;
+              return `
+                <button data-roster-id="${p.id}" class="text-left p-2.5 rounded-xl border ${sel ? "border-[var(--primary)] ring-1 ring-[var(--primary)]" : "border-[var(--border)]"} bg-[var(--card)] hover:border-[var(--primary)] transition flex items-center gap-3">
+                  ${photo
+                    ? `<img src="${photo}" alt="${esc(p.name)}" class="w-11 h-11 rounded-full object-cover shrink-0 border-2" style="border-color:${col};"/>`
+                    : `<div class="w-11 h-11 rounded-full shrink-0 flex items-center justify-center text-xs font-bold border-2" style="background: color-mix(in srgb, ${col} 15%, var(--card)); color:${col}; border-color:${col};">${esc(getInitials(p))}</div>`}
+                  <div class="min-w-0 flex-1">
+                    <div class="font-semibold text-xs text-[var(--foreground)] truncate">${esc(p.name)}</div>
+                    <div class="text-[11px] font-mono text-[var(--muted-foreground)]">${esc(shortDates(p))}</div>
+                    <div class="text-[11px] text-[var(--muted-foreground)] truncate">${esc(p.occupation || p.birth_place || BRANCH_META[p.branch]?.short || "")}</div>
+                  </div>
+                </button>
+              `;
+            }).join("")}
+          </div>
+        </div>
+      `).join("");
+      wrap.querySelectorAll("[data-roster-id]").forEach(btn => btn.addEventListener("click", () => selectPerson(btn.dataset.rosterId, true)));
+    }
+
+    function centerOnPerson(pid) {
+      const c = lastRenderedCoords[pid];
+      const vp = document.getElementById("tree-viewport");
+      if (!c || !vp) return;
+      const targetX = (c.x + c.w / 2) * state.zoom - vp.clientWidth / 2;
+      const targetY = (c.y + c.h / 2) * state.zoom - vp.clientHeight / 2;
+      vp.scrollTo({ left: Math.max(0, targetX), top: Math.max(0, targetY), behavior: "smooth" });
+    }
+
+    function jumpToPersonInBestTree(pid) {
+      const p = peopleById[pid];
+      if (!p) return;
+      if (state.treeMode !== "roster" && !activePosMap()[pid]) {
+        if (LAYOUTS.PEDIGREE_POS[pid]) switchTreeMode("pedigree");
+        else if (LAYOUTS.COUSINS_POS[pid]) switchTreeMode("cousins");
+        else if (LAYOUTS.BELFER_POS[pid]) switchTreeMode("belfer");
+        else if (LAYOUTS.BELFER_CLAN_POS[pid]) switchTreeMode("belfer_clan");
+        else if (LAYOUTS.LAWRENCE_POS[pid]) switchTreeMode("lawrence");
+        else if (LAYOUTS.LAWRENCE_CLAN_POS[pid]) switchTreeMode("lawrence_clan");
+        else if (LAYOUTS.CLAN_POS[pid]) switchTreeMode("clan");
+        else switchTreeMode("roster");
+      }
+      selectPerson(pid, false);
+      setTimeout(() => centerOnPerson(pid), 60);
+    }
+
+    // =========================================================================
+    // PERSON DETAIL INSPECTOR
+    // =========================================================================
+    function renderPersonDetailHtml(p) {
+      if (!p) return "";
+      const parents = (p.parents || []).map(id => peopleById[id]).filter(Boolean);
+      const spouses = (p.spouses || []).map(id => peopleById[id]).filter(Boolean);
+      const children = DATA.people.filter(x => (x.parents || []).includes(p.id));
+      const places = DATA.places.filter(pl => (pl.people || []).some(nm => p.name.toLowerCase().includes(nm.toLowerCase().split(" ")[0]) && nm.toLowerCase().split(" ").every(w => w.length < 3 || p.name.toLowerCase().includes(w))));
+      const baseName = p.name.replace(/\(.*?\)/g, "").replace(/['"“”]/g, "").trim().split(/\s+/);
+      const firstW = (baseName[0] || "").toLowerCase(), lastW = (baseName[baseName.length - 1] || "").toLowerCase();
+      const recs = DATA.records.filter(r => {
+        const hay = `${r.person} ${r.summary}`.toLowerCase();
+        return firstW.length > 2 && lastW.length > 2 && hay.includes(firstW) && hay.includes(lastW);
+      });
+      const col = branchColor(p.branch);
+      const photo = getPhoto(p);
+      const photoCap = getPhotoCaption(p);
+      const relChips = (title, arr) => !arr.length ? "" : `
+        <div class="space-y-1.5">
+          <div class="text-[11px] font-semibold uppercase tracking-wider text-[var(--muted-foreground)]">${title}</div>
+          <div class="flex flex-wrap gap-1.5">
+            ${arr.map(rel => `<button data-jump-person="${rel.id}" class="px-2.5 py-1 rounded-lg text-xs border border-[var(--border)] bg-[var(--content)] hover:border-[var(--primary)] text-[var(--foreground)]">${esc(rel.name)}</button>`).join("")}
+          </div>
+        </div>
+      `;
+      return `
+        <div class="space-y-3.5">
+          <div class="flex items-start gap-3.5">
+            ${photo
+              ? `<img src="${photo}" alt="${esc(p.name)}" class="w-20 h-20 rounded-full object-cover shrink-0 border-2" style="border-color:${col}; box-shadow: var(--shadow-sm);"/>`
+              : `<div class="w-20 h-20 rounded-full shrink-0 flex items-center justify-center text-xl font-bold border-2" style="background: color-mix(in srgb, ${col} 15%, var(--content)); color:${col}; border-color:${col};">${esc(getInitials(p))}</div>`}
+            <div class="min-w-0 flex-1 space-y-1">
+              <div class="flex flex-wrap items-center gap-1.5">
+                ${branchBadgeHtml(p.branch)}
+                ${statusBadgeHtml(p.status)}
+              </div>
+              <h3 class="font-display text-lg font-bold text-[var(--foreground)] leading-snug">${esc(p.name)}</h3>
+              <div class="text-[11px] font-mono text-[var(--muted-foreground)]">${esc(genLabelShort(p.gen))} · ${esc(p.id)}</div>
+              ${photoCap ? `<div class="text-[11px] text-[var(--muted-foreground)] leading-snug">${esc(photoCap)}</div>` : ""}
+              <div class="flex flex-wrap items-center gap-1.5 pt-1">
+                <label class="px-2.5 py-1 rounded-lg text-[11px] font-medium border border-[var(--border)] bg-[var(--content)] hover:border-[var(--primary)] text-[var(--foreground)] cursor-pointer">
+                  ${photo ? "Change Photo" : "+ Add Photo"}
+                  <input type="file" accept="image/*" class="hidden" data-upload-photo="${p.id}" />
+                </label>
+                ${customPhotos[p.id] ? `<button data-remove-photo="${p.id}" class="px-2 py-1 rounded-lg text-[11px] border border-[var(--border)] bg-[var(--content)] text-[var(--muted-foreground)]">Reset</button>` : ""}
+              </div>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 gap-1.5 text-xs bg-[var(--content)] border border-[var(--card-border)] rounded-xl p-3">
+            ${p.birth_date || p.birth_place ? `<div><span class="text-[var(--muted-foreground)] font-medium">Born:</span> ${esc(p.birth_date || "—")}${p.birth_place ? ` · ${esc(p.birth_place)}` : ""}</div>` : ""}
+            ${p.death_date || p.death_place ? `<div><span class="text-[var(--muted-foreground)] font-medium">Died:</span> ${esc(p.death_date || "—")}${p.death_place ? ` · ${esc(p.death_place)}` : ""}</div>` : ""}
+            ${p.occupation ? `<div><span class="text-[var(--muted-foreground)] font-medium">Occupation:</span> ${esc(p.occupation)}</div>` : ""}
+          </div>
+
+          <p class="text-xs sm:text-sm leading-relaxed text-[var(--foreground)]">${esc(p.bio)}</p>
+          ${relChips("Parents", parents)}
+          ${relChips("Spouse(s)", spouses)}
+          ${relChips("Children", children)}
+
+          ${places.length ? `
+            <div class="space-y-1.5 pt-2 border-t border-[var(--card-border)]">
+              <div class="text-[11px] font-semibold uppercase tracking-wider text-[var(--muted-foreground)]">Visitable Places (${places.length})</div>
+              ${places.slice(0, 4).map(pl => `
+                <button data-jump-place="${pl.id}" class="w-full text-left p-2.5 rounded-xl border border-[var(--border)] bg-[var(--content)] hover:border-[var(--primary)] text-xs space-y-0.5">
+                  <div class="font-semibold text-[var(--foreground)]">${esc(pl.name)}</div>
+                  <div class="text-[var(--muted-foreground)]">${esc(pl.category)} · ${esc(pl.era)} → View on Map</div>
+                </button>
+              `).join("")}
+            </div>
+          ` : ""}
+
+          ${recs.length ? `
+            <div class="space-y-1.5 pt-2 border-t border-[var(--card-border)]">
+              <div class="text-[11px] font-semibold uppercase tracking-wider text-[var(--muted-foreground)]">Matched Archive Records (${recs.length})</div>
+              ${recs.slice(0, 5).map(r => `
+                <div class="p-2.5 rounded-xl border border-[var(--card-border)] bg-[var(--content)] text-xs space-y-0.5">
+                  <div class="flex items-center justify-between gap-2">
+                    <span class="font-semibold text-[var(--foreground)] truncate">${esc(r.archive)}</span>
+                    <span class="font-mono text-[11px] text-[var(--muted-foreground)] shrink-0">${esc(r.date)}</span>
+                  </div>
+                  <div class="text-[var(--muted-foreground)]">${esc(trunc(r.summary, 130))}</div>
+                </div>
+              `).join("")}
+            </div>
+          ` : ""}
+        </div>
+      `;
+    }
+
+    function wireDetailLinks(container) {
+      container.querySelectorAll("[data-jump-person]").forEach(btn => btn.addEventListener("click", () => {
+        document.getElementById("person-modal").classList.add("hidden");
+        jumpToPersonInBestTree(btn.dataset.jumpPerson);
+      }));
+      container.querySelectorAll("[data-upload-photo]").forEach(inp => {
+        inp.addEventListener("change", () => {
+          const file = inp.files && inp.files[0];
+          const pid = inp.dataset.uploadPhoto;
+          if (!file || !pid) return;
+          resizePhotoFile(file, uri => {
+            customPhotos[pid] = uri;
+            saveCustomPhotos();
+            updatePhotoBadge();
+            selectPerson(pid, false);
+          });
+        });
+      });
+      container.querySelectorAll("[data-remove-photo]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const pid = btn.dataset.removePhoto;
+          delete customPhotos[pid];
+          saveCustomPhotos();
+          updatePhotoBadge();
+          selectPerson(pid, false);
+        });
+      });
+      container.querySelectorAll("[data-jump-place]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          document.getElementById("person-modal").classList.add("hidden");
+          const pl = DATA.places.find(x => x.id === btn.dataset.jumpPlace);
+          if (pl) {
+            state.selectedPlaceId = pl.id;
+            state.mapRegion = (pl.region === "south") ? "overview" : pl.region;
+            switchTab("map");
+          }
+        });
+      });
+    }
+
+    function selectPerson(pid, openMobileSheet) {
+      state.selectedPersonId = pid;
+      const html = renderPersonDetailHtml(peopleById[pid]);
+      const desk = document.getElementById("person-detail-desktop");
+      desk.innerHTML = html; wireDetailLinks(desk);
+      const mob = document.getElementById("person-detail-mobile");
+      mob.innerHTML = html; wireDetailLinks(mob);
+      if (openMobileSheet && window.innerWidth >= 1024 && !state.drawerOpen) {
+        state.drawerOpen = true;
+        desk.classList.add("lg:block");
+        document.getElementById("btn-toggle-drawer").textContent = "Hide Panel ⇥";
+      }
+      if (openMobileSheet && window.innerWidth < 1024) document.getElementById("person-modal").classList.remove("hidden");
+      renderTree();
+    }
+
+    function updatePhotoBadge() {
+      const btn = document.getElementById("btn-photos-only");
+      btn.textContent = `Photos (${countAllPhotos()})`;
+      btn.dataset.active = state.treePhotosOnly ? "true" : "false";
+    }
+
+    // Zoom + Fit + Drag-Pan + Pinch/Ctrl-Wheel Zoom
+    function applyZoom() {
+      const svg = document.getElementById("tree-svg");
+      const bw = Number(svg.getAttribute("data-base-w") || 1600);
+      const bh = Number(svg.getAttribute("data-base-h") || 1200);
+      svg.style.width = `${Math.round(bw * state.zoom)}px`;
+      svg.style.height = `${Math.round(bh * state.zoom)}px`;
+      document.getElementById("zoom-label").textContent = `${Math.round(state.zoom * 100)}%`;
+    }
+
+    function fitTreeToScreen() {
+      const svg = document.getElementById("tree-svg");
+      const vp = document.getElementById("tree-viewport");
+      const bw = Number(svg.getAttribute("data-base-w") || 1600);
+      const bh = Number(svg.getAttribute("data-base-h") || 1200);
+      const zx = (vp.clientWidth - 36) / bw;
+      const zy = (vp.clientHeight - 36) / bh;
+      state.zoom = Math.max(0.32, Math.min(1.15, +(Math.min(zx, zy)).toFixed(2)));
+      applyZoom();
+      vp.scrollTo({ left: 0, top: 0, behavior: "smooth" });
+    }
+
+    (function setupPanAndWheelZoom() {
+      const vp = document.getElementById("tree-viewport");
+      let down = false, sx = 0, sy = 0, sl = 0, st = 0;
+      vp.addEventListener("mousedown", e => {
+        if (e.target.closest(".node-card")) return;
+        down = true; sx = e.pageX; sy = e.pageY; sl = vp.scrollLeft; st = vp.scrollTop;
+      });
+      window.addEventListener("mouseup", () => down = false);
+      vp.addEventListener("mousemove", e => {
+        if (!down) return;
+        e.preventDefault();
+        vp.scrollLeft = sl - (e.pageX - sx);
+        vp.scrollTop = st - (e.pageY - sy);
+      });
+      vp.addEventListener("wheel", e => {
+        if (e.ctrlKey || e.metaKey) {
+          e.preventDefault();
+          const delta = e.deltaY < 0 ? 0.08 : -0.08;
+          state.zoom = Math.max(0.30, Math.min(1.6, +(state.zoom + delta).toFixed(2)));
+          applyZoom();
+        }
+      }, { passive: false });
+    })();
+
+    // Collapsible Desktop Inspector Drawer
+    document.getElementById("btn-toggle-drawer").addEventListener("click", () => {
+      state.drawerOpen = !state.drawerOpen;
+      const drawer = document.getElementById("person-detail-desktop");
+      drawer.classList.toggle("lg:block", state.drawerOpen);
+      document.getElementById("btn-toggle-drawer").textContent = state.drawerOpen ? "Hide Panel ⇥" : "⇤ Show Panel";
+    });
+
+    // Live Search Dropdown with Instant Jump
+    const searchInp = document.getElementById("tree-search");
+    const searchPop = document.getElementById("search-results-pop");
+    searchInp.addEventListener("input", e => {
+      state.treeSearch = e.target.value.trim();
+      renderTree();
+      if (!state.treeSearch || state.treeSearch.length < 2) {
+        searchPop.classList.add("hidden");
+        return;
+      }
+      const q = state.treeSearch.toLowerCase();
+      const hits = DATA.people.filter(p => `${p.name} ${p.birth_place} ${p.occupation}`.toLowerCase().includes(q)).slice(0, 10);
+      if (!hits.length) {
+        searchPop.classList.add("hidden");
+        return;
+      }
+      searchPop.innerHTML = hits.map(p => `
+        <button data-pick="${p.id}" class="w-full text-left px-2.5 py-1.5 rounded-lg hover:bg-[var(--accent)] flex items-center justify-between gap-2">
+          <span class="font-medium text-[var(--foreground)] truncate">${esc(p.name)}</span>
+          <span class="font-mono text-[10px] text-[var(--muted-foreground)] shrink-0">${esc(shortDates(p))}</span>
+        </button>
+      `).join("");
+      searchPop.classList.remove("hidden");
+      searchPop.querySelectorAll("[data-pick]").forEach(btn => btn.addEventListener("click", () => {
+        searchPop.classList.add("hidden");
+        searchInp.value = "";
+        state.treeSearch = "";
+        jumpToPersonInBestTree(btn.dataset.pick);
+      }));
+    });
+    document.addEventListener("click", e => {
+      if (!e.target.closest("#tree-search") && !e.target.closest("#search-results-pop")) searchPop.classList.add("hidden");
+    });
+
+    // =========================================================================
+    // TAB 2: INTERACTIVE HERITAGE MAP (44 PLACES)
+    // =========================================================================
+    const MAP_CONFIG = {
+      overview: {
+        caption: "Transatlantic Heritage Trail — US East Coast ↔ England (9 UK Hubs) ↔ Poland / Ukraine / Belarus / Russia",
+        project(pl) {
+          if (pl.id === "PL40") return { x: 716, y: 92 };
+          if (pl.region === "europe") {
+            const x = 570 + ((pl.lng - 15.5) / (28.0 - 15.5)) * 155;
+            const y = 135 + ((53.0 - pl.lat) / (53.0 - 47.6)) * 195;
+            return { x: Math.min(732, Math.max(545, x)), y: Math.min(358, Math.max(120, y)) };
+          }
+          if (pl.region === "uk") {
+            const x = 420 + ((pl.lng + 2.5) / 4.5) * 84;
+            const y = 128 + ((53.1 - pl.lat) / 2.4) * 124;
+            return { x: Math.min(510, Math.max(412, x)), y: Math.min(265, Math.max(115, y)) };
+          }
+          if (pl.region === "south") {
+            return pl.lat > 30 ? { x: 145, y: 318 } : { x: 185, y: 376 };
+          }
+          if (pl.region === "pa") return { x: 162, y: 174 };
+          const x = 195 + ((pl.lng + 74.4) / 1.2) * 86;
+          const y = 112 + ((41.2 - pl.lat) / 1.1) * 148;
+          return { x: Math.min(295, Math.max(175, x)), y: Math.min(278, Math.max(102, y)) };
+        },
+        backdrop() {
+          return `
+            <rect x="0" y="0" width="760" height="440" fill="var(--content)"/>
+            <rect x="26" y="46" width="286" height="356" rx="18" fill="var(--card)" stroke="var(--card-border)" stroke-width="1.2"/>
+            <rect x="392" y="92" width="128" height="196" rx="16" fill="var(--card)" stroke="var(--card-border)" stroke-width="1.2"/>
+            <rect x="536" y="46" width="204" height="356" rx="18" fill="var(--card)" stroke="var(--card-border)" stroke-width="1.2"/>
+            <text x="169" y="72" text-anchor="middle" font-size="12" font-weight="700" fill="var(--muted-foreground)">UNITED STATES (NY · NJ · PA · GA · FL)</text>
+            <text x="456" y="114" text-anchor="middle" font-size="12" font-weight="700" fill="var(--chart-6)">ENGLAND (9)</text>
+            <text x="638" y="72" text-anchor="middle" font-size="12" font-weight="700" fill="var(--muted-foreground)">EUROPE &amp; RUSSIA</text>
+            <text x="352" y="232" text-anchor="middle" font-size="12" fill="var(--muted-foreground)" opacity="0.65">Atlantic</text>
+            <path d="M 640 218 Q 468 95 235 186" fill="none" stroke="var(--chart-2)" stroke-width="1.8" stroke-dasharray="5 4" opacity="0.7"/>
+            <path d="M 615 268 Q 455 340 235 208" fill="none" stroke="var(--chart-1)" stroke-width="1.8" stroke-dasharray="5 4" opacity="0.7"/>
+            <path d="M 455 215 Q 360 155 245 194" fill="none" stroke="var(--chart-6)" stroke-width="2" stroke-dasharray="5 4" opacity="0.75"/>
+          `;
+        },
+      },
+      nynj: {
+        caption: "NYC, Long Island & New Jersey — 5 Standing 1950 Homes + 4 Cemeteries",
+        project(pl) {
+          const minLat = 40.15, maxLat = 41.20, minLng = -74.42, maxLng = -73.28;
+          return { x: 60 + ((pl.lng - minLng) / (maxLng - minLng)) * 640, y: 42 + ((maxLat - pl.lat) / (maxLat - minLat)) * 356 };
+        },
+        backdrop() {
+          return `
+            <rect x="0" y="0" width="760" height="440" fill="var(--content)"/>
+            <path d="M 315 165 L 732 145 L 732 295 L 440 310 L 312 245 Z" fill="var(--card)" stroke="var(--card-border)" stroke-width="1"/>
+            <path d="M 32 40 L 292 40 L 292 405 L 32 405 Z" fill="var(--card)" stroke="var(--card-border)" stroke-width="1"/>
+            <text x="155" y="72" text-anchor="middle" font-size="12" font-weight="700" fill="var(--muted-foreground)">NEW JERSEY</text>
+            <text x="372" y="132" text-anchor="middle" font-size="12" font-weight="700" fill="var(--muted-foreground)">MANHATTAN / BROOKLYN / QUEENS</text>
+            <text x="615" y="180" text-anchor="middle" font-size="12" font-weight="700" fill="var(--muted-foreground)">LONG ISLAND</text>
+          `;
+        },
+      },
+      pa: {
+        caption: "Scranton (Monroe Ave 2-Block Loop) & Crystal Lake, PA",
+        project(pl) {
+          const manual = { PL22:{x:215,y:322}, PL23:{x:285,y:268}, PL24:{x:342,y:215}, PL25:{x:592,y:94}, PL21:{x:148,y:372} };
+          return manual[pl.id] || { x: 380, y: 220 };
+        },
+        backdrop() {
+          return `
+            <rect x="0" y="0" width="760" height="440" fill="var(--content)"/>
+            <rect x="75" y="175" width="380" height="235" rx="14" fill="var(--card)" stroke="var(--card-border)" stroke-width="1.2"/>
+            <text x="265" y="200" text-anchor="middle" font-size="12" font-weight="700" fill="var(--muted-foreground)">SCRANTON HILL SECTION</text>
+            <line x1="165" y1="340" x2="390" y2="195" stroke="var(--chart-1)" stroke-width="4" opacity="0.28"/>
+            <path d="M 355 215 Q 475 160 560 88" fill="none" stroke="var(--primary)" stroke-width="2.2" stroke-dasharray="6 4" opacity="0.65"/>
+            <ellipse cx="592" cy="94" rx="74" ry="34" fill="color-mix(in srgb, var(--primary) 14%, transparent)" stroke="var(--primary)" stroke-width="1.4" opacity="0.7"/>
+            <text x="592" y="144" text-anchor="middle" font-size="12" font-weight="600" fill="var(--muted-foreground)">Crystal Lake &amp; Kubel's Barn (1959)</text>
+          `;
+        },
+      },
+      uk: {
+        caption: "England — 11-Generation Trail (Kent Master Builders [Barming/Matterdale], Solihull, Norfolk & Thames Valley)",
+        project(pl) {
+          const kentSpread = {
+            PL33: { x: 540, y: 316 }, PL41: { x: 492, y: 300 }, PL42: { x: 472, y: 344 },
+            PL43: { x: 454, y: 274 }, PL44: { x: 414, y: 326 }, PL34: { x: 552, y: 360 },
+          };
+          if (kentSpread[pl.id]) return kentSpread[pl.id];
+          const minLat = 50.85, maxLat = 53.05, minLng = -2.35, maxLng = 1.95;
+          return { x: 65 + ((pl.lng - minLng) / (maxLng - minLng)) * 630, y: 44 + ((maxLat - pl.lat) / (maxLat - minLat)) * 352 };
+        },
+        backdrop() {
+          return `
+            <rect x="0" y="0" width="760" height="440" fill="var(--content)"/>
+            <path d="M 80 42 L 420 34 L 684 62 L 692 170 L 580 264 L 620 365 L 440 402 L 155 402 L 62 310 L 76 140 Z" fill="var(--card)" stroke="var(--card-border)" stroke-width="1.2"/>
+            <path d="M 220 296 Q 320 288 450 298 Q 520 302 580 288" fill="none" stroke="var(--primary)" stroke-width="2.2" opacity="0.24"/>
+            <text x="115" y="76" font-size="12" font-weight="700" fill="var(--muted-foreground)">WEST MIDLANDS (SOLIHULL)</text>
+            <text x="520" y="64" font-size="12" font-weight="700" fill="var(--muted-foreground)">NORFOLK BROADS</text>
+            <text x="115" y="352" font-size="12" font-weight="700" fill="var(--muted-foreground)">THAMES VALLEY (1813+)</text>
+            <text x="488" y="392" font-size="12" font-weight="700" fill="var(--chart-6)">KENT BUILDER CORRIDOR</text>
+            <path d="M 267 298 Q 182 220 132 134" fill="none" stroke="var(--chart-6)" stroke-width="1.8" stroke-dasharray="5 4" opacity="0.7"/>
+            <path d="M 132 134 Q 380 86 628 92" fill="none" stroke="var(--chart-6)" stroke-width="1.8" stroke-dasharray="5 4" opacity="0.7"/>
+          `;
+        },
+      },
+      europe: {
+        caption: "Eastern Europe & Russia — Galicia (Poland), Pinsk (Belarus), Pidhaitsi/Lviv/Chernivtsi (Ukraine), Vienna & Russia",
+        project(pl) {
+          if (pl.id === "PL40") return { x: 668, y: 78 };
+          const minLat = 47.6, maxLat = 52.8, minLng = 15.2, maxLng = 27.6;
+          return { x: 55 + ((pl.lng - minLng) / (maxLng - minLng)) * 560, y: 44 + ((maxLat - pl.lat) / (maxLat - minLat)) * 352 };
+        },
+        backdrop() {
+          return `
+            <rect x="0" y="0" width="760" height="440" fill="var(--content)"/>
+            <rect x="26" y="24" width="596" height="392" rx="14" fill="var(--card)" stroke="var(--card-border)" stroke-width="1"/>
+            <rect x="630" y="24" width="106" height="122" rx="12" fill="var(--card)" stroke="var(--chart-5)" stroke-width="1.3" stroke-dasharray="5 4"/>
+            <text x="683" y="48" text-anchor="middle" font-size="12" font-weight="700" fill="var(--chart-5)">RUSSIA</text>
+            <text x="488" y="60" font-size="12" font-weight="700" fill="var(--muted-foreground)">BELARUS (PINSK)</text>
+            <text x="275" y="150" font-size="12" font-weight="700" fill="var(--muted-foreground)">SE POLAND (GALICIA)</text>
+            <text x="430" y="205" font-size="12" font-weight="700" fill="var(--muted-foreground)">WESTERN UKRAINE</text>
+            <text x="444" y="394" font-size="12" font-weight="700" fill="var(--chart-5)">BUKOVINA (CHERNIVTSI)</text>
+            <text x="68" y="340" font-size="12" font-weight="700" fill="var(--muted-foreground)">AUSTRIA (VIENNA)</text>
+          `;
+        },
+      },
+    };
+
+    function renderMapAndPlaces() {
+      const opts = [
+        { id: "all", label: "All Lines" }, { id: "friedman", label: "Friedman" },
+        { id: "kornreich", label: "Kornreich" }, { id: "bloom", label: "Bloom" },
+        { id: "grover", label: "Grover" }, { id: "belfer", label: "Belfer" },
+        { id: "lawrence", label: "Lawrence UK" },
+      ];
+      document.getElementById("map-branch-filters").innerHTML = opts.map(o => `
+        <button class="pill-btn map-branch-btn px-2.5 py-1 rounded-full border border-[var(--border)] bg-[var(--content)]" data-branch="${o.id}" data-active="${state.mapBranch === o.id}">${esc(o.label)}</button>
+      `).join("");
+      document.querySelectorAll(".map-branch-btn").forEach(btn => btn.addEventListener("click", () => { state.mapBranch = btn.dataset.branch; renderMapAndPlaces(); }));
+      document.querySelectorAll(".map-region-btn").forEach(btn => btn.dataset.active = (btn.dataset.region === state.mapRegion) ? "true" : "false");
+
+      const cfg = MAP_CONFIG[state.mapRegion] || MAP_CONFIG.overview;
+      document.getElementById("map-caption").textContent = cfg.caption;
+      const list = DATA.places.filter(pl => (state.mapRegion === "overview" || pl.region === state.mapRegion) && (state.mapBranch === "all" || pl.branch === state.mapBranch));
+      if (list.length && !list.some(p => p.id === state.selectedPlaceId)) state.selectedPlaceId = list[0].id;
+
+      const svg = document.getElementById("heritage-map-svg");
+      let html = cfg.backdrop();
+      list.forEach((pl, idx) => {
+        const pt = cfg.project(pl);
+        const sel = pl.id === state.selectedPlaceId;
+        const col = branchColor(pl.branch);
+        const shortName = pl.name.split(",")[0].replace(/\s*\(.*?\)/g, "");
+        const showLabel = state.mapRegion !== "overview" || sel || ["PL05","PL17","PL22","PL26","PL33","PL35","PL39","PL40","PL41"].includes(pl.id);
+        let dy = (idx % 2 === 0) ? -14 : 22;
+        if (pl.id === "PL41") dy = -14;
+        if (pl.id === "PL42") dy = 22;
+        if (pl.id === "PL43") dy = -16;
+        if (pl.id === "PL34") dy = 22;
+        const anchor = pt.x > 600 ? "end" : (pt.x < 140 ? "start" : "middle");
+        const dx = anchor === "end" ? -10 : (anchor === "start" ? 10 : 0);
+        html += `<g class="pin-group" data-place-id="${pl.id}">`;
+        if (sel) html += `<circle cx="${pt.x}" cy="${pt.y}" r="14" fill="none" stroke="${col}" stroke-width="2.5" class="pin-pulse"/>`;
+        html += `<circle cx="${pt.x}" cy="${pt.y}" r="${sel ? 10 : 7.5}" fill="${col}" stroke="var(--background)" stroke-width="2.2" class="pin-dot"/>`;
+        if (showLabel) html += `<text x="${pt.x + dx}" y="${pt.y + dy}" text-anchor="${anchor}" font-size="12" font-weight="${sel ? "700" : "600"}" fill="var(--foreground)">${esc(trunc(shortName, 24))}</text>`;
+        html += `</g>`;
+      });
+      svg.innerHTML = html;
+      svg.querySelectorAll(".pin-group").forEach(g => g.addEventListener("click", () => { state.selectedPlaceId = g.dataset.placeId; renderMapAndPlaces(); }));
+
+      const active = DATA.places.find(p => p.id === state.selectedPlaceId) || list[0];
+      if (active) {
+        const mapsUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(active.name)}`;
+        document.getElementById("place-detail-card").innerHTML = `
+          <div class="flex flex-wrap items-start justify-between gap-2">
+            <div>
+              <div class="flex flex-wrap items-center gap-1.5 mb-1">
+                ${branchBadgeHtml(active.branch)}
+                <span class="text-xs font-mono text-[var(--muted-foreground)]">${esc(active.era)}</span>
+                <span class="text-xs text-[var(--muted-foreground)]">· ${esc(active.category)}</span>
+              </div>
+              <h3 class="font-display text-lg font-bold text-[var(--foreground)]">${esc(active.name)}</h3>
+            </div>
+            <a href="${mapsUrl}" target="_blank" rel="noopener" class="px-3 py-1.5 rounded-lg text-xs font-semibold shrink-0" style="background: var(--primary); color: var(--primary-foreground);">
+              Open in Google Maps ↗
+            </a>
+          </div>
+          <p class="text-xs sm:text-sm text-[var(--foreground)] leading-relaxed">${esc(active.what_they_did)}</p>
+          ${active.visit_tip ? `<div class="p-2.5 rounded-lg bg-[var(--card)] border border-[var(--card-border)] text-xs text-[var(--muted-foreground)]"><strong class="text-[var(--foreground)]">Visiting tip:</strong> ${esc(active.visit_tip)}</div>` : ""}
+          <div class="text-[11px] text-[var(--muted-foreground)]"><strong>Connected family:</strong> ${esc((active.people || []).join(" · "))}</div>
+        `;
+      }
+      document.getElementById("places-count-label").textContent = `Showing ${list.length} of ${DATA.places.length} visitable places`;
+      const plEl = document.getElementById("places-list");
+      plEl.innerHTML = list.map(pl => `
+        <button data-place-card="${pl.id}" class="w-full text-left p-3 rounded-xl border ${pl.id === state.selectedPlaceId ? "border-[var(--primary)] bg-[var(--content)]" : "border-[var(--border)] bg-[var(--card)]"} hover:border-[var(--primary)] transition space-y-1">
+          <div class="flex items-center justify-between gap-2">
+            <span class="font-semibold text-xs text-[var(--foreground)]">${esc(pl.name)}</span>
+            <span class="font-mono text-[11px] text-[var(--muted-foreground)] shrink-0">${esc(pl.era)}</span>
+          </div>
+          <div class="text-xs text-[var(--muted-foreground)] line-clamp-2">${esc(pl.what_they_did)}</div>
+        </button>
+      `).join("");
+      plEl.querySelectorAll("[data-place-card]").forEach(btn => btn.addEventListener("click", () => { state.selectedPlaceId = btn.dataset.placeCard; renderMapAndPlaces(); }));
+    }
+
+    // =========================================================================
+    // TAB 3: ORIGINAL HISTORIC DOCUMENTS & LIGHTBOX (12 SCANS)
+    // =========================================================================
+    function getFilteredDocs() {
+      return (DATA.docs || []).filter(d => state.docsBranch === "all" || d.branch === state.docsBranch);
+    }
+
+    function renderDocs() {
+      const filters = [
+        { id: "all", label: `All (${DATA.docs.length})` },
+        { id: "friedman", label: "Friedman (2)" },
+        { id: "kornreich", label: "Kornreich & Frank (5)" },
+        { id: "bloom", label: "Bloom (1)" },
+        { id: "grover", label: "Grover (2)" },
+        { id: "lawrence", label: "Lawrence UK (2)" },
+      ];
+      document.getElementById("docs-branch-filters").innerHTML = filters.map(f => `
+        <button class="pill-btn doc-branch-btn px-2.5 py-1 rounded-full border border-[var(--border)] bg-[var(--content)]" data-branch="${f.id}" data-active="${state.docsBranch === f.id}">${esc(f.label)}</button>
+      `).join("");
+      document.querySelectorAll(".doc-branch-btn").forEach(btn => btn.addEventListener("click", () => { state.docsBranch = btn.dataset.branch; renderDocs(); }));
+
+      const list = getFilteredDocs();
+      const grid = document.getElementById("docs-grid");
+      grid.innerHTML = list.map((d, idx) => `
+        <article data-doc-idx="${idx}" class="group cursor-pointer rounded-xl border border-[var(--border)] bg-[var(--content)] overflow-hidden hover:border-[var(--primary)] transition flex flex-col">
+          <div class="aspect-[16/10] bg-black/5 overflow-hidden relative">
+            <img src="${d.src}" alt="${esc(d.title)}" loading="lazy" class="w-full h-full object-cover group-hover:scale-[1.03] transition duration-200" />
+            <span class="absolute top-2.5 right-2.5 px-2 py-0.5 rounded-md text-[11px] font-mono font-semibold bg-black/70 text-[#F4EFE6]">${esc(d.year)}</span>
+          </div>
+          <div class="p-3.5 space-y-1.5 flex-1 flex flex-col">
+            <div class="flex items-center gap-1.5">${branchBadgeHtml(d.branch)}</div>
+            <h3 class="font-display font-bold text-sm text-[var(--foreground)] leading-snug">${esc(d.title)}</h3>
+            <div class="text-[11px] font-mono text-[var(--muted-foreground)]">${esc(d.citation)}</div>
+            <p class="text-xs text-[var(--muted-foreground)] leading-relaxed flex-1">${esc(d.caption)}</p>
+            <div class="pt-1 text-xs font-semibold text-[var(--primary)]">Inspect Full-Screen Scan →</div>
+          </div>
+        </article>
+      `).join("");
+      grid.querySelectorAll("[data-doc-idx]").forEach(el => el.addEventListener("click", () => openLightbox(Number(el.dataset.docIdx))));
+    }
+
+    function openLightbox(idx) {
+      const list = getFilteredDocs();
+      if (!list.length) return;
+      state.lightboxIdx = ((idx % list.length) + list.length) % list.length;
+      const d = list[state.lightboxIdx];
+      document.getElementById("lb-title").textContent = d.title;
+      document.getElementById("lb-citation").textContent = `${d.citation} · (${state.lightboxIdx + 1} of ${list.length})`;
+      document.getElementById("lb-caption").textContent = d.caption;
+      const img = document.getElementById("lb-img");
+      img.classList.remove("zoomed");
+      img.src = d.src;
+      img.alt = d.title;
+      document.getElementById("lb-zoom").textContent = "Zoom 2×";
+      document.getElementById("doc-lightbox").classList.remove("hidden");
+    }
+    function closeLightbox() { document.getElementById("doc-lightbox").classList.add("hidden"); state.lightboxIdx = -1; }
+    document.getElementById("lb-close").addEventListener("click", closeLightbox);
+    document.getElementById("lb-prev").addEventListener("click", () => openLightbox(state.lightboxIdx - 1));
+    document.getElementById("lb-next").addEventListener("click", () => openLightbox(state.lightboxIdx + 1));
+    function toggleLbZoom() {
+      const img = document.getElementById("lb-img");
+      const z = img.classList.toggle("zoomed");
+      document.getElementById("lb-zoom").textContent = z ? "Fit 1×" : "Zoom 2×";
+    }
+    document.getElementById("lb-zoom").addEventListener("click", toggleLbZoom);
+    document.getElementById("lb-img").addEventListener("click", toggleLbZoom);
+    document.addEventListener("keydown", e => {
+      if (state.lightboxIdx < 0) return;
+      if (e.key === "Escape") closeLightbox();
+      else if (e.key === "ArrowLeft") openLightbox(state.lightboxIdx - 1);
+      else if (e.key === "ArrowRight") openLightbox(state.lightboxIdx + 1);
+    });
+
+    // =========================================================================
+    // TAB 4: RECORD VAULT (393 RECORDS)
+    // =========================================================================
+    function initRecordFilters() {
+      const sel = document.getElementById("rec-archive-select");
+      const archives = [...new Set(DATA.records.map(r => r.archive))].sort();
+      sel.innerHTML = `<option value="all">All Archives (${archives.length})</option>` + archives.map(a => `<option value="${esc(a)}">${esc(a)}</option>`).join("");
+    }
+    function getFilteredRecords() {
+      const q = state.recSearch.trim().toLowerCase();
+      return DATA.records.filter(r => {
+        if (state.recTier !== "all" && r.tier !== state.recTier) return false;
+        if (state.recBranch !== "all" && r.branch !== state.recBranch) return false;
+        if (state.recArchive !== "all" && r.archive !== state.recArchive) return false;
+        if (q && !`${r.person} ${r.place} ${r.summary} ${r.archive} ${r.type} ${r.date}`.toLowerCase().includes(q)) return false;
+        return true;
+      });
+    }
+    function renderRecords() {
+      const ct = DATA.meta.counts_by_tier || {};
+      const tiers = [
+        { id: "all", label: `All (${DATA.records.length})` },
+        { id: "Direct Verified", label: `Direct Verified (${ct["Direct Verified"] || 0})` },
+        { id: "Extended Clan", label: `Extended Clan (${ct["Extended Clan"] || 0})` },
+        { id: "Community Archive / Lead", label: `Community Archive (${ct["Community Archive / Lead"] || 0})` },
+      ];
+      document.getElementById("rec-tier-filters").innerHTML = tiers.map(t => `
+        <button class="pill-btn rec-tier-btn px-2.5 py-1 rounded-full border border-[var(--border)] bg-[var(--content)]" data-tier="${esc(t.id)}" data-active="${state.recTier === t.id}">${esc(t.label)}</button>
+      `).join("");
+      document.querySelectorAll(".rec-tier-btn").forEach(b => b.addEventListener("click", () => { state.recTier = b.dataset.tier; state.recLimit = 40; renderRecords(); }));
+
+      const cb = DATA.meta.counts_by_branch || {};
+      const branches = ["all","friedman","kornreich","bloom","grover","belfer","lawrence"];
+      document.getElementById("rec-branch-filters").innerHTML = branches.map(b => `
+        <button class="pill-btn rec-branch-btn px-2.5 py-1 rounded-full border border-[var(--border)] bg-[var(--content)]" data-branch="${b}" data-active="${state.recBranch === b}">${b === "all" ? "All Lines" : `${BRANCH_META[b].short} (${cb[b] || 0})`}</button>
+      `).join("");
+      document.querySelectorAll(".rec-branch-btn").forEach(b => b.addEventListener("click", () => { state.recBranch = b.dataset.branch; state.recLimit = 40; renderRecords(); }));
+
+      const list = getFilteredRecords();
+      const shown = list.slice(0, state.recLimit);
+      document.getElementById("rec-count-banner").textContent = `Showing ${shown.length} of ${list.length} matching records`;
+      document.getElementById("records-list").innerHTML = shown.map(r => `
+        <div class="p-3.5 rounded-xl border border-[var(--card-border)] bg-[var(--content)] space-y-1.5">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div class="flex items-center gap-1.5">${branchBadgeHtml(r.branch)} ${statusBadgeHtml(r.tier)}</div>
+            <span class="font-mono text-[11px] text-[var(--muted-foreground)]">${esc(r.id)} · ${esc(r.date)}</span>
+          </div>
+          <div class="font-semibold text-xs sm:text-sm text-[var(--foreground)]">${esc(r.person)}</div>
+          <div class="text-[11px] text-[var(--muted-foreground)]">${esc(r.archive)} · ${esc(r.type)}${r.place ? ` · ${esc(r.place)}` : ""}</div>
+          <p class="text-xs text-[var(--foreground)] leading-relaxed">${esc(r.summary)}</p>
+        </div>
+      `).join("");
+      document.getElementById("rec-load-more").classList.toggle("hidden", shown.length >= list.length);
+      document.getElementById("rec-load-all").classList.toggle("hidden", shown.length >= list.length);
+    }
+
+    // =========================================================================
+    // TAB 5: TIMELINE (1645–2027)
+    // =========================================================================
+    function renderTimeline() {
+      const branches = ["all","friedman","kornreich","bloom","grover","belfer","lawrence"];
+      document.getElementById("timeline-branch-filters").innerHTML = branches.map(b => `
+        <button class="pill-btn tl-branch-btn px-2.5 py-1 rounded-full border border-[var(--border)] bg-[var(--content)]" data-branch="${b}" data-active="${state.timelineBranch === b}">${b === "all" ? "All Milestones" : BRANCH_META[b].short}</button>
+      `).join("");
+      document.querySelectorAll(".tl-branch-btn").forEach(b => b.addEventListener("click", () => { state.timelineBranch = b.dataset.branch; renderTimeline(); }));
+      const items = DATA.timeline.filter(t => state.timelineBranch === "all" || t.branch === state.timelineBranch || t.branch === "self");
+      document.getElementById("timeline-list").innerHTML = items.map(t => `
+        <div class="relative">
+          <span class="w-3 h-3 rounded-full absolute -left-[31px] sm:-left-[39px] top-2 border-2 border-[var(--background)]" style="background:${branchColor(t.branch)};"></span>
+          <div class="p-4 rounded-xl border border-[var(--card-border)] bg-[var(--content)] space-y-1">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <span class="font-mono text-xs font-bold px-2 py-0.5 rounded bg-[var(--card)] border border-[var(--border)]">${esc(t.year)}</span>
+              ${branchBadgeHtml(t.branch)}
+            </div>
+            <h3 class="font-display font-bold text-sm sm:text-base text-[var(--foreground)]">${esc(t.title)}</h3>
+            <p class="text-xs sm:text-sm text-[var(--muted-foreground)] leading-relaxed">${esc(t.desc)}</p>
+          </div>
+        </div>
+      `).join("");
+    }
+
+    // =========================================================================
+    // TAB 6: STORY, SCORECARD & AUDIT
+    // =========================================================================
+    function renderGaps() {
+      const m = DATA.meta;
+      document.getElementById("story-kpis").innerHTML = [
+        { v: m.total_people, l: "Deduplicated Relatives", s: "12 generations (1645–2027)", c: "var(--primary)" },
+        { v: countAllPhotos(), l: "Verified Family Portraits", s: "From Michelle's & Peter's trees + public", c: "var(--chart-6)" },
+        { v: m.total_places, l: "Visitable Heritage Places", s: "NYC, Scranton, 9 UK hubs, Europe & Russia", c: "var(--chart-2)" },
+        { v: m.total_records, l: "Audited Archive Records", s: "1950 Census, Draft Cards, Civil & Parish", c: "var(--chart-5)" },
+      ].map(k => `
+        <div class="p-4 rounded-2xl border border-[var(--border)] bg-[var(--card)] space-y-0.5" style="box-shadow: var(--shadow-sm); border-top: 3px solid ${k.c};">
+          <div class="text-xs font-medium text-[var(--muted-foreground)]">${esc(k.l)}</div>
+          <div class="font-display text-2xl sm:text-3xl font-bold tabular-nums text-[var(--foreground)]">${esc(k.v)}</div>
+          <div class="text-[11px] text-[var(--muted-foreground)]">${esc(k.s)}</div>
+        </div>
+      `).join("");
+
+      const scorecards = [
+        { title: "Paternal Grandfather — Murray Philip Friedman (1927–2023)", depth: "4 Generations Verified", color: "var(--chart-4)", summary: "Murray's May 9, 1946 Draft Card (430 W. 119th St, UN 4-0400, WWII vet age 19) unlocked Isidore (b. ~1891–92 Poland, Tailor Shop Proprietor, 66 hrs/wk) & Beatrice (b. ~1900–01 Russia) Friedman on the April 6, 1950 Census at standing 430 W. 119th St, Apt 8, Morningside Heights." },
+        { title: "Paternal Grandmother — Estelle (Kornreich) Friedman (b. 1932)", depth: "7 Generations (back to 1823 Galicia)", color: "var(--chart-1)", summary: "Verified 1950 Census at standing 1073 Eastern Pkwy, Brooklyn: Leo Kornreich (1896–1998, age 102) & Frieda Werner (1900–2001, age 100) -> Solomon Werner (Brzozowiec, Poland) & Holocaust survivor Regina Ames (1880–1956) -> David & Esther Ames -> Lizer (1823) & Chavid Ames (linking to Scranton's Frank Family Circle!)." },
+        { title: "Maternal Grandfather — David Bloom (1942–2005)", depth: "5 Generations (Russia & Pidhaitsi, Ukraine)", color: "var(--chart-2)", summary: "David (high-school portrait now embedded!) -> Meyer Bloom (1915–1993, Oil Burner Repairman at standing 964 Belmont Ave) & Golda 'Gussie' Schechter (d. 1990) -> Louis Bloom & Anna Broder + Isaac & Anna Schechter (Podhajec / Pidhaitsi, Ukraine)." },
+        { title: "Maternal Grandmother — Carole Joyce (Grover) Bloom (1943–2026)", depth: "7 Generations (back to 1848 Lviv)", color: "var(--chart-3)", summary: "Arthur 'Buddy' Grover (1912–1964, 785 E 4th St) -> Irving Grover (1885 Pinsk, Belarus, 430 Ocean Pkwy) & Minnie Cohen (~1898 childhood portrait embedded!) + Ruth Schwartz (1918–1990) -> Henry Schwartz & Jeanette Glaser (1918 wedding portrait embedded!) -> Bessie Weintraub (1848 Lviv) & Wolfe/Goldie Epstein (1850)." },
+        { title: "Wife Dr. Esther A. Belfer & Baby Boy Friedman (Due Feb 5, 2027)", depth: "6 Generations · 49 Relatives Mapped", color: "var(--chart-5)", summary: "Alexei Leib Belfer (Tyumen -> Chernivtsi Hospital -> Kurgan -> BALM Therapy) -> Leib Belfer & Ruhel Melman -> Eliyahu Chaimovich -> Chaim Belfer (+ half-brother Gennedy Joutovsky -> Dr. Mikhail, Leonid & Dr. Boris); Rozalia Getzel Belfer -> Getzel Skop & Fayina Pozdnyakov -> Uri Skop & Leah Lifshitz + Naftul Pozdnyakov & Ruhel Shanin." },
+        { title: "Sister Michelle's Kids (Delilah, Chloe & Colin Roy [2026]) & Stephen Lawrence", depth: "11 Generations (1645–2026) · 184 UK Relatives · 31 UK Portraits", color: "var(--chart-6)", summary: "Extracted 100% of Peter James Lawrence's 1,133-person Ancestry tree! Four generations of Barming Master Builders (R. Lawrence & Sons est. 1902), Philip & May Lawrence's 1938/39 Kindertransport rescue of 11-year-old Helene Ingrid Gassmann at Matterdale, Maternity Nurse Doris Bayliss of Swiss Cottage Solihull, East Malling researcher Jeanne Kemp, Roy Clifford Lawrence (1929–2025), baby Colin Roy Lawrence (Jul 16, 2026), all 11 Collins siblings & 27 first cousins, back to 1645!" },
+      ];
+      document.getElementById("scorecard-grid").innerHTML = scorecards.map(s => `
+        <div class="p-4 rounded-xl border border-[var(--card-border)] bg-[var(--content)] space-y-1.5" style="border-left: 4px solid ${s.color};">
+          <div class="font-display font-bold text-sm text-[var(--foreground)]">${esc(s.title)}</div>
+          <div class="text-xs font-semibold" style="color:${s.color};">${esc(s.depth)}</div>
+          <p class="text-xs text-[var(--muted-foreground)] leading-relaxed">${esc(s.summary)}</p>
+        </div>
+      `).join("");
+
+      document.getElementById("audits-list").innerHTML = (DATA.audits || []).map((a, idx) => {
+        const col = a.severity === "ERROR" ? "var(--error)" : (["DUPLICATE","VERIFY"].includes(a.severity) ? "var(--warning)" : "var(--success)");
+        return `
+          <div class="p-3.5 rounded-xl border border-[var(--card-border)] bg-[var(--content)] space-y-1.5 text-xs sm:text-sm">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <span class="font-semibold text-[var(--foreground)]">${idx + 1}. ${esc(a.person)}</span>
+              <span class="px-2 py-0.5 rounded-full text-[11px] font-bold" style="background: color-mix(in srgb, ${col} 15%, transparent); color:${col};">${esc(a.severity)}</span>
+            </div>
+            <div class="text-[var(--muted-foreground)]"><strong>Finding:</strong> ${esc(a.issue)}</div>
+            <div class="p-2 rounded-lg bg-[var(--card)] border border-[var(--card-border)]"><strong style="color: var(--success);">Resolution:</strong> ${esc(a.fix)}</div>
+          </div>
+        `;
+      }).join("");
+
+      document.getElementById("gaps-list").innerHTML = (DATA.gaps || []).map(g => `
+        <div class="p-4 rounded-xl border border-[var(--card-border)] bg-[var(--content)] space-y-1.5 text-xs sm:text-sm">
+          <div class="flex items-center justify-between gap-2">
+            <span class="font-semibold text-[var(--foreground)]">${esc(g.branch)}</span>
+            <span class="px-2 py-0.5 rounded-full text-[11px] font-bold bg-[var(--card)] border border-[var(--border)] text-[var(--primary)]">${esc(g.priority)}</span>
+          </div>
+          <div class="font-medium text-[var(--foreground)]">${esc(g.gap)}</div>
+          <div class="text-xs text-[var(--muted-foreground)]">${esc(g.how_to_unlock)}</div>
+        </div>
+      `).join("");
+    }
+
+    function downloadCsv(rows, filename) {
+      const cols = ["id","branch","tier","archive","type","date","person","place","summary","citation"];
+      const csv = [cols.join(","), ...rows.map(r => cols.map(c => `"${String(r[c] ?? "").replace(/"/g, '""')}"`).join(","))].join("\n");
+      const blob = new Blob([csv], { type: "text/csv;charset=utf-8;" });
+      const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = filename;
+      document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+    }
+
+    // =========================================================================
+    // WIRE GLOBAL EVENTS & BOOT
+    // =========================================================================
+    document.querySelectorAll(".tab-btn").forEach(btn => btn.addEventListener("click", () => switchTab(btn.dataset.tab)));
+    document.querySelectorAll(".tree-mode-btn").forEach(btn => btn.addEventListener("click", () => switchTreeMode(btn.dataset.mode)));
+    document.getElementById("zoom-in").addEventListener("click", () => { state.zoom = Math.min(1.6, +(state.zoom + 0.14).toFixed(2)); applyZoom(); });
+    document.getElementById("zoom-out").addEventListener("click", () => { state.zoom = Math.max(0.32, +(state.zoom - 0.14).toFixed(2)); applyZoom(); });
+    document.getElementById("zoom-fit").addEventListener("click", fitTreeToScreen);
+    document.getElementById("zoom-center").addEventListener("click", () => centerOnPerson(state.selectedPersonId));
+    document.getElementById("btn-photos-only").addEventListener("click", () => { state.treePhotosOnly = !state.treePhotosOnly; updatePhotoBadge(); renderTree(); });
+    document.getElementById("tree-branch-select").addEventListener("change", e => { state.treeBranch = e.target.value; renderTree(); });
+    document.querySelectorAll(".map-region-btn").forEach(btn => btn.addEventListener("click", () => { state.mapRegion = btn.dataset.region; renderMapAndPlaces(); }));
+    document.getElementById("rec-search").addEventListener("input", e => { state.recSearch = e.target.value; state.recLimit = 40; renderRecords(); });
+    document.getElementById("rec-archive-select").addEventListener("change", e => { state.recArchive = e.target.value; state.recLimit = 40; renderRecords(); });
+    document.getElementById("rec-load-more").addEventListener("click", () => { state.recLimit += 60; renderRecords(); });
+    document.getElementById("rec-load-all").addEventListener("click", () => { state.recLimit = DATA.records.length; renderRecords(); });
+    document.getElementById("btn-export-csv").addEventListener("click", () => downloadCsv(DATA.records, "friedman_ancestry_393_records.csv"));
+    document.getElementById("btn-export-filtered").addEventListener("click", () => downloadCsv(getFilteredRecords(), "friedman_ancestry_filtered_records.csv"));
+    document.getElementById("btn-export-photos").addEventListener("click", () => {
+      const blob = new Blob([JSON.stringify(customPhotos, null, 2)], { type: "application/json" });
+      const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = "friedman_family_custom_photos.json";
+      document.body.appendChild(a); a.click(); a.remove();
+    });
+    document.getElementById("input-import-photos").addEventListener("change", e => {
+      const f = e.target.files && e.target.files[0]; if (!f) return;
+      const r = new FileReader();
+      r.onload = () => {
+        try {
+          const parsed = JSON.parse(r.result);
+          if (parsed && typeof parsed === "object") { customPhotos = Object.assign({}, customPhotos, parsed); saveCustomPhotos(); updatePhotoBadge(); selectPerson(state.selectedPersonId, false); }
+        } catch (_) {}
+      };
+      r.readAsText(f);
+    });
+    document.getElementById("close-person-modal").addEventListener("click", () => document.getElementById("person-modal").classList.add("hidden"));
+    document.getElementById("person-modal").addEventListener("click", e => { if (e.target.id === "person-modal") e.target.classList.add("hidden"); });
+
+    // Load data/ancestry.json and boot!
+    fetch("data/ancestry.json")
+      .then(r => { if (!r.ok) throw new Error(`HTTP ${r.status}`); return r.json(); })
+      .then(json => {
+        DATA = json;
+        LAYOUTS = json.layouts;
+        DATA.people.forEach(p => { peopleById[p.id] = p; });
+        document.getElementById("header-sub").textContent = `12 Generations (1645–2027) · ${DATA.people.length} People · ${countAllPhotos()} Portraits`;
+        document.getElementById("nav-cnt-places").textContent = `(${DATA.places.length})`;
+        document.getElementById("nav-cnt-docs").textContent = `(${(DATA.docs || []).length})`;
+        document.getElementById("nav-cnt-recs").textContent = `(${DATA.records.length})`;
+        updatePhotoBadge();
+        initRecordFilters();
+        selectPerson("P001", false);
+        document.getElementById("loading-splash").remove();
+      })
+      .catch(err => {
+        document.getElementById("loading-splash").innerHTML = `
+          <div class="p-6 max-w-md text-center space-y-2">
+            <div class="font-display text-lg font-bold text-[var(--error)]">Could not load family archive</div>
+            <div class="text-xs text-[var(--muted-foreground)]">${esc(err.message)} — if opening locally, serve via HTTP or open the GitHub Pages link.</div>
+          </div>
+        `;
+      });
+  </script>
+</body>
+</html>
