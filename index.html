@@ -10,6 +10,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
   <script src="https://cdn.tailwindcss.com"></script>
   <style>
     /* Warm Archival Linen Light Theme (Default) */
@@ -124,6 +126,52 @@
     /* Lightbox image zoom */
     .lightbox-img { transition: transform 180ms ease; cursor: zoom-in; }
     .lightbox-img.zoomed { transform: scale(2.05); cursor: zoom-out; transform-origin: center top; }
+    /* Real Leaflet Map theming + Infinite Canvas styling */
+    .leaflet-container {
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--content);
+    }
+    .leaflet-popup-content-wrapper {
+      background: var(--card);
+      color: var(--foreground);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      box-shadow: var(--shadow-md);
+    }
+    .leaflet-popup-tip { background: var(--card); }
+    .leaflet-tooltip.heritage-tip {
+      background: var(--card);
+      color: var(--foreground);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-size: 11px;
+      font-weight: 600;
+      padding: 3px 8px;
+      box-shadow: var(--shadow-sm);
+    }
+    .infinite-vp {
+      cursor: grab;
+      touch-action: none;
+      user-select: none;
+      -webkit-user-select: none;
+      background-color: var(--content);
+      background-image: radial-gradient(color-mix(in srgb, var(--muted-foreground) 24%, transparent) 1.2px, transparent 1.2px);
+      background-size: 24px 24px;
+    }
+    .infinite-vp.is-panning { cursor: grabbing; }
+    .map-pin-dot {
+      display: flex; align-items: center; justify-content: center;
+      border-radius: 9999px; border: 2.5px solid #ffffff;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.32);
+      transition: transform 140ms ease;
+    }
+    .map-pin-dot:hover { transform: scale(1.22); }
+    .map-pin-ring {
+      position: absolute; inset: -6px; border-radius: 9999px;
+      border: 2.5px solid currentColor;
+      animation: pulseRing 2s ease-out infinite;
+      pointer-events: none;
+    }
   </style>
 </head>
 <body class="overflow-x-hidden">
@@ -132,7 +180,7 @@
   <div id="loading-splash" class="fixed inset-0 z-50 flex flex-col items-center justify-center gap-3 bg-[var(--background)]">
     <div class="w-10 h-10 rounded-full border-2 border-[var(--border)] border-t-[var(--primary)] animate-spin"></div>
     <div class="font-display text-lg font-semibold text-[var(--foreground)]">Friedman · Belfer · Lawrence</div>
-    <div class="text-xs text-[var(--muted-foreground)]">Loading 351 relatives, 71 portraits &amp; 401 archive records…</div>
+    <div class="text-xs text-[var(--muted-foreground)]">Loading 422 relatives, 71 portraits &amp; 402 archive records…</div>
   </div>
 
   <!-- STICKY FULL-WIDTH APP SHELL HEADER -->
@@ -147,7 +195,7 @@
           Friedman · Belfer · Lawrence
         </div>
         <div id="header-sub" class="text-[11px] text-[var(--muted-foreground)] truncate hidden sm:block">
-          12 Generations (1645–2027) · 351 People · 71 Portraits
+          13 Generations (1645–2027) · 422 People · 71 Portraits
         </div>
       </div>
     </div>
@@ -164,7 +212,7 @@
         Originals <span class="opacity-75 font-mono text-[11px]" id="nav-cnt-docs">(16)</span>
       </button>
       <button class="tab-btn px-2.5 sm:px-3 py-1.5 rounded-lg text-xs font-semibold border border-transparent text-[var(--foreground)] hover:bg-[var(--accent)] whitespace-nowrap" data-tab="records" data-active="false">
-        Records <span class="opacity-75 font-mono text-[11px]" id="nav-cnt-recs">(401)</span>
+        Records <span class="opacity-75 font-mono text-[11px]" id="nav-cnt-recs">(402)</span>
       </button>
       <button class="tab-btn px-2.5 sm:px-3 py-1.5 rounded-lg text-xs font-semibold border border-transparent text-[var(--foreground)] hover:bg-[var(--accent)] whitespace-nowrap" data-tab="timeline" data-active="false">
         Timeline
@@ -214,29 +262,23 @@
     <div class="border-b border-[var(--border)] bg-[var(--card)] px-3 sm:px-5 py-2 flex flex-wrap items-center justify-between gap-2">
       <!-- View Selector Pills -->
       <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar max-w-full">
-        <button class="pill-btn tree-mode-btn px-2.5 py-1 rounded-lg text-xs font-medium border border-[var(--border)] bg-[var(--content)] text-[var(--foreground)] whitespace-nowrap" data-mode="pedigree" data-active="true">
-          Brett's Pedigree (56)
+        <button class="pill-btn tree-mode-btn px-2.5 py-1 rounded-lg text-xs font-medium border border-[var(--border)] bg-[var(--content)] text-[var(--foreground)] whitespace-nowrap" data-mode="friedman_all" data-active="true">
+          All Friedman·Kornreich·Bloom·Grover (191)
         </button>
-        <button class="pill-btn tree-mode-btn px-2.5 py-1 rounded-lg text-xs font-medium border border-[var(--border)] bg-[var(--content)] text-[var(--foreground)] whitespace-nowrap" data-mode="cousins" data-active="false">
-          Friedman·Bloom·Grover Cousins (56)
+        <button class="pill-btn tree-mode-btn px-2.5 py-1 rounded-lg text-xs font-medium border border-[var(--border)] bg-[var(--content)] text-[var(--foreground)] whitespace-nowrap" data-mode="unified_all" data-active="false">
+          EVERYONE Unified (422)
         </button>
-        <button class="pill-btn tree-mode-btn px-2.5 py-1 rounded-lg text-xs font-medium border border-[var(--border)] bg-[var(--content)] text-[var(--foreground)] whitespace-nowrap" data-mode="belfer" data-active="false">
-          Esther Belfer Pedigree (24)
+        <button class="pill-btn tree-mode-btn px-2.5 py-1 rounded-lg text-xs font-medium border border-[var(--border)] bg-[var(--content)] text-[var(--foreground)] whitespace-nowrap" data-mode="pedigree" data-active="false">
+          Direct Pedigree (56)
         </button>
-        <button class="pill-btn tree-mode-btn px-2.5 py-1 rounded-lg text-xs font-medium border border-[var(--border)] bg-[var(--content)] text-[var(--foreground)] whitespace-nowrap" data-mode="belfer_clan" data-active="false">
-          Belfer·Skop·Pozdnyakov Clan (53)
+        <button class="pill-btn tree-mode-btn px-2.5 py-1 rounded-lg text-xs font-medium border border-[var(--border)] bg-[var(--content)] text-[var(--foreground)] whitespace-nowrap" data-mode="belfer_all" data-active="false">
+          All Belfer·Skop·Pozdnyakov (53)
         </button>
-        <button class="pill-btn tree-mode-btn px-2.5 py-1 rounded-lg text-xs font-medium border border-[var(--border)] bg-[var(--content)] text-[var(--foreground)] whitespace-nowrap" data-mode="lawrence" data-active="false">
-          Stephen Lawrence UK (77)
-        </button>
-        <button class="pill-btn tree-mode-btn px-2.5 py-1 rounded-lg text-xs font-medium border border-[var(--border)] bg-[var(--content)] text-[var(--foreground)] whitespace-nowrap" data-mode="lawrence_clan" data-active="false">
-          Lawrence &amp; Collins Clan (95)
-        </button>
-        <button class="pill-btn tree-mode-btn px-2.5 py-1 rounded-lg text-xs font-medium border border-[var(--border)] bg-[var(--content)] text-[var(--foreground)] whitespace-nowrap" data-mode="clan" data-active="false">
-          Frank–Ames Clan (30)
+        <button class="pill-btn tree-mode-btn px-2.5 py-1 rounded-lg text-xs font-medium border border-[var(--border)] bg-[var(--content)] text-[var(--foreground)] whitespace-nowrap" data-mode="lawrence_all" data-active="false">
+          All Lawrence·Collins·Kemp UK (185)
         </button>
         <button class="pill-btn tree-mode-btn px-2.5 py-1 rounded-lg text-xs font-medium border border-[var(--border)] bg-[var(--content)] text-[var(--foreground)] whitespace-nowrap" data-mode="roster" data-active="false">
-          All 351 Roster
+          All 422 Roster
         </button>
       </div>
 
@@ -244,19 +286,19 @@
       <div class="flex items-center gap-2 flex-wrap sm:flex-nowrap ml-auto">
         <div class="relative">
           <input id="tree-search" type="search" autocomplete="off"
-            placeholder="Find anyone (e.g. Colin, Ingrid, Murray, Bayliss)…"
-            class="w-48 sm:w-60 px-3 py-1 rounded-lg text-xs bg-[var(--content)] border border-[var(--border)] text-[var(--foreground)] placeholder:text-[var(--placeholder)] focus:outline-none focus:border-[var(--primary)]" />
-          <div id="search-results-pop" class="hidden absolute right-0 sm:left-0 mt-1 w-72 max-h-72 overflow-y-auto rounded-xl border border-[var(--border)] bg-[var(--card)] p-1 z-40 text-xs" style="box-shadow: var(--shadow-md);"></div>
+            placeholder="Find anyone (Cindy, Zac, Kornrich, Liebman, Jones)…"
+            class="w-48 sm:w-64 px-3 py-1 rounded-lg text-xs bg-[var(--content)] border border-[var(--border)] text-[var(--foreground)] placeholder:text-[var(--placeholder)] focus:outline-none focus:border-[var(--primary)]" />
+          <div id="search-results-pop" class="hidden absolute right-0 sm:left-0 mt-1 w-80 max-h-80 overflow-y-auto rounded-xl border border-[var(--border)] bg-[var(--card)] p-1 z-40 text-xs" style="box-shadow: var(--shadow-md);"></div>
         </div>
         <button id="btn-photos-only" class="pill-btn px-2.5 py-1 rounded-lg text-xs font-medium border border-[var(--border)] bg-[var(--content)] text-[var(--foreground)] whitespace-nowrap" data-active="false">
           Photos (71)
         </button>
         <select id="tree-branch-select" class="px-2 py-1 rounded-lg text-xs border border-[var(--border)] bg-[var(--content)] text-[var(--foreground)] focus:outline-none">
-          <option value="all">All 6 Lines (351)</option>
+          <option value="all">All 6 Lines (422)</option>
           <option value="friedman">Friedman</option>
-          <option value="kornreich">Kornreich / Werner / Frank</option>
-          <option value="bloom">Bloom / Schechter</option>
-          <option value="grover">Grover / Schwartz / Glaser</option>
+          <option value="kornreich">Kornreich / Werner / Frank / Liebman</option>
+          <option value="bloom">Bloom / Schechter / Molin</option>
+          <option value="grover">Grover / Jones / Schwartz / Spitzer</option>
           <option value="belfer">Belfer / Skop / Pozdnyakov (51)</option>
           <option value="lawrence">Lawrence / Collins / Kemp UK (184)</option>
         </select>
@@ -266,30 +308,38 @@
       </div>
     </div>
 
-    <!-- Edge-to-Edge Canvas + Collapsible Desktop Inspector -->
+    <!-- Edge-to-Edge Infinite Canvas + Collapsible Desktop Inspector -->
     <div id="tree-workspace-grid" class="tree-workspace w-full flex min-w-0 relative">
-      <!-- Main SVG Canvas Area -->
-      <div id="tree-svg-wrap" class="flex-1 min-w-0 h-full relative canvas-grid overflow-hidden">
-        <div id="tree-viewport" class="w-full h-full overflow-auto svg-grab">
-          <svg id="tree-svg" class="block"></svg>
+      <!-- Main Infinite Pan/Zoom SVG Canvas Area -->
+      <div id="tree-svg-wrap" class="flex-1 min-w-0 h-full relative overflow-hidden">
+        <div id="tree-viewport" class="w-full h-full relative overflow-hidden infinite-vp">
+          <div id="tree-stage" style="position: absolute; left: 0; top: 0; transform-origin: 0 0; will-change: transform;">
+            <svg id="tree-svg" class="block" style="overflow: visible;"></svg>
+          </div>
+        </div>
+
+        <!-- Subtle Infinite Canvas Hint Pill (Top-Right) -->
+        <div class="hidden md:flex items-center gap-2 absolute top-3 right-3 px-3 py-1 rounded-full border border-[var(--border)] bg-[var(--card)]/90 backdrop-blur text-[11px] text-[var(--muted-foreground)] pointer-events-none" style="box-shadow: var(--shadow-sm);">
+          <span>Drag or scroll freely in any direction · Pinch / Ctrl+scroll to zoom · Click anyone to trace lineage</span>
         </div>
 
         <!-- Floating Zoom & Pan Toolbar (Bottom-Left) -->
-        <div id="tree-zoom-controls" class="absolute bottom-4 left-4 flex items-center gap-1 px-2 py-1.5 rounded-xl border border-[var(--border)] bg-[var(--card)]/95 backdrop-blur text-xs" style="box-shadow: var(--shadow-md);">
+        <div id="tree-zoom-controls" class="absolute bottom-4 left-4 flex items-center gap-1 px-2 py-1.5 rounded-xl border border-[var(--border)] bg-[var(--card)]/95 backdrop-blur text-xs z-20" style="box-shadow: var(--shadow-md);">
           <button id="zoom-out" class="w-7 h-7 rounded-lg hover:bg-[var(--accent)] font-bold text-sm text-[var(--foreground)]" title="Zoom out">−</button>
-          <span id="zoom-label" class="font-mono tabular-nums text-[var(--muted-foreground)] w-11 text-center">82%</span>
+          <span id="zoom-label" class="font-mono tabular-nums text-[var(--muted-foreground)] w-11 text-center">78%</span>
           <button id="zoom-in" class="w-7 h-7 rounded-lg hover:bg-[var(--accent)] font-bold text-sm text-[var(--foreground)]" title="Zoom in">+</button>
           <div class="w-px h-4 bg-[var(--border)] mx-0.5"></div>
-          <button id="zoom-fit" class="px-2 py-1 rounded-lg hover:bg-[var(--accent)] font-medium text-[var(--foreground)]" title="Fit entire tree to screen">Fit</button>
-          <button id="zoom-center" class="px-2 py-1 rounded-lg hover:bg-[var(--accent)] font-medium text-[var(--foreground)] hidden sm:inline" title="Center on selected person">Center</button>
+          <button id="zoom-fit" class="px-2 py-1 rounded-lg hover:bg-[var(--accent)] font-medium text-[var(--foreground)]" title="Fit entire tree to screen">Fit All</button>
+          <button id="zoom-center" class="px-2 py-1 rounded-lg hover:bg-[var(--accent)] font-medium text-[var(--foreground)]" title="Center on selected person">Center</button>
+          <button id="zoom-brett" class="px-2 py-1 rounded-lg hover:bg-[var(--accent)] font-medium text-[var(--primary)] hidden sm:inline" title="Jump back to Brett">Brett</button>
         </div>
 
-        <!-- Floating Branch Legend Pill (Bottom-Right — never overlaps top cards!) -->
-        <div class="hidden xl:flex items-center gap-3 absolute bottom-4 right-4 px-3.5 py-1.5 rounded-full border border-[var(--border)] bg-[var(--card)]/92 backdrop-blur text-[11px] text-[var(--muted-foreground)] pointer-events-none" style="box-shadow: var(--shadow-sm);">
+        <!-- Floating Branch Legend Pill (Bottom-Right) -->
+        <div class="hidden xl:flex items-center gap-3 absolute bottom-4 right-4 px-3.5 py-1.5 rounded-full border border-[var(--border)] bg-[var(--card)]/92 backdrop-blur text-[11px] text-[var(--muted-foreground)] pointer-events-none z-20" style="box-shadow: var(--shadow-sm);">
           <span class="inline-flex items-center gap-1"><span class="w-2 h-2 rounded-full" style="background: var(--chart-4);"></span>Friedman</span>
           <span class="inline-flex items-center gap-1"><span class="w-2 h-2 rounded-full" style="background: var(--chart-1);"></span>Kornreich/Frank</span>
           <span class="inline-flex items-center gap-1"><span class="w-2 h-2 rounded-full" style="background: var(--chart-2);"></span>Bloom</span>
-          <span class="inline-flex items-center gap-1"><span class="w-2 h-2 rounded-full" style="background: var(--chart-3);"></span>Grover/Schwartz</span>
+          <span class="inline-flex items-center gap-1"><span class="w-2 h-2 rounded-full" style="background: var(--chart-3);"></span>Grover/Jones</span>
           <span class="inline-flex items-center gap-1"><span class="w-2 h-2 rounded-full" style="background: var(--chart-5);"></span>Belfer/Skop</span>
           <span class="inline-flex items-center gap-1"><span class="w-2 h-2 rounded-full" style="background: var(--chart-6);"></span>Lawrence UK</span>
         </div>
@@ -304,14 +354,13 @@
   </section>
 
   <!-- ====================================================================== -->
-  <!-- TAB 2: FULL-SCREEN INTERACTIVE HERITAGE MAP (44 PLACES)                -->
-  <!-- ====================================================================== -->
+  <!-- TAB 2: FULL-SCREEN REAL INTERACTIVE WORLD HERITAGE MAP (46 PLACES) -->
   <section id="panel-map" class="hidden w-full max-w-[1680px] mx-auto p-3 sm:p-5 space-y-4">
     <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-3 sm:p-4 space-y-3" style="box-shadow: var(--shadow-sm);">
       <div class="flex flex-wrap items-center justify-between gap-2.5">
         <div id="map-region-tabs" class="flex flex-wrap items-center gap-1.5 text-xs">
           <button class="pill-btn map-region-btn px-3 py-1.5 rounded-lg font-medium border border-[var(--border)] bg-[var(--content)]" data-region="overview" data-active="true">
-            Transatlantic Trail (44)
+            World Trail (46)
           </button>
           <button class="pill-btn map-region-btn px-3 py-1.5 rounded-lg font-medium border border-[var(--border)] bg-[var(--content)]" data-region="nynj" data-active="false">
             NYC, Long Island &amp; NJ
@@ -319,35 +368,45 @@
           <button class="pill-btn map-region-btn px-3 py-1.5 rounded-lg font-medium border border-[var(--border)] bg-[var(--content)]" data-region="pa" data-active="false">
             Scranton &amp; PA
           </button>
+          <button class="pill-btn map-region-btn px-3 py-1.5 rounded-lg font-medium border border-[var(--border)] bg-[var(--content)]" data-region="south" data-active="false">
+            Atlanta &amp; FL
+          </button>
           <button class="pill-btn map-region-btn px-3 py-1.5 rounded-lg font-medium border border-[var(--border)] bg-[var(--content)]" data-region="uk" data-active="false">
-            England — Kent, Solihull &amp; Norfolk (9)
+            England (9 Hubs)
           </button>
           <button class="pill-btn map-region-btn px-3 py-1.5 rounded-lg font-medium border border-[var(--border)] bg-[var(--content)]" data-region="europe" data-active="false">
-            Eastern Europe &amp; Russia
+            Poland, Ukraine &amp; Belarus
+          </button>
+          <button class="pill-btn map-region-btn px-3 py-1.5 rounded-lg font-medium border border-[var(--border)] bg-[var(--content)]" data-region="russia_asia" data-active="false">
+            Russia &amp; China
           </button>
         </div>
-        <div id="map-branch-filters" class="flex flex-wrap items-center gap-1.5 text-xs"></div>
+        <div class="flex flex-wrap items-center gap-2 text-xs">
+          <div id="map-branch-filters" class="flex flex-wrap items-center gap-1"></div>
+          <div class="inline-flex rounded-lg border border-[var(--border)] bg-[var(--content)] p-0.5">
+            <button id="btn-map-streets" class="pill-btn px-2.5 py-1 rounded-md text-[11px] font-medium" data-active="true">Street Map</button>
+            <button id="btn-map-sat" class="pill-btn px-2.5 py-1 rounded-md text-[11px] font-medium" data-active="false">Satellite</button>
+          </div>
+        </div>
       </div>
 
-      <div class="grid grid-cols-1 lg:grid-cols-[1.45fr_1fr] gap-4 items-start">
+      <div class="grid grid-cols-1 lg:grid-cols-[1.55fr_1fr] gap-4 items-start">
         <div class="space-y-3 min-w-0">
           <div class="rounded-xl border border-[var(--card-border)] bg-[var(--content)] overflow-hidden">
             <div class="px-3.5 py-2 border-b border-[var(--card-border)] flex items-center justify-between gap-2 text-xs">
               <span id="map-caption" class="font-medium text-[var(--foreground)]"></span>
-              <span class="text-[var(--muted-foreground)] shrink-0">Click any pin</span>
+              <span class="text-[var(--muted-foreground)] shrink-0">Zoom &amp; pan real map · Click any pin</span>
             </div>
-            <div class="p-2">
-              <svg id="heritage-map-svg" viewBox="0 0 760 440" class="w-full h-auto block"></svg>
-            </div>
+            <div id="heritage-leaflet-map" class="w-full h-[500px] lg:h-[580px] relative z-0"></div>
           </div>
           <div id="place-detail-card" class="rounded-xl border border-[var(--card-border)] bg-[var(--content)] p-4 space-y-2.5"></div>
         </div>
         <div class="space-y-2 min-w-0">
           <div class="flex items-center justify-between text-xs text-[var(--muted-foreground)] px-1">
-            <span id="places-count-label">Showing 44 visitable places</span>
-            <span>All pins include Google Maps links</span>
+            <span id="places-count-label">Showing 46 visitable places</span>
+            <span>Click any place to fly there</span>
           </div>
-          <div id="places-list" class="space-y-2 max-h-[680px] overflow-y-auto pr-1"></div>
+          <div id="places-list" class="space-y-2 max-h-[760px] overflow-y-auto pr-1"></div>
         </div>
       </div>
     </div>
@@ -568,15 +627,18 @@
 
     const state = {
       activeTab: "tree",
-      treeMode: "pedigree",
+      treeMode: "friedman_all",
       treeBranch: "all",
       treePhotosOnly: false,
       treeSearch: "",
       selectedPersonId: "P001",
       drawerOpen: true,
-      zoom: 0.82,
+      zoom: 0.78,
+      panX: 160,
+      panY: 100,
       mapRegion: "overview",
       mapBranch: "all",
+      mapStyle: "streets",
       selectedPlaceId: "PL41",
       docsBranch: "all",
       lightboxIdx: -1,
@@ -624,32 +686,32 @@
         const el = document.getElementById(`panel-${t}`);
         if (el) el.classList.toggle("hidden", t !== tab);
       });
-      if (tab === "map") renderMapAndPlaces();
+      if (tab === "map") renderMapAndPlaces(true, false);
       if (tab === "docs") renderDocs();
       if (tab === "records") renderRecords();
       if (tab === "timeline") renderTimeline();
       if (tab === "gaps") renderGaps();
     }
 
-    function switchTreeMode(mode) {
+    function switchTreeMode(mode, focusPid) {
       state.treeMode = mode;
       document.querySelectorAll(".tree-mode-btn").forEach(b => b.dataset.active = (b.dataset.mode === mode) ? "true" : "false");
-      state.zoom = (mode === "belfer_clan" || mode === "cousins" || mode === "lawrence_clan" || mode === "lawrence") ? 0.76 : 0.86;
+      state.zoom = (mode === "unified_all") ? 0.68 : (mode === "friedman_all" || mode === "lawrence_all") ? 0.76 : 0.84;
       renderTree();
-      const vp = document.getElementById("tree-viewport");
-      if (vp) { vp.scrollLeft = 0; vp.scrollTop = 0; }
+      if (mode !== "roster") {
+        const anchor = focusPid || (activePosMap()[state.selectedPersonId] ? state.selectedPersonId : (activePosMap()["P001"] ? "P001" : (activePosMap()["P101"] ? "P101" : (activePosMap()["P201"] ? "P201" : Object.keys(activePosMap())[0]))));
+        requestAnimationFrame(() => centerOnPerson(anchor, false));
+      }
     }
 
     function activePosMap() {
       if (!LAYOUTS) return {};
       const m = state.treeMode;
-      if (m === "pedigree") return LAYOUTS.PEDIGREE_POS;
-      if (m === "cousins") return LAYOUTS.COUSINS_POS;
-      if (m === "belfer") return LAYOUTS.BELFER_POS;
-      if (m === "belfer_clan") return LAYOUTS.BELFER_CLAN_POS;
-      if (m === "lawrence") return LAYOUTS.LAWRENCE_POS;
-      if (m === "lawrence_clan") return LAYOUTS.LAWRENCE_CLAN_POS;
-      if (m === "clan") return LAYOUTS.CLAN_POS;
+      if (m === "friedman_all") return LAYOUTS.EXHAUSTIVE_FRIEDMAN_POS || {};
+      if (m === "unified_all") return LAYOUTS.UNIFIED_ALL_POS || {};
+      if (m === "pedigree") return LAYOUTS.PEDIGREE_POS || {};
+      if (m === "belfer_all") return LAYOUTS.EXHAUSTIVE_BELFER_POS || {};
+      if (m === "lawrence_all") return LAYOUTS.EXHAUSTIVE_LAWRENCE_POS || {};
       return {};
     }
 
@@ -664,16 +726,54 @@
       return true;
     }
 
+    // Compute full connected lineage spotlight set (ancestors + descendants + spouses + siblings) for selected person
+    function computeSpotlightSet(rootId) {
+      const s = new Set();
+      if (!rootId || !peopleById[rootId]) return s;
+      s.add(rootId);
+      // Direct spouses
+      (peopleById[rootId].spouses || []).forEach(sp => s.add(sp));
+      // Full siblings (share any parent)
+      const rootPars = new Set(peopleById[rootId].parents || []);
+      if (rootPars.size) {
+        DATA.people.forEach(p => {
+          if ((p.parents || []).some(par => rootPars.has(par))) s.add(p.id);
+        });
+      }
+      // All ancestors
+      const aq = [rootId];
+      while (aq.length) {
+        const cur = aq.pop();
+        (peopleById[cur]?.parents || []).forEach(par => {
+          if (!s.has(par)) { s.add(par); aq.push(par); }
+        });
+      }
+      // All descendants (and their spouses)
+      const dq = [rootId];
+      const seenD = new Set([rootId]);
+      while (dq.length) {
+        const cur = dq.pop();
+        DATA.people.forEach(p => {
+          if ((p.parents || []).includes(cur) && !seenD.has(p.id)) {
+            seenD.add(p.id); s.add(p.id); dq.push(p.id);
+            (p.spouses || []).forEach(sp => s.add(sp));
+          }
+        });
+      }
+      return s;
+    }
+
     // =========================================================================
-    // TAB 1: FULL-SCREEN SVG TREE RENDERER
+    // TAB 1: INFINITE CANVAS SVG TREE RENDERER (ORTHOGONAL FAMILY BUS ROUTING)
     // =========================================================================
     let lastRenderedCoords = {};
 
-    function buildSvgNode(p, x, y, nw, nh) {
+    function buildSvgNode(p, x, y, nw, nh, spotlight) {
       const col = branchColor(p.branch);
       const sel = state.selectedPersonId === p.id;
       const match = personMatchesFilter(p);
-      const op = match ? 1 : 0.22;
+      const inSpot = spotlight && spotlight.size > 1 && spotlight.has(p.id);
+      const op = !match ? 0.18 : 1;
       const dash = isSecondaryStatus(p.status) ? `stroke-dasharray="5 3"` : "";
       const photo = getPhoto(p);
       const cx = x + 33, cy = y + nh / 2, r = 21;
@@ -681,10 +781,12 @@
         ? `<image href="${photo}" x="${cx - r}" y="${cy - r}" width="${r*2}" height="${r*2}" preserveAspectRatio="xMidYMid slice" clip-path="url(#av-${p.id})"/><circle cx="${cx}" cy="${cy}" r="${r}" fill="none" stroke="${col}" stroke-width="2"/>`
         : `<circle cx="${cx}" cy="${cy}" r="${r}" fill="color-mix(in srgb, ${col} 16%, var(--card))" stroke="${col}" stroke-width="1.8"/><text x="${cx}" y="${cy + 4.5}" text-anchor="middle" font-size="12" font-weight="700" fill="${col}">${esc(getInitials(p))}</text>`;
       const sub = p.occupation ? trunc(p.occupation, 26) : trunc(p.birth_place || p.death_place || BRANCH_META[p.branch]?.short || "", 26);
+      const strokeCol = sel ? "var(--primary)" : (inSpot ? col : "var(--border)");
+      const strokeW = sel ? 2.8 : (inSpot ? 1.9 : 1.15);
       return `
         <g class="node-card" data-person-id="${p.id}" opacity="${op}">
           <rect x="${x}" y="${y}" width="${nw}" height="${nh}" rx="11" fill="var(--card)"
-            stroke="${sel ? "var(--primary)" : "var(--border)"}" stroke-width="${sel ? 2.6 : 1.2}" ${dash} />
+            stroke="${strokeCol}" stroke-width="${strokeW}" ${dash} />
           <rect x="${x}" y="${y}" width="5" height="${nh}" rx="2.5" fill="${col}"/>
           ${avatar}
           <text x="${x + 63}" y="${y + 24}" font-size="13" font-weight="700" fill="var(--foreground)">${esc(trunc(p.name, 22))}</text>
@@ -695,21 +797,26 @@
     }
 
     function renderHorizontalPedigree(svg, posMap, genHeaders, spousePairs, opts = {}) {
-      const NW = opts.nw || 252, NH = opts.nh || 76, COL_STEP = opts.colStep || 286, ROW_STEP = opts.rowStep || 88;
-      const PAD_X = 32, PAD_Y = 64;
-      const maxCol = Math.max(...Object.values(posMap).map(v => v.col));
-      const maxRow = Math.max(...Object.values(posMap).map(v => v.row));
+      const NW = opts.nw || 252, NH = opts.nh || 76, COL_STEP = opts.colStep || 308, ROW_STEP = opts.rowStep || 88;
+      const PAD_X = 64, PAD_Y = 72;
+      const vals = Object.values(posMap);
+      if (!vals.length) { svg.innerHTML = ""; return; }
+      const maxCol = Math.max(...vals.map(v => v.col));
+      const maxRow = Math.max(...vals.map(v => v.row));
       const width = PAD_X * 2 + maxCol * COL_STEP + NW;
-      const height = PAD_Y + (maxRow + 1.45) * ROW_STEP + (opts.extraBottom || 44);
+      const height = PAD_Y + (maxRow + 1.5) * ROW_STEP + (opts.extraBottom || 48);
       svg.setAttribute("data-base-w", width);
       svg.setAttribute("data-base-h", height);
+      svg.setAttribute("width", width);
+      svg.setAttribute("height", height);
       svg.setAttribute("viewBox", `0 0 ${width} ${height}`);
 
       const coords = {};
       Object.entries(posMap).forEach(([id, pos]) => {
-        coords[id] = { x: PAD_X + pos.col * COL_STEP, y: PAD_Y + pos.row * ROW_STEP, w: NW, h: NH };
+        coords[id] = { x: PAD_X + pos.col * COL_STEP, y: PAD_Y + pos.row * ROW_STEP, w: NW, h: NH, col: pos.col };
       });
       lastRenderedCoords = coords;
+      const spotlight = computeSpotlightSet(state.selectedPersonId);
 
       let defs = `<defs>`;
       Object.keys(posMap).forEach(id => {
@@ -718,111 +825,139 @@
       });
       defs += `</defs>`;
 
+      // Column headers
       let html = defs + `<g>`;
       genHeaders.forEach((lbl, i) => {
+        if (i > maxCol) return;
         const gx = PAD_X + i * COL_STEP;
-        html += `<text x="${gx + 4}" y="42" font-size="12" font-weight="600" fill="var(--muted-foreground)">${esc(lbl)}</text>`;
-        html += `<line x1="${gx}" y1="50" x2="${gx + NW}" y2="50" stroke="var(--border)" stroke-width="1"/>`;
-      });
-      (opts.bandLabels || []).forEach(b => {
-        const by = PAD_Y + b.row * ROW_STEP - 14;
-        html += `<line x1="${PAD_X}" y1="${by - 14}" x2="${width - PAD_X}" y2="${by - 14}" stroke="var(--border)" stroke-width="1" stroke-dasharray="4 4"/>`;
-        html += `<text x="${PAD_X}" y="${by}" font-size="12" font-weight="700" fill="var(--primary)">${esc(b.text)}</text>`;
+        html += `<text x="${gx + 4}" y="40" font-size="12" font-weight="700" fill="var(--muted-foreground)">${esc(lbl)}</text>`;
+        html += `<line x1="${gx}" y1="49" x2="${gx + NW}" y2="49" stroke="var(--border)" stroke-width="1.2"/>`;
       });
       html += `</g><g fill="none">`;
 
-      Object.keys(posMap).forEach(cid => {
-        const p = peopleById[cid];
-        if (!p) return;
-        const cPos = coords[cid];
-        (p.parents || []).forEach(pid => {
-          if (!coords[pid]) return;
-          const pPos = coords[pid];
-          const x1 = cPos.x + NW, y1 = cPos.y + NH / 2;
-          const x2 = pPos.x, y2 = pPos.y + NH / 2;
-          const mx = (x1 + x2) / 2;
-          const dimmed = !personMatchesFilter(p) && !personMatchesFilter(peopleById[pid]);
-          const col = branchColor(peopleById[pid].branch);
-          const isUncertain = opts.dashedPairs && opts.dashedPairs.some(([a, b]) => a === cid && b === pid);
-          const dash = (isSecondaryStatus(peopleById[pid].status) || isUncertain) ? `stroke-dasharray="5 4"` : "";
-          html += `<path d="M ${x1} ${y1} C ${mx} ${y1}, ${mx} ${y2}, ${x2} ${y2}" stroke="${col}" stroke-width="${state.selectedPersonId === cid || state.selectedPersonId === pid ? 2.8 : 1.7}" ${dash} opacity="${dimmed ? 0.14 : 0.72}"/>`;
-        });
-      });
-
+      // 1. Draw ALL Spouse Marriage Connectors (crisp terracotta dashed line + heart/diamond midpoint dot)
       (spousePairs || []).forEach(([a, b]) => {
         if (!coords[a] || !coords[b]) return;
         const top = coords[a].y < coords[b].y ? coords[a] : coords[b];
         const bot = coords[a].y < coords[b].y ? coords[b] : coords[a];
-        const cx = top.x + NW / 2;
-        html += `<line x1="${cx}" y1="${top.y + NH}" x2="${cx}" y2="${bot.y}" stroke="var(--primary)" stroke-width="2" stroke-dasharray="4 3" opacity="0.85"/>`;
+        const hi = spotlight.has(a) && spotlight.has(b);
+        const dimmed = !personMatchesFilter(peopleById[a]) && !personMatchesFilter(peopleById[b]);
+        const op = dimmed ? 0.14 : (hi ? 0.95 : 0.72);
+        const sw = hi ? 2.6 : 1.9;
+        if (Math.abs(top.x - bot.x) < 5) {
+          const cx = top.x + NW / 2;
+          const dy = bot.y - (top.y + NH);
+          if (dy <= ROW_STEP * 1.6) {
+            html += `<line x1="${cx}" y1="${top.y + NH}" x2="${cx}" y2="${bot.y}" stroke="var(--primary)" stroke-width="${sw}" stroke-dasharray="4 3" opacity="${op}"/>`;
+            html += `<circle cx="${cx}" cy="${top.y + NH + dy / 2}" r="3" fill="var(--primary)" opacity="${op}"/>`;
+          } else {
+            // Route neatly on the right edge if separated by another spouse
+            const rx = top.x + NW + 8;
+            html += `<path d="M ${top.x + NW} ${top.y + NH/2} L ${rx} ${top.y + NH/2} L ${rx} ${bot.y + NH/2} L ${bot.x + NW} ${bot.y + NH/2}" stroke="var(--primary)" stroke-width="${sw}" stroke-dasharray="4 3" opacity="${op}"/>`;
+          }
+        } else {
+          // Cross-column marriage
+          const x1 = top.x + NW/2, y1 = top.y + NH/2, x2 = bot.x + NW/2, y2 = bot.y + NH/2;
+          html += `<path d="M ${x1} ${y1} Q ${(x1+x2)/2} ${(y1+y2)/2 - 24} ${x2} ${y2}" stroke="var(--primary)" stroke-width="${sw}" stroke-dasharray="4 3" opacity="${op}"/>`;
+        }
       });
 
+      // 2. Group ALL Children by exact Parent-Set to draw CLEAN ORTHOGONAL SIBLING/COUSIN BUS LINES!
+      // Every child connects from its parents' midpoint -> staggered gutter spine -> every sibling!
+      const famGroups = new Map();
+      Object.keys(posMap).forEach(cid => {
+        const p = peopleById[cid];
+        if (!p) return;
+        const pars = (p.parents || []).filter(pid => !!coords[pid]).sort();
+        if (!pars.length) return;
+        const key = pars.join("+");
+        if (!famGroups.has(key)) famGroups.set(key, { pars, kids: [] });
+        famGroups.get(key).kids.push(cid);
+      });
+
+      // Stagger vertical bus X-lanes cleanly inside each column gutter so parallel sibling buses never overlap!
+      const gutterCounts = {};
+      const normalPaths = [];
+      const hiPaths = [];
+
+      famGroups.forEach(({ pars, kids }) => {
+        // Parent anchor: midpoint of parents in the parent column
+        const pCoords = pars.map(pid => coords[pid]);
+        const pLeftX = Math.min(...pCoords.map(c => c.x));
+        const pMinY = Math.min(...pCoords.map(c => c.y + NH / 2));
+        const pMaxY = Math.max(...pCoords.map(c => c.y + NH / 2));
+        const pMidY = (pMinY + pMaxY) / 2;
+
+        // Child column right edge
+        const kCoords = kids.map(kid => coords[kid]);
+        const kRightX = Math.max(...kCoords.map(c => c.x + NW));
+        const colSpan = Math.round((pLeftX - kRightX) / COL_STEP);
+
+        const primaryPar = peopleById[pars[0]];
+        const col = branchColor(primaryPar ? primaryPar.branch : "self");
+        const isUncertain = opts.dashedPairs && kids.some(kid => pars.some(par => opts.dashedPairs.some(([a, b]) => a === kid && b === par)));
+        const anySecondary = pars.every(pid => isSecondaryStatus(peopleById[pid]?.status));
+        const dash = (anySecondary || isUncertain) ? `stroke-dasharray="5 4"` : "";
+
+        const anyHi = kids.some(k => spotlight.has(k)) && pars.some(p => spotlight.has(p));
+        const allDim = kids.every(k => !personMatchesFilter(peopleById[k])) && pars.every(p => !personMatchesFilter(peopleById[p]));
+        const op = allDim ? 0.12 : (anyHi ? 0.96 : 0.62);
+        const sw = anyHi ? 2.6 : 1.55;
+
+        let d = "";
+        if (colSpan === 0 && pLeftX > kRightX) {
+          // Adjacent generation columns: crisp orthogonal sibling bus!
+          const gKey = `${Math.round(kRightX)}`;
+          const slot = (gutterCounts[gKey] = (gutterCounts[gKey] || 0) + 1);
+          const gutterW = pLeftX - kRightX;
+          const frac = 0.22 + ((slot * 37) % 100) / 100 * 0.56; // deterministic spread across [22%..78%] of gutter
+          const busX = +(kRightX + gutterW * frac).toFixed(1);
+
+          // Trunk from each parent into parent join point -> busX
+          if (pCoords.length === 2 && Math.abs(pCoords[0].x - pCoords[1].x) < 5) {
+            const joinX = +(pLeftX - 7).toFixed(1);
+            d += `M ${pLeftX} ${pMinY} L ${joinX} ${pMinY} L ${joinX} ${pMaxY} L ${pLeftX} ${pMaxY} `;
+            d += `M ${joinX} ${pMidY} L ${busX} ${pMidY} `;
+          } else {
+            pCoords.forEach(pc => {
+              d += `M ${pc.x} ${pc.y + NH / 2} L ${busX} ${pc.y + NH / 2} `;
+            });
+          }
+
+          // Vertical sibling spine connecting parent midpoint + ALL children!
+          const allY = [pMidY, ...kCoords.map(c => c.y + NH / 2)];
+          const spineTop = Math.min(...allY), spineBot = Math.max(...allY);
+          d += `M ${busX} ${spineTop} L ${busX} ${spineBot} `;
+          // Horizontal branches into every child card
+          kCoords.forEach(kc => {
+            const ky = kc.y + NH / 2;
+            d += `M ${busX} ${ky} L ${kc.x + NW} ${ky} `;
+          });
+        } else {
+          // Multi-generation skip (e.g., Esther Werner Gen 4 -> Lizer & Chavid Ames Gen 6): graceful cubic curve!
+          kCoords.forEach(kc => {
+            const x1 = kc.x + NW, y1 = kc.y + NH / 2;
+            const x2 = pLeftX, y2 = pMidY;
+            const mx = (x1 + x2) / 2;
+            d += `M ${x1} ${y1} C ${mx} ${y1 - 28}, ${mx} ${y2 - 28}, ${x2} ${y2} `;
+          });
+        }
+
+        const pathEl = `<path d="${d.trim()}" stroke="${col}" stroke-width="${sw}" stroke-linecap="round" stroke-linejoin="round" ${dash} opacity="${op}"/>`;
+        if (anyHi) hiPaths.push(pathEl);
+        else normalPaths.push(pathEl);
+      });
+
+      // Render normal edges first, then highlighted lineage edges on top!
+      html += normalPaths.join("") + hiPaths.join("");
       html += `</g><g>`;
       Object.keys(posMap).forEach(id => {
         const p = peopleById[id];
-        if (p) html += buildSvgNode(p, coords[id].x, coords[id].y, NW, NH);
+        if (p) html += buildSvgNode(p, coords[id].x, coords[id].y, NW, NH, spotlight);
       });
       if (opts.footerNote) {
         html += `<text x="${PAD_X}" y="${height - 14}" font-size="12" fill="var(--muted-foreground)">${esc(opts.footerNote)}</text>`;
       }
-      html += `</g>`;
-      svg.innerHTML = html;
-      attachNodeListeners(svg);
-    }
-
-    function renderClanSvg(svg) {
-      const posMap = LAYOUTS.CLAN_POS;
-      const NW = 246, NH = 76, COL_STEP = 264, ROW_STEP = 106, PAD_X = 32, PAD_Y = 64;
-      const width = PAD_X * 2 + 5.7 * COL_STEP + NW;
-      const height = PAD_Y + 8.6 * ROW_STEP + 32;
-      svg.setAttribute("data-base-w", width);
-      svg.setAttribute("data-base-h", height);
-      svg.setAttribute("viewBox", `0 0 ${width} ${height}`);
-
-      const coords = {};
-      Object.entries(posMap).forEach(([id, pos]) => {
-        coords[id] = { x: PAD_X + pos.col * COL_STEP, y: PAD_Y + pos.row * ROW_STEP, w: NW, h: NH };
-      });
-      lastRenderedCoords = coords;
-
-      let defs = `<defs>`;
-      Object.keys(posMap).forEach(id => {
-        const c = coords[id];
-        defs += `<clipPath id="av-${id}"><circle cx="${c.x + 33}" cy="${c.y + NH / 2}" r="21"/></clipPath>`;
-      });
-      defs += `</defs>`;
-
-      const bands = [
-        { row: 0, text: "Gen 6 Founders (1820s Galicia): Lizer & Chavid Ames · Herschel & Rivka Frank" },
-        { row: 1.4, text: "Gen 5 Siblings: David Ames (Brett's line!) · Ignatz Ames · Richa (Ames) & Leibusch Frank (Smerek -> Scranton)" },
-        { row: 2.9, text: "Gen 4 Cousins: Myloch & Esther Kornreich · Solomon Werner & Regina Ames · Scranton Frank Cousins" },
-        { row: 4.5, text: "Gen 3: Leo & Frieda (Werner) Kornreich · Max Kornreich · David Werner · Scranton Next Gen" },
-        { row: 6.1, text: "Gen 2: Estelle (Kornreich) Friedman · Stanley Kornreich · Cousin Bernard Kornreich (1067 Eastern Pkwy)" },
-      ];
-      let html = defs + `<g>`;
-      bands.forEach(b => {
-        const y = PAD_Y + b.row * ROW_STEP - 14;
-        html += `<text x="${PAD_X}" y="${y}" font-size="12" font-weight="700" fill="var(--chart-1)">${esc(b.text)}</text>`;
-      });
-      html += `</g><g fill="none">`;
-      Object.keys(posMap).forEach(cid => {
-        const p = peopleById[cid];
-        if (!p) return;
-        const cPos = coords[cid];
-        (p.parents || []).forEach(pid => {
-          if (!coords[pid]) return;
-          const pPos = coords[pid];
-          const x1 = pPos.x + NW / 2, y1 = pPos.y + NH;
-          const x2 = cPos.x + NW / 2, y2 = cPos.y;
-          const my = (y1 + y2) / 2;
-          html += `<path d="M ${x1} ${y1} C ${x1} ${my}, ${x2} ${my}, ${x2} ${y2}" stroke="var(--chart-1)" stroke-width="1.6" opacity="0.68"/>`;
-        });
-      });
-      html += `</g><g>`;
-      Object.keys(posMap).forEach(id => {
-        const p = peopleById[id];
-        if (p) html += buildSvgNode(p, coords[id].x, coords[id].y, NW, NH);
-      });
       html += `</g>`;
       svg.innerHTML = html;
       attachNodeListeners(svg);
@@ -841,78 +976,58 @@
       rosterWrap.classList.add("hidden");
       const svg = document.getElementById("tree-svg");
       const m = state.treeMode;
-      if (m === "pedigree") {
+      if (m === "friedman_all") {
+        renderHorizontalPedigree(svg, LAYOUTS.EXHAUSTIVE_FRIEDMAN_POS, [
+          "Next Gen (-1) · Kids, Zac & Feb 2027 Babies", "Gen 0 · Brett, Michelle & ALL Cousins", "Gen 1 · Parents, Aunts, Uncles & 2nd Cousins",
+          "Gen 2 · Grandparents, Morty, Sid, Joan & 1st Cousins", "Gen 3 · Great-GPs, All Siblings & Spitzers", "Gen 4 · 2x Great-GPs & Frank/Schwartz Sibs",
+          "Gen 5 · 3x Great-GPs (Ames, Frank, Grover, Glaser)", "Gen 6 · 4x Great-GPs (1810s–1850s Founders)"
+        ], LAYOUTS.EXHAUSTIVE_FRIEDMAN_SPOUSES, {
+          dashedPairs: [["P031", "P040"], ["P031", "P041"]],
+          footerNote: "Exhaustive 191-person connected tree: ALL Friedman, Kornreich/Frank Book (Kornrich/Liebman/Koch/Jurman), Werner/Ames, Bloom/Schechter/Molin, and Grover/Jones (GA)/Schwartz/Spitzer cousins & prior generations!"
+        });
+      } else if (m === "unified_all") {
+        renderHorizontalPedigree(svg, LAYOUTS.UNIFIED_ALL_POS, [
+          "Next Gen (-1)", "Gen 0 · Self & Cousins", "Gen 1 · Parents & Aunts/Uncles",
+          "Gen 2 · Grandparents", "Gen 3 · Great-GPs", "Gen 4 · 2x Great-GPs",
+          "Gen 5 · 3x Great-GPs", "Gen 6 · 4x Great-GPs", "Gen 7 · 5x Great-GPs",
+          "Gen 8 · 6x Great-GPs", "Gen 9 · 7x Great-GPs", "Gen 10 · 8x Great-GPs", "Gen 11 · 1645 Roots"
+        ], LAYOUTS.UNIFIED_ALL_SPOUSES, {
+          dashedPairs: [["P031", "P040"], ["P031", "P041"], ["P130", "P132"], ["P124", "P106"], ["P124", "P107"]],
+          footerNote: "ALL 422 relatives across Friedman, Kornreich/Frank, Bloom, Grover, Belfer/Skop/Pozdnyakov, and Lawrence UK unified on one continuous infinite canvas!"
+        });
+      } else if (m === "pedigree") {
         renderHorizontalPedigree(svg, LAYOUTS.PEDIGREE_POS, [
           "Next Gen (-1) · Kids & Nieces", "Gen 0 · Self, Wife & Sister", "Gen 1 · Parents & Aunts/Uncles",
           "Gen 2 · 4 Grandparents", "Gen 3 · All 8 Great-Grandparents", "Gen 4 · 2x Great-Grandparents",
           "Gen 5 · 3x Great-Grandparents", "Gen 6 · 4x Great-Grandparents"
-        ], [["P101", "P001"], ["P002", "P201"]]);
-      } else if (m === "cousins") {
-        renderHorizontalPedigree(svg, LAYOUTS.COUSINS_POS, [
-          "Next Gen (-1) · Kids & Babies", "Gen 0 · Brett, Michelle & Cousins", "Gen 1 · Parents, Aunts & Uncles", "Gen 2 · Grandparents & Sibs"
-        ], [
-          ["P101","P001"],["P002","P201"],["P003","P004"],["P005","P339"],["P310","P338"],["P302","P303"],["P010","P011"],["P014","P019"],
-          ["P007","P320"],["P012","P013"],["P016","P323"],["P330","P331"],["P335","P336"],["P017","P018"],["P092","P094"],["P036","P037"]
-        ], {
-          bandLabels: [
-            { row: 0.35, text: "BAND 1 · PATERNAL FRIEDMAN COUSINS (Jeffery, Richard, Michael [Stephanie, Jennifer/Feb 2027 baby girl, Ashley] + Morty [Ken, Steven -> Cindy & Zac Schulwolf, Sandy])" },
-            { row: 15.85, text: "BAND 2 · MATERNAL BLOOM FAMILY (David & Carole -> Aunt Lori & Matthew Jefferson [Jordan & Noah]; Grand-Uncle Sid & Roberta Bloom)" },
-            { row: 21.25, text: "BAND 3 · MATERNAL GROVER–JONES FAMILY IN ATLANTA, GA (Joan & John Jones -> Karen & Terrance Harrington [Nicole, Jenna, Matt] + Alan & Jen Jones [Sydney])" },
-            { row: 26.85, text: "BAND 4 · SCHWARTZ–SPITZER PORTRAIT GALLERY (Henry Schwartz & Jeanette Glaser [1918 Wedding] -> Lillian & Murray Spitzer, Milton Schwartz WWII)" },
-          ],
-          footerNote: "All 54 modern Friedman, Bloom, Grover & Schwartz-Spitzer relatives — including both Feb 2027 babies!"
+        ], [["P101", "P001"], ["P002", "P201"], ["P003", "P004"], ["P010", "P011"], ["P012", "P013"], ["P020", "P021"], ["P022", "P023"], ["P024", "P025"], ["P028", "P029"]]);
+      } else if (m === "belfer_all") {
+        renderHorizontalPedigree(svg, LAYOUTS.EXHAUSTIVE_BELFER_POS, [
+          "Next Gen (-1) · Kids", "Gen 0 · Esther, Roshelle & Cousins", "Gen 1 · Alexei, Rozalia, Gennedy & 1st Cousins",
+          "Gen 2 · Grandparents & Sibs", "Gen 3 · Great-Grandparents", "Gen 4 · Patriarch (Chaim Belfer)"
+        ], LAYOUTS.EXHAUSTIVE_BELFER_SPOUSES, {
+          dashedPairs: [["P130", "P132"], ["P124", "P106"], ["P124", "P107"]],
+          footerNote: "All 53 Belfer, Melman–Joutovsky, Skop–Lifshitz–Sendersky–Gandelman–Roitman & Pozdnyakov–Shanin–Losef relatives — 100% connected across every branch!"
         });
-      } else if (m === "belfer") {
-        renderHorizontalPedigree(svg, LAYOUTS.BELFER_POS, [
-          "Next Gen (-1) · Baby Boy", "Gen 0 · Brett & Wife Esther", "Gen 1 · Parents & Half-Bro",
-          "Gen 2 · All 4 Grandparents", "Gen 3 · 5 Great-Grandparents", "Gen 4 · 2x Great-Grandfather"
-        ], [["P001","P101"],["P135","P154"],["P134","P131"],["P131","P130"],["P104","P105"],["P106","P107"],["P140","P141"]], {
-          dashedPairs: [["P130","P132"]],
-          footerNote: "Switch to 'Belfer·Skop·Pozdnyakov Clan (53)' to see all Joutovsky, Gandelman, Roitman & Losef cousins!"
+      } else if (m === "lawrence_all") {
+        renderHorizontalPedigree(svg, LAYOUTS.EXHAUSTIVE_LAWRENCE_POS, [
+          "Next Gen (-1) · Delilah, Chloe, Colin", "Gen 0 · Stephen, Michelle & 29 Cousins", "Gen 1 · Parents & 11 Collins Sibs",
+          "Gen 2 · UK Grandparents & Sibs", "Gen 3 · Great-GPs & Bayliss Sibs", "Gen 4 · Victorian Founders",
+          "Gen 5 · 1800s Kent/Berks", "Gen 6 · 1760s–1810s", "Gen 7 · 1730s–1790s",
+          "Gen 8 · 1700s Kent", "Gen 9 · 1670s", "Gen 10 · 1650s", "Gen 11 · 1645 Roots"
+        ], LAYOUTS.EXHAUSTIVE_LAWRENCE_SPOUSES, {
+          footerNote: "All 185 connected Lawrence, Collins, Kemp, Bayliss, Pettitt, Mannerings & Kindertransport sister Helene Ingrid Gassmann relatives back to 1645!"
         });
-      } else if (m === "belfer_clan") {
-        renderHorizontalPedigree(svg, LAYOUTS.BELFER_CLAN_POS, [
-          "Next Gen (-1) · Kids", "Gen 0 · Cousins & Esther", "Gen 1 · Parents & 1st Cousins",
-          "Gen 2 · Grandparents & Sibs", "Gen 3 · Great-Grandparents", "Gen 4 · Patriarch"
-        ], [
-          ["P001","P101"],["P135","P154"],["P134","P131"],["P131","P130"],["P116","P117"],["P120","P121"],["P114","P115"],
-          ["P111","P112"],["P106","P107"],["P142","P143"],["P146","P147"],["P151","P152"],["P140","P141"]
-        ], {
-          nw: 250, colStep: 284, dashedPairs: [["P130","P132"],["P124","P106"],["P124","P107"]],
-          bandLabels: [
-            { row: 0.35, text: "BAND 1 · BELFER & MELMAN–JOUTOVSKY (Chaim -> Eliyahu -> Leib Belfer + Ruhel Melman -> Alexei & Gennedy Joutovsky -> Dr. Mikhail, Leonid, Dr. Boris)" },
-            { row: 7.15, text: "BAND 2 · SKOP · LIFSHITZ · SENDERSKY · GANDELMAN · ROITMAN (Uri Skop & Leah Lifshitz -> Getzel, Leib, Chaya Sendersky -> Gandelmans + Raisa Roitman)" },
-            { row: 17.05, text: "BAND 3 · POZDNYAKOV · SHANIN · LOSEF (Naftul Pozdnyakov & Ruhel Shanin -> Fayina, Leib & Proskovia [Nadezhda], Yakov, Genya & Anatoliy Losef)" },
-          ]
-        });
-      } else if (m === "lawrence") {
-        renderHorizontalPedigree(svg, LAYOUTS.LAWRENCE_POS, [
-          "Next Gen (-1) · Kids & Nieces", "Gen 0 · Michelle, Stephen & Sibs", "Gen 1 · Parents & Uncle Robert",
-          "Gen 2 · All 4 UK Grandparents", "Gen 3 · All 8 Great-Grandparents", "Gen 4 · All 14 2x Great-GPs",
-          "Gen 5 · 3x Great-Grandparents", "Gen 6–11 · 1645–1892 Kent & Worcs"
-        ], LAYOUTS.LAWRENCE_SPOUSES, {
-          footerNote: "Complete UK Pedigree from Peter James Lawrence's 1,133-person Ancestry tree: Colin Roy (Jul 16, 2026), Roy Clifford (1929–2025), 4 generations of Kent Master Builders, back to 1645!"
-        });
-      } else if (m === "lawrence_clan") {
-        renderHorizontalPedigree(svg, LAYOUTS.LAWRENCE_CLAN_POS, [
-          "Next Gen (-1) · Kids & Nieces", "Gen 0 · Stephen & 29 1st Cousins", "Gen 1 · Parents & 11 Collins Sibs",
-          "Gen 2 · Grandparents & Siblings", "Gen 3 · Great-GPs & Bayliss Sibs", "Gen 4 · Victorian Founders"
-        ], LAYOUTS.LAWRENCE_CLAN_SPOUSES, {
-          nw: 250, colStep: 284,
-          bandLabels: [
-            { row: 0.45, text: "BAND 1 · LAWRENCE, KINDERTRANSPORT SISTER HELENE INGRID GASSMANN (1938/39), KEMP & 5 PICTURED BAYLISS SIBLINGS" },
-            { row: 15.65, text: "BAND 2 · HAROLD ARTHUR & ZILLAH COLLINS'S 11-CHILD KENT CLAN (10 SIBLINGS + JANICE ABOVE, SPOUSES & ALL 27 FIRST COUSINS!)" },
-          ]
-        });
-      } else {
-        renderClanSvg(svg);
       }
-      applyZoom();
+      applyCamera();
     }
 
     function attachNodeListeners(svg) {
       svg.querySelectorAll(".node-card").forEach(el => {
-        el.addEventListener("click", () => selectPerson(el.dataset.personId, true));
+        el.addEventListener("click", () => {
+          if (window._justDraggedCanvas) return;
+          selectPerson(el.dataset.personId, true);
+        });
       });
     }
 
@@ -956,30 +1071,40 @@
       wrap.querySelectorAll("[data-roster-id]").forEach(btn => btn.addEventListener("click", () => selectPerson(btn.dataset.rosterId, true)));
     }
 
-    function centerOnPerson(pid) {
+    function applyCamera(smooth = false) {
+      const stage = document.getElementById("tree-stage");
+      const vp = document.getElementById("tree-viewport");
+      if (!stage || !vp) return;
+      stage.style.transition = smooth ? "transform 260ms cubic-bezier(0.22, 1, 0.36, 1)" : "none";
+      stage.style.transform = `translate3d(${state.panX}px, ${state.panY}px, 0) scale(${state.zoom})`;
+      const step = Math.max(10, 24 * state.zoom);
+      vp.style.backgroundSize = `${step}px ${step}px`;
+      vp.style.backgroundPosition = `${state.panX}px ${state.panY}px`;
+      const zl = document.getElementById("zoom-label");
+      if (zl) zl.textContent = `${Math.round(state.zoom * 100)}%`;
+    }
+
+    function centerOnPerson(pid, smooth = true) {
       const c = lastRenderedCoords[pid];
       const vp = document.getElementById("tree-viewport");
       if (!c || !vp) return;
-      const targetX = (c.x + c.w / 2) * state.zoom - vp.clientWidth / 2;
-      const targetY = (c.y + c.h / 2) * state.zoom - vp.clientHeight / 2;
-      vp.scrollTo({ left: Math.max(0, targetX), top: Math.max(0, targetY), behavior: "smooth" });
+      state.panX = vp.clientWidth / 2 - (c.x + c.w / 2) * state.zoom;
+      state.panY = vp.clientHeight / 2 - (c.y + c.h / 2) * state.zoom;
+      applyCamera(smooth);
     }
 
     function jumpToPersonInBestTree(pid) {
       const p = peopleById[pid];
       if (!p) return;
       if (state.treeMode !== "roster" && !activePosMap()[pid]) {
-        if (LAYOUTS.PEDIGREE_POS[pid]) switchTreeMode("pedigree");
-        else if (LAYOUTS.COUSINS_POS[pid]) switchTreeMode("cousins");
-        else if (LAYOUTS.BELFER_POS[pid]) switchTreeMode("belfer");
-        else if (LAYOUTS.BELFER_CLAN_POS[pid]) switchTreeMode("belfer_clan");
-        else if (LAYOUTS.LAWRENCE_POS[pid]) switchTreeMode("lawrence");
-        else if (LAYOUTS.LAWRENCE_CLAN_POS[pid]) switchTreeMode("lawrence_clan");
-        else if (LAYOUTS.CLAN_POS[pid]) switchTreeMode("clan");
+        if (LAYOUTS.EXHAUSTIVE_FRIEDMAN_POS && LAYOUTS.EXHAUSTIVE_FRIEDMAN_POS[pid]) switchTreeMode("friedman_all", pid);
+        else if (LAYOUTS.EXHAUSTIVE_BELFER_POS && LAYOUTS.EXHAUSTIVE_BELFER_POS[pid]) switchTreeMode("belfer_all", pid);
+        else if (LAYOUTS.EXHAUSTIVE_LAWRENCE_POS && LAYOUTS.EXHAUSTIVE_LAWRENCE_POS[pid]) switchTreeMode("lawrence_all", pid);
+        else if (LAYOUTS.UNIFIED_ALL_POS && LAYOUTS.UNIFIED_ALL_POS[pid]) switchTreeMode("unified_all", pid);
         else switchTreeMode("roster");
       }
       selectPerson(pid, false);
-      setTimeout(() => centerOnPerson(pid), 60);
+      setTimeout(() => centerOnPerson(pid, true), 40);
     }
 
     // =========================================================================
@@ -1106,8 +1231,9 @@
           const pl = DATA.places.find(x => x.id === btn.dataset.jumpPlace);
           if (pl) {
             state.selectedPlaceId = pl.id;
-            state.mapRegion = (pl.region === "south") ? "overview" : pl.region;
+            state.mapRegion = pl.lng >= 32 ? "russia_asia" : pl.region;
             switchTab("map");
+            setTimeout(() => renderMapAndPlaces(false, true), 180);
           }
         });
       });
@@ -1135,48 +1261,102 @@
       btn.dataset.active = state.treePhotosOnly ? "true" : "false";
     }
 
-    // Zoom + Fit + Drag-Pan + Pinch/Ctrl-Wheel Zoom
-    function applyZoom() {
-      const svg = document.getElementById("tree-svg");
-      const bw = Number(svg.getAttribute("data-base-w") || 1600);
-      const bh = Number(svg.getAttribute("data-base-h") || 1200);
-      svg.style.width = `${Math.round(bw * state.zoom)}px`;
-      svg.style.height = `${Math.round(bh * state.zoom)}px`;
-      document.getElementById("zoom-label").textContent = `${Math.round(state.zoom * 100)}%`;
+    // =========================================================================
+    // TRUE INFINITE PAN / ZOOM CAMERA (NO LEFT/TOP WALL — FREE 360° NAVIGATION)
+    // =========================================================================
+    function zoomAtPoint(newZoom, clientX, clientY, smooth = false) {
+      const vp = document.getElementById("tree-viewport");
+      if (!vp) return;
+      const rect = vp.getBoundingClientRect();
+      const mx = clientX !== undefined ? (clientX - rect.left) : rect.width / 2;
+      const my = clientY !== undefined ? (clientY - rect.top) : rect.height / 2;
+      const clamped = Math.max(0.18, Math.min(2.2, +newZoom.toFixed(3)));
+      const worldX = (mx - state.panX) / state.zoom;
+      const worldY = (my - state.panY) / state.zoom;
+      state.zoom = clamped;
+      state.panX = mx - worldX * state.zoom;
+      state.panY = my - worldY * state.zoom;
+      applyCamera(smooth);
     }
 
     function fitTreeToScreen() {
       const svg = document.getElementById("tree-svg");
       const vp = document.getElementById("tree-viewport");
+      if (!svg || !vp) return;
       const bw = Number(svg.getAttribute("data-base-w") || 1600);
       const bh = Number(svg.getAttribute("data-base-h") || 1200);
-      const zx = (vp.clientWidth - 36) / bw;
-      const zy = (vp.clientHeight - 36) / bh;
-      state.zoom = Math.max(0.32, Math.min(1.15, +(Math.min(zx, zy)).toFixed(2)));
-      applyZoom();
-      vp.scrollTo({ left: 0, top: 0, behavior: "smooth" });
+      const zx = (vp.clientWidth - 64) / bw;
+      const zy = (vp.clientHeight - 64) / bh;
+      state.zoom = Math.max(0.18, Math.min(1.05, +(Math.min(zx, zy)).toFixed(3)));
+      state.panX = (vp.clientWidth - bw * state.zoom) / 2;
+      state.panY = (vp.clientHeight - bh * state.zoom) / 2;
+      applyCamera(true);
     }
 
-    (function setupPanAndWheelZoom() {
+    (function setupInfiniteCanvasControls() {
       const vp = document.getElementById("tree-viewport");
-      let down = false, sx = 0, sy = 0, sl = 0, st = 0;
-      vp.addEventListener("mousedown", e => {
-        if (e.target.closest(".node-card")) return;
-        down = true; sx = e.pageX; sy = e.pageY; sl = vp.scrollLeft; st = vp.scrollTop;
+      if (!vp) return;
+      let dragging = false, moved = false, startX = 0, startY = 0, startPanX = 0, startPanY = 0;
+
+      vp.addEventListener("pointerdown", e => {
+        if (e.button !== 0 && e.pointerType === "mouse") return;
+        dragging = true; moved = false;
+        startX = e.clientX; startY = e.clientY;
+        startPanX = state.panX; startPanY = state.panY;
+        vp.classList.add("is-panning");
       });
-      window.addEventListener("mouseup", () => down = false);
-      vp.addEventListener("mousemove", e => {
-        if (!down) return;
-        e.preventDefault();
-        vp.scrollLeft = sl - (e.pageX - sx);
-        vp.scrollTop = st - (e.pageY - sy);
+      window.addEventListener("pointermove", e => {
+        if (!dragging) return;
+        const dx = e.clientX - startX, dy = e.clientY - startY;
+        if (Math.hypot(dx, dy) > 4) moved = true;
+        if (moved) {
+          state.panX = startPanX + dx;
+          state.panY = startPanY + dy;
+          applyCamera(false);
+        }
       });
+      window.addEventListener("pointerup", () => {
+        if (!dragging) return;
+        dragging = false;
+        vp.classList.remove("is-panning");
+        if (moved) {
+          window._justDraggedCanvas = true;
+          setTimeout(() => { window._justDraggedCanvas = false; }, 60);
+        }
+      });
+
+      // Trackpad 2-finger pan in ALL 4 directions (left, right, up, down!) + Pinch/Ctrl+wheel cursor-anchored zoom!
       vp.addEventListener("wheel", e => {
+        e.preventDefault();
         if (e.ctrlKey || e.metaKey) {
+          const factor = Math.exp(-e.deltaY * 0.008);
+          zoomAtPoint(state.zoom * factor, e.clientX, e.clientY, false);
+        } else {
+          // Shift+wheel pans horizontally on classic mice; trackpads supply native deltaX & deltaY!
+          const dx = e.shiftKey && Math.abs(e.deltaX) < 1 ? e.deltaY : e.deltaX;
+          const dy = e.shiftKey && Math.abs(e.deltaX) < 1 ? 0 : e.deltaY;
+          state.panX -= dx;
+          state.panY -= dy;
+          applyCamera(false);
+        }
+      }, { passive: false });
+
+      // Touch 2-finger pinch zoom for iOS / Android tablets & phones
+      let pinchDist = 0, pinchZoom = 1;
+      vp.addEventListener("touchstart", e => {
+        if (e.touches.length === 2) {
+          dragging = false;
+          pinchDist = Math.hypot(e.touches[0].clientX - e.touches[1].clientX, e.touches[0].clientY - e.touches[1].clientY);
+          pinchZoom = state.zoom;
+        }
+      }, { passive: true });
+      vp.addEventListener("touchmove", e => {
+        if (e.touches.length === 2 && pinchDist > 0) {
           e.preventDefault();
-          const delta = e.deltaY < 0 ? 0.08 : -0.08;
-          state.zoom = Math.max(0.30, Math.min(1.6, +(state.zoom + delta).toFixed(2)));
-          applyZoom();
+          const d = Math.hypot(e.touches[0].clientX - e.touches[1].clientX, e.touches[0].clientY - e.touches[1].clientY);
+          const cx = (e.touches[0].clientX + e.touches[1].clientX) / 2;
+          const cy = (e.touches[0].clientY + e.touches[1].clientY) / 2;
+          zoomAtPoint(pinchZoom * (d / pinchDist), cx, cy, false);
         }
       }, { passive: false });
     })();
@@ -1200,7 +1380,7 @@
         return;
       }
       const q = state.treeSearch.toLowerCase();
-      const hits = DATA.people.filter(p => `${p.name} ${p.birth_place} ${p.occupation}`.toLowerCase().includes(q)).slice(0, 10);
+      const hits = DATA.people.filter(p => `${p.name} ${p.birth_place} ${p.occupation}`.toLowerCase().includes(q)).slice(0, 14);
       if (!hits.length) {
         searchPop.classList.add("hidden");
         return;
@@ -1224,171 +1404,172 @@
     });
 
     // =========================================================================
-    // TAB 2: INTERACTIVE HERITAGE MAP (44 PLACES)
+    // TAB 2: REAL INTERACTIVE LEAFLET WORLD HERITAGE MAP (46 PLACES)
     // =========================================================================
-    const MAP_CONFIG = {
-      overview: {
-        caption: "Transatlantic Heritage Trail — US East Coast ↔ England (9 UK Hubs) ↔ Poland / Ukraine / Belarus / Russia",
-        project(pl) {
-          if (pl.id === "PL40") return { x: 716, y: 92 };
-          if (pl.region === "europe") {
-            const x = 570 + ((pl.lng - 15.5) / (28.0 - 15.5)) * 155;
-            const y = 135 + ((53.0 - pl.lat) / (53.0 - 47.6)) * 195;
-            return { x: Math.min(732, Math.max(545, x)), y: Math.min(358, Math.max(120, y)) };
-          }
-          if (pl.region === "uk") {
-            const x = 420 + ((pl.lng + 2.5) / 4.5) * 84;
-            const y = 128 + ((53.1 - pl.lat) / 2.4) * 124;
-            return { x: Math.min(510, Math.max(412, x)), y: Math.min(265, Math.max(115, y)) };
-          }
-          if (pl.region === "south") {
-            return pl.lat > 30 ? { x: 145, y: 318 } : { x: 185, y: 376 };
-          }
-          if (pl.region === "pa") return { x: 162, y: 174 };
-          const x = 195 + ((pl.lng + 74.4) / 1.2) * 86;
-          const y = 112 + ((41.2 - pl.lat) / 1.1) * 148;
-          return { x: Math.min(295, Math.max(175, x)), y: Math.min(278, Math.max(102, y)) };
-        },
-        backdrop() {
-          return `
-            <rect x="0" y="0" width="760" height="440" fill="var(--content)"/>
-            <rect x="26" y="46" width="286" height="356" rx="18" fill="var(--card)" stroke="var(--card-border)" stroke-width="1.2"/>
-            <rect x="392" y="92" width="128" height="196" rx="16" fill="var(--card)" stroke="var(--card-border)" stroke-width="1.2"/>
-            <rect x="536" y="46" width="204" height="356" rx="18" fill="var(--card)" stroke="var(--card-border)" stroke-width="1.2"/>
-            <text x="169" y="72" text-anchor="middle" font-size="12" font-weight="700" fill="var(--muted-foreground)">UNITED STATES (NY · NJ · PA · GA · FL)</text>
-            <text x="456" y="114" text-anchor="middle" font-size="12" font-weight="700" fill="var(--chart-6)">ENGLAND (9)</text>
-            <text x="638" y="72" text-anchor="middle" font-size="12" font-weight="700" fill="var(--muted-foreground)">EUROPE &amp; RUSSIA</text>
-            <text x="352" y="232" text-anchor="middle" font-size="12" fill="var(--muted-foreground)" opacity="0.65">Atlantic</text>
-            <path d="M 640 218 Q 468 95 235 186" fill="none" stroke="var(--chart-2)" stroke-width="1.8" stroke-dasharray="5 4" opacity="0.7"/>
-            <path d="M 615 268 Q 455 340 235 208" fill="none" stroke="var(--chart-1)" stroke-width="1.8" stroke-dasharray="5 4" opacity="0.7"/>
-            <path d="M 455 215 Q 360 155 245 194" fill="none" stroke="var(--chart-6)" stroke-width="2" stroke-dasharray="5 4" opacity="0.75"/>
-          `;
-        },
-      },
-      nynj: {
-        caption: "NYC, Long Island & New Jersey — 5 Standing 1950 Homes + 4 Cemeteries",
-        project(pl) {
-          const minLat = 40.15, maxLat = 41.20, minLng = -74.42, maxLng = -73.28;
-          return { x: 60 + ((pl.lng - minLng) / (maxLng - minLng)) * 640, y: 42 + ((maxLat - pl.lat) / (maxLat - minLat)) * 356 };
-        },
-        backdrop() {
-          return `
-            <rect x="0" y="0" width="760" height="440" fill="var(--content)"/>
-            <path d="M 315 165 L 732 145 L 732 295 L 440 310 L 312 245 Z" fill="var(--card)" stroke="var(--card-border)" stroke-width="1"/>
-            <path d="M 32 40 L 292 40 L 292 405 L 32 405 Z" fill="var(--card)" stroke="var(--card-border)" stroke-width="1"/>
-            <text x="155" y="72" text-anchor="middle" font-size="12" font-weight="700" fill="var(--muted-foreground)">NEW JERSEY</text>
-            <text x="372" y="132" text-anchor="middle" font-size="12" font-weight="700" fill="var(--muted-foreground)">MANHATTAN / BROOKLYN / QUEENS</text>
-            <text x="615" y="180" text-anchor="middle" font-size="12" font-weight="700" fill="var(--muted-foreground)">LONG ISLAND</text>
-          `;
-        },
-      },
-      pa: {
-        caption: "Scranton (Monroe Ave 2-Block Loop) & Crystal Lake, PA",
-        project(pl) {
-          const manual = { PL22:{x:215,y:322}, PL23:{x:285,y:268}, PL24:{x:342,y:215}, PL25:{x:592,y:94}, PL21:{x:148,y:372} };
-          return manual[pl.id] || { x: 380, y: 220 };
-        },
-        backdrop() {
-          return `
-            <rect x="0" y="0" width="760" height="440" fill="var(--content)"/>
-            <rect x="75" y="175" width="380" height="235" rx="14" fill="var(--card)" stroke="var(--card-border)" stroke-width="1.2"/>
-            <text x="265" y="200" text-anchor="middle" font-size="12" font-weight="700" fill="var(--muted-foreground)">SCRANTON HILL SECTION</text>
-            <line x1="165" y1="340" x2="390" y2="195" stroke="var(--chart-1)" stroke-width="4" opacity="0.28"/>
-            <path d="M 355 215 Q 475 160 560 88" fill="none" stroke="var(--primary)" stroke-width="2.2" stroke-dasharray="6 4" opacity="0.65"/>
-            <ellipse cx="592" cy="94" rx="74" ry="34" fill="color-mix(in srgb, var(--primary) 14%, transparent)" stroke="var(--primary)" stroke-width="1.4" opacity="0.7"/>
-            <text x="592" y="144" text-anchor="middle" font-size="12" font-weight="600" fill="var(--muted-foreground)">Crystal Lake &amp; Kubel's Barn (1959)</text>
-          `;
-        },
-      },
-      uk: {
-        caption: "England — 11-Generation Trail (Kent Master Builders [Barming/Matterdale], Solihull, Norfolk & Thames Valley)",
-        project(pl) {
-          const kentSpread = {
-            PL33: { x: 540, y: 316 }, PL41: { x: 492, y: 300 }, PL42: { x: 472, y: 344 },
-            PL43: { x: 454, y: 274 }, PL44: { x: 414, y: 326 }, PL34: { x: 552, y: 360 },
-          };
-          if (kentSpread[pl.id]) return kentSpread[pl.id];
-          const minLat = 50.85, maxLat = 53.05, minLng = -2.35, maxLng = 1.95;
-          return { x: 65 + ((pl.lng - minLng) / (maxLng - minLng)) * 630, y: 44 + ((maxLat - pl.lat) / (maxLat - minLat)) * 352 };
-        },
-        backdrop() {
-          return `
-            <rect x="0" y="0" width="760" height="440" fill="var(--content)"/>
-            <path d="M 80 42 L 420 34 L 684 62 L 692 170 L 580 264 L 620 365 L 440 402 L 155 402 L 62 310 L 76 140 Z" fill="var(--card)" stroke="var(--card-border)" stroke-width="1.2"/>
-            <path d="M 220 296 Q 320 288 450 298 Q 520 302 580 288" fill="none" stroke="var(--primary)" stroke-width="2.2" opacity="0.24"/>
-            <text x="115" y="76" font-size="12" font-weight="700" fill="var(--muted-foreground)">WEST MIDLANDS (SOLIHULL)</text>
-            <text x="520" y="64" font-size="12" font-weight="700" fill="var(--muted-foreground)">NORFOLK BROADS</text>
-            <text x="115" y="352" font-size="12" font-weight="700" fill="var(--muted-foreground)">THAMES VALLEY (1813+)</text>
-            <text x="488" y="392" font-size="12" font-weight="700" fill="var(--chart-6)">KENT BUILDER CORRIDOR</text>
-            <path d="M 267 298 Q 182 220 132 134" fill="none" stroke="var(--chart-6)" stroke-width="1.8" stroke-dasharray="5 4" opacity="0.7"/>
-            <path d="M 132 134 Q 380 86 628 92" fill="none" stroke="var(--chart-6)" stroke-width="1.8" stroke-dasharray="5 4" opacity="0.7"/>
-          `;
-        },
-      },
-      europe: {
-        caption: "Eastern Europe & Russia — Galicia (Poland), Pinsk (Belarus), Pidhaitsi/Lviv/Chernivtsi (Ukraine), Vienna & Russia",
-        project(pl) {
-          if (pl.id === "PL40") return { x: 668, y: 78 };
-          const minLat = 47.6, maxLat = 52.8, minLng = 15.2, maxLng = 27.6;
-          return { x: 55 + ((pl.lng - minLng) / (maxLng - minLng)) * 560, y: 44 + ((maxLat - pl.lat) / (maxLat - minLat)) * 352 };
-        },
-        backdrop() {
-          return `
-            <rect x="0" y="0" width="760" height="440" fill="var(--content)"/>
-            <rect x="26" y="24" width="596" height="392" rx="14" fill="var(--card)" stroke="var(--card-border)" stroke-width="1"/>
-            <rect x="630" y="24" width="106" height="122" rx="12" fill="var(--card)" stroke="var(--chart-5)" stroke-width="1.3" stroke-dasharray="5 4"/>
-            <text x="683" y="48" text-anchor="middle" font-size="12" font-weight="700" fill="var(--chart-5)">RUSSIA</text>
-            <text x="488" y="60" font-size="12" font-weight="700" fill="var(--muted-foreground)">BELARUS (PINSK)</text>
-            <text x="275" y="150" font-size="12" font-weight="700" fill="var(--muted-foreground)">SE POLAND (GALICIA)</text>
-            <text x="430" y="205" font-size="12" font-weight="700" fill="var(--muted-foreground)">WESTERN UKRAINE</text>
-            <text x="444" y="394" font-size="12" font-weight="700" fill="var(--chart-5)">BUKOVINA (CHERNIVTSI)</text>
-            <text x="68" y="340" font-size="12" font-weight="700" fill="var(--muted-foreground)">AUSTRIA (VIENNA)</text>
-          `;
-        },
-      },
+    let leafletMap = null;
+    let leafletBaseLayer = null;
+    let leafletMarkersLayer = null;
+    let leafletArcsLayer = null;
+    const leafletMarkerById = {};
+
+    const MAP_REGIONS = {
+      overview:    { caption: "Transatlantic & Eurasian Heritage Trail — US East Coast ↔ England (9 Hubs) ↔ Poland / Ukraine / Belarus / Russia / China", filter: () => true, bounds: [[25.5, -86], [58.5, 122]] },
+      nynj:        { caption: "NYC, Long Island & New Jersey — Standing 1950 Homes, Cemeteries & Modern Roots", filter: pl => pl.region === "nynj" },
+      pa:          { caption: "Scranton (Monroe Ave 2-Block Loop) & Crystal Lake, PA", filter: pl => pl.region === "pa" },
+      south:       { caption: "Atlanta, Georgia (Jones/Harrington Cousins) & South Florida", filter: pl => pl.region === "south" },
+      uk:          { caption: "England — 11-Generation Trail (Kent Master Builders [Barming/Matterdale], Solihull, Norfolk & Thames Valley)", filter: pl => pl.region === "uk" },
+      europe:      { caption: "Eastern & Central Europe — Galicia (Sanok/Lesko), Pinsk (Belarus), Pidhaitsi/Lviv/Chernivtsi (Ukraine) & Vienna", filter: pl => pl.region === "europe" && pl.lng < 32 },
+      russia_asia: { caption: "Russia & Asia — Moscow (1989), Tyumen & Kurgan (1971–1979) & Lake Taihu / Suzhou (2008–2012)", filter: pl => pl.lng >= 32 },
     };
 
-    function renderMapAndPlaces() {
+    function getBasemapSpec() {
+      const isDark = document.documentElement.getAttribute("data-theme") === "dark";
+      if (state.mapStyle === "satellite") {
+        return {
+          url: "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",
+          attr: "Tiles &copy; Esri — Source: Esri, Maxar, Earthstar Geographics"
+        };
+      }
+      if (isDark) {
+        return {
+          url: "https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png",
+          attr: "&copy; OpenStreetMap contributors &copy; CARTO"
+        };
+      }
+      return {
+        url: "https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png",
+        attr: "&copy; OpenStreetMap contributors &copy; CARTO"
+      };
+    }
+
+    function updateLeafletBasemap() {
+      if (!leafletMap || typeof L === "undefined") return;
+      if (leafletBaseLayer) leafletMap.removeLayer(leafletBaseLayer);
+      const spec = getBasemapSpec();
+      leafletBaseLayer = L.tileLayer(spec.url, { maxZoom: 19, attribution: spec.attr }).addTo(leafletMap);
+      document.getElementById("btn-map-streets").dataset.active = (state.mapStyle === "streets") ? "true" : "false";
+      document.getElementById("btn-map-sat").dataset.active = (state.mapStyle === "satellite") ? "true" : "false";
+    }
+
+    // Smooth curved geodesic arc helper between two [lat, lng] endpoints
+    function makeGeodesicArc(a, b, liftDeg = 7) {
+      const pts = [];
+      const steps = 32;
+      for (let i = 0; i <= steps; i++) {
+        const t = i / steps;
+        const lat = a[0] + (b[0] - a[0]) * t + Math.sin(Math.PI * t) * liftDeg;
+        const lng = a[1] + (b[1] - a[1]) * t;
+        pts.push([lat, lng]);
+      }
+      return pts;
+    }
+
+    function ensureLeafletMap() {
+      if (leafletMap || typeof L === "undefined") return;
+      const el = document.getElementById("heritage-leaflet-map");
+      if (!el) return;
+      leafletMap = L.map(el, { zoomControl: true, scrollWheelZoom: true, worldCopyJump: true }).setView([44, -22], 3);
+      updateLeafletBasemap();
+      leafletArcsLayer = L.layerGroup().addTo(leafletMap);
+      leafletMarkersLayer = L.layerGroup().addTo(leafletMap);
+
+      // Draw graceful dashed transatlantic & Eurasian heritage migration arcs
+      const arcs = [
+        { from: [49.55, 22.21], to: [40.67, -73.94], col: "#B45309", lift: 9 },   // Galicia/Sanok -> Brooklyn
+        { from: [52.12, 26.10], to: [40.65, -73.97], col: "#1D4ED8", lift: 10 },  // Pinsk -> Brooklyn
+        { from: [48.29, 25.93], to: [40.37, -74.30], col: "#7E22CE", lift: 11 },  // Chernivtsi -> NJ
+        { from: [51.27, 0.48],  to: [40.35, -74.06], col: "#15803D", lift: 7 },   // Barming Kent UK -> NJ
+        { from: [48.29, 25.93], to: [57.15, 65.53],  col: "#7E22CE", lift: 4 },   // Chernivtsi -> Tyumen
+      ];
+      arcs.forEach(a => {
+        L.polyline(makeGeodesicArc(a.from, a.to, a.lift), {
+          color: a.col, weight: 2, dashArray: "6 6", opacity: 0.62, interactive: false
+        }).addTo(leafletArcsLayer);
+      });
+    }
+
+    function renderMapAndPlaces(flyToRegion = false, flyToSelected = false) {
       const opts = [
-        { id: "all", label: "All Lines" }, { id: "friedman", label: "Friedman" },
+        { id: "all", label: "All" }, { id: "friedman", label: "Friedman" },
         { id: "kornreich", label: "Kornreich" }, { id: "bloom", label: "Bloom" },
         { id: "grover", label: "Grover" }, { id: "belfer", label: "Belfer" },
         { id: "lawrence", label: "Lawrence UK" },
       ];
       document.getElementById("map-branch-filters").innerHTML = opts.map(o => `
-        <button class="pill-btn map-branch-btn px-2.5 py-1 rounded-full border border-[var(--border)] bg-[var(--content)]" data-branch="${o.id}" data-active="${state.mapBranch === o.id}">${esc(o.label)}</button>
+        <button class="pill-btn map-branch-btn px-2 py-1 rounded-full border border-[var(--border)] bg-[var(--content)]" data-branch="${o.id}" data-active="${state.mapBranch === o.id}">${esc(o.label)}</button>
       `).join("");
-      document.querySelectorAll(".map-branch-btn").forEach(btn => btn.addEventListener("click", () => { state.mapBranch = btn.dataset.branch; renderMapAndPlaces(); }));
+      document.querySelectorAll(".map-branch-btn").forEach(btn => btn.addEventListener("click", () => { state.mapBranch = btn.dataset.branch; renderMapAndPlaces(true, false); }));
       document.querySelectorAll(".map-region-btn").forEach(btn => btn.dataset.active = (btn.dataset.region === state.mapRegion) ? "true" : "false");
 
-      const cfg = MAP_CONFIG[state.mapRegion] || MAP_CONFIG.overview;
-      document.getElementById("map-caption").textContent = cfg.caption;
-      const list = DATA.places.filter(pl => (state.mapRegion === "overview" || pl.region === state.mapRegion) && (state.mapBranch === "all" || pl.branch === state.mapBranch));
+      const rcfg = MAP_REGIONS[state.mapRegion] || MAP_REGIONS.overview;
+      document.getElementById("map-caption").textContent = rcfg.caption;
+      const list = DATA.places.filter(pl => rcfg.filter(pl) && (state.mapBranch === "all" || pl.branch === state.mapBranch));
       if (list.length && !list.some(p => p.id === state.selectedPlaceId)) state.selectedPlaceId = list[0].id;
 
-      const svg = document.getElementById("heritage-map-svg");
-      let html = cfg.backdrop();
-      list.forEach((pl, idx) => {
-        const pt = cfg.project(pl);
-        const sel = pl.id === state.selectedPlaceId;
-        const col = branchColor(pl.branch);
-        const shortName = pl.name.split(",")[0].replace(/\s*\(.*?\)/g, "");
-        const showLabel = state.mapRegion !== "overview" || sel || ["PL05","PL17","PL22","PL26","PL33","PL35","PL39","PL40","PL41"].includes(pl.id);
-        let dy = (idx % 2 === 0) ? -14 : 22;
-        if (pl.id === "PL41") dy = -14;
-        if (pl.id === "PL42") dy = 22;
-        if (pl.id === "PL43") dy = -16;
-        if (pl.id === "PL34") dy = 22;
-        const anchor = pt.x > 600 ? "end" : (pt.x < 140 ? "start" : "middle");
-        const dx = anchor === "end" ? -10 : (anchor === "start" ? 10 : 0);
-        html += `<g class="pin-group" data-place-id="${pl.id}">`;
-        if (sel) html += `<circle cx="${pt.x}" cy="${pt.y}" r="14" fill="none" stroke="${col}" stroke-width="2.5" class="pin-pulse"/>`;
-        html += `<circle cx="${pt.x}" cy="${pt.y}" r="${sel ? 10 : 7.5}" fill="${col}" stroke="var(--background)" stroke-width="2.2" class="pin-dot"/>`;
-        if (showLabel) html += `<text x="${pt.x + dx}" y="${pt.y + dy}" text-anchor="${anchor}" font-size="12" font-weight="${sel ? "700" : "600"}" fill="var(--foreground)">${esc(trunc(shortName, 24))}</text>`;
-        html += `</g>`;
-      });
-      svg.innerHTML = html;
-      svg.querySelectorAll(".pin-group").forEach(g => g.addEventListener("click", () => { state.selectedPlaceId = g.dataset.placeId; renderMapAndPlaces(); }));
+      ensureLeafletMap();
+      if (leafletMap && leafletMarkersLayer) {
+        setTimeout(() => leafletMap.invalidateSize(), 60);
+        leafletMarkersLayer.clearLayers();
+        Object.keys(leafletMarkerById).forEach(k => delete leafletMarkerById[k]);
+
+        // Prevent exact duplicate lat/lng collisions with tiny deterministic spiral jitter
+        const coordSeen = {};
+        const latlngs = [];
+        list.forEach(pl => {
+          const key = `${pl.lat.toFixed(4)},${pl.lng.toFixed(4)}`;
+          const n = (coordSeen[key] = (coordSeen[key] || 0) + 1) - 1;
+          const angle = n * 2.39996;
+          const rad = n === 0 ? 0 : 0.0022 * Math.sqrt(n);
+          const lat = pl.lat + Math.cos(angle) * rad;
+          const lng = pl.lng + Math.sin(angle) * rad;
+          latlngs.push([lat, lng]);
+
+          const sel = pl.id === state.selectedPlaceId;
+          const col = branchColor(pl.branch);
+          const sz = sel ? 22 : 15;
+          const icon = L.divIcon({
+            className: "",
+            iconSize: [sz, sz],
+            iconAnchor: [sz / 2, sz / 2],
+            html: `<div style="position:relative;width:${sz}px;height:${sz}px;color:${col};">
+              ${sel ? `<div class="map-pin-ring"></div>` : ""}
+              <div class="map-pin-dot" style="width:${sz}px;height:${sz}px;background:${col};"></div>
+            </div>`
+          });
+          const gUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(pl.name)}`;
+          const popupHtml = `
+            <div style="min-width:220px;max-width:280px;line-height:1.4;">
+              <div style="font-size:10px;font-weight:700;text-transform:uppercase;color:${col};margin-bottom:2px;">${esc(BRANCH_META[pl.branch]?.short || pl.branch)} · ${esc(pl.era)}</div>
+              <div style="font-size:13px;font-weight:700;margin-bottom:4px;">${esc(pl.name)}</div>
+              <div style="font-size:11px;opacity:0.85;margin-bottom:6px;">${esc(trunc(pl.what_they_did, 150))}</div>
+              <a href="${gUrl}" target="_blank" rel="noopener" style="display:inline-block;padding:4px 9px;border-radius:7px;background:${col};color:#fff;font-size:11px;font-weight:600;text-decoration:none;">Open in Google Maps ↗</a>
+            </div>
+          `;
+          const mk = L.marker([lat, lng], { icon, zIndexOffset: sel ? 900 : 100 })
+            .bindTooltip(esc(pl.name.split(",")[0]), { direction: "top", offset: [0, -10], className: "heritage-tip" })
+            .bindPopup(popupHtml)
+            .addTo(leafletMarkersLayer);
+          mk.on("click", () => {
+            state.selectedPlaceId = pl.id;
+            renderMapAndPlaces(false, false);
+          });
+          leafletMarkerById[pl.id] = { mk, lat, lng };
+        });
+
+        if (flyToSelected && leafletMarkerById[state.selectedPlaceId]) {
+          const t = leafletMarkerById[state.selectedPlaceId];
+          leafletMap.flyTo([t.lat, t.lng], Math.max(leafletMap.getZoom(), 11), { duration: 0.7 });
+          setTimeout(() => t.mk.openPopup(), 350);
+        } else if (flyToRegion) {
+          if (state.mapRegion === "overview" && state.mapBranch === "all") {
+            leafletMap.flyToBounds([[25.5, -86], [58.5, 118]], { padding: [26, 26], duration: 0.7 });
+          } else if (latlngs.length === 1) {
+            leafletMap.flyTo(latlngs[0], 12, { duration: 0.7 });
+          } else if (latlngs.length > 1) {
+            leafletMap.flyToBounds(L.latLngBounds(latlngs), { padding: [44, 44], maxZoom: 13, duration: 0.7 });
+          }
+        }
+      }
 
       const active = DATA.places.find(p => p.id === state.selectedPlaceId) || list[0];
       if (active) {
@@ -1423,7 +1604,10 @@
           <div class="text-xs text-[var(--muted-foreground)] line-clamp-2">${esc(pl.what_they_did)}</div>
         </button>
       `).join("");
-      plEl.querySelectorAll("[data-place-card]").forEach(btn => btn.addEventListener("click", () => { state.selectedPlaceId = btn.dataset.placeCard; renderMapAndPlaces(); }));
+      plEl.querySelectorAll("[data-place-card]").forEach(btn => btn.addEventListener("click", () => {
+        state.selectedPlaceId = btn.dataset.placeCard;
+        renderMapAndPlaces(false, true);
+      }));
     }
 
     // =========================================================================
@@ -1440,6 +1624,7 @@
         { id: "kornreich", label: "Kornreich & Frank (7)" },
         { id: "bloom", label: "Bloom (1)" },
         { id: "grover", label: "Grover (2)" },
+        { id: "belfer", label: "Belfer / Bukovina (2)" },
         { id: "lawrence", label: "Lawrence UK (2)" },
       ];
       document.getElementById("docs-branch-filters").innerHTML = filters.map(f => `
@@ -1655,13 +1840,16 @@
     // =========================================================================
     document.querySelectorAll(".tab-btn").forEach(btn => btn.addEventListener("click", () => switchTab(btn.dataset.tab)));
     document.querySelectorAll(".tree-mode-btn").forEach(btn => btn.addEventListener("click", () => switchTreeMode(btn.dataset.mode)));
-    document.getElementById("zoom-in").addEventListener("click", () => { state.zoom = Math.min(1.6, +(state.zoom + 0.14).toFixed(2)); applyZoom(); });
-    document.getElementById("zoom-out").addEventListener("click", () => { state.zoom = Math.max(0.32, +(state.zoom - 0.14).toFixed(2)); applyZoom(); });
+    document.getElementById("zoom-in").addEventListener("click", () => zoomAtPoint(state.zoom * 1.18, undefined, undefined, true));
+    document.getElementById("zoom-out").addEventListener("click", () => zoomAtPoint(state.zoom / 1.18, undefined, undefined, true));
     document.getElementById("zoom-fit").addEventListener("click", fitTreeToScreen);
-    document.getElementById("zoom-center").addEventListener("click", () => centerOnPerson(state.selectedPersonId));
+    document.getElementById("zoom-center").addEventListener("click", () => centerOnPerson(state.selectedPersonId, true));
+    document.getElementById("zoom-brett").addEventListener("click", () => jumpToPersonInBestTree("P001"));
+    document.getElementById("btn-map-streets").addEventListener("click", () => { state.mapStyle = "streets"; updateLeafletBasemap(); });
+    document.getElementById("btn-map-sat").addEventListener("click", () => { state.mapStyle = "satellite"; updateLeafletBasemap(); });
     document.getElementById("btn-photos-only").addEventListener("click", () => { state.treePhotosOnly = !state.treePhotosOnly; updatePhotoBadge(); renderTree(); });
     document.getElementById("tree-branch-select").addEventListener("change", e => { state.treeBranch = e.target.value; renderTree(); });
-    document.querySelectorAll(".map-region-btn").forEach(btn => btn.addEventListener("click", () => { state.mapRegion = btn.dataset.region; renderMapAndPlaces(); }));
+    document.querySelectorAll(".map-region-btn").forEach(btn => btn.addEventListener("click", () => { state.mapRegion = btn.dataset.region; renderMapAndPlaces(true, false); }));
     document.getElementById("rec-search").addEventListener("input", e => { state.recSearch = e.target.value; state.recLimit = 40; renderRecords(); });
     document.getElementById("rec-archive-select").addEventListener("change", e => { state.recArchive = e.target.value; state.recLimit = 40; renderRecords(); });
     document.getElementById("rec-load-more").addEventListener("click", () => { state.recLimit += 60; renderRecords(); });
@@ -1694,7 +1882,7 @@
         DATA = json;
         LAYOUTS = json.layouts;
         DATA.people.forEach(p => { peopleById[p.id] = p; });
-        document.getElementById("header-sub").textContent = `12 Generations (1645–2027) · ${DATA.people.length} People · ${countAllPhotos()} Portraits`;
+        document.getElementById("header-sub").textContent = `13 Generations (1645–2027) · ${DATA.people.length} People · ${countAllPhotos()} Portraits`;
         document.getElementById("nav-cnt-places").textContent = `(${DATA.places.length})`;
         document.getElementById("nav-cnt-docs").textContent = `(${(DATA.docs || []).length})`;
         document.getElementById("nav-cnt-recs").textContent = `(${DATA.records.length})`;
@@ -1702,7 +1890,7 @@
         initRecordFilters();
         selectPerson("P001", false);
         document.getElementById("loading-splash").remove();
-        setTimeout(() => centerOnPerson("P001"), 80);
+        setTimeout(() => centerOnPerson("P001", false), 60);
       })
       .catch(err => {
         document.getElementById("loading-splash").innerHTML = `
