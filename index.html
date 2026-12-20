@@ -6,6 +6,7 @@
   <meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex" />
   <meta name="googlebot" content="noindex, nofollow" />
   <title>Friedman · Belfer · Lawrence — Family Ancestry Archive</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%238C4A27'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-family='Georgia,serif' font-size='38' font-weight='700' fill='%23FAF7F2'%3EF%3C/text%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet" />
@@ -273,29 +274,24 @@
           <svg id="tree-svg" class="block"></svg>
         </div>
 
-        <!-- Floating Legend Pill (Top-Left) -->
-        <div class="hidden md:flex items-center gap-3 absolute top-3 left-3 px-3 py-1.5 rounded-full border border-[var(--border)] bg-[var(--card)]/92 backdrop-blur text-[11px] text-[var(--muted-foreground)] pointer-events-none" style="box-shadow: var(--shadow-sm);">
-          <span class="inline-flex items-center gap-1"><span class="w-2 h-2 rounded-full" style="background: var(--chart-4);"></span>Friedman</span>
-          <span class="inline-flex items-center gap-1"><span class="w-2 h-2 rounded-full" style="background: var(--chart-1);"></span>Kornreich/Frank</span>
-          <span class="inline-flex items-center gap-1"><span class="w-2 h-2 rounded-full" style="background: var(--chart-2);"></span>Bloom</span>
-          <span class="inline-flex items-center gap-1"><span class="w-2 h-2 rounded-full" style="background: var(--chart-3);"></span>Grover/Schwartz</span>
-          <span class="inline-flex items-center gap-1"><span class="w-2 h-2 rounded-full" style="background: var(--chart-5);"></span>Belfer/Skop</span>
-          <span class="inline-flex items-center gap-1"><span class="w-2 h-2 rounded-full" style="background: var(--chart-6);"></span>Lawrence UK</span>
-        </div>
-
         <!-- Floating Zoom & Pan Toolbar (Bottom-Left) -->
         <div id="tree-zoom-controls" class="absolute bottom-4 left-4 flex items-center gap-1 px-2 py-1.5 rounded-xl border border-[var(--border)] bg-[var(--card)]/95 backdrop-blur text-xs" style="box-shadow: var(--shadow-md);">
           <button id="zoom-out" class="w-7 h-7 rounded-lg hover:bg-[var(--accent)] font-bold text-sm text-[var(--foreground)]" title="Zoom out">−</button>
-          <span id="zoom-label" class="font-mono tabular-nums text-[var(--muted-foreground)] w-11 text-center">80%</span>
+          <span id="zoom-label" class="font-mono tabular-nums text-[var(--muted-foreground)] w-11 text-center">82%</span>
           <button id="zoom-in" class="w-7 h-7 rounded-lg hover:bg-[var(--accent)] font-bold text-sm text-[var(--foreground)]" title="Zoom in">+</button>
           <div class="w-px h-4 bg-[var(--border)] mx-0.5"></div>
           <button id="zoom-fit" class="px-2 py-1 rounded-lg hover:bg-[var(--accent)] font-medium text-[var(--foreground)]" title="Fit entire tree to screen">Fit</button>
           <button id="zoom-center" class="px-2 py-1 rounded-lg hover:bg-[var(--accent)] font-medium text-[var(--foreground)] hidden sm:inline" title="Center on selected person">Center</button>
         </div>
 
-        <!-- Floating Hint (Bottom-Right) -->
-        <div class="hidden xl:block absolute bottom-4 right-4 px-3 py-1.5 rounded-full border border-[var(--border)] bg-[var(--card)]/90 backdrop-blur text-[11px] text-[var(--muted-foreground)] pointer-events-none">
-          Drag to pan · Pinch / Ctrl+Scroll to zoom · Click any card for bio &amp; records
+        <!-- Floating Branch Legend Pill (Bottom-Right — never overlaps top cards!) -->
+        <div class="hidden xl:flex items-center gap-3 absolute bottom-4 right-4 px-3.5 py-1.5 rounded-full border border-[var(--border)] bg-[var(--card)]/92 backdrop-blur text-[11px] text-[var(--muted-foreground)] pointer-events-none" style="box-shadow: var(--shadow-sm);">
+          <span class="inline-flex items-center gap-1"><span class="w-2 h-2 rounded-full" style="background: var(--chart-4);"></span>Friedman</span>
+          <span class="inline-flex items-center gap-1"><span class="w-2 h-2 rounded-full" style="background: var(--chart-1);"></span>Kornreich/Frank</span>
+          <span class="inline-flex items-center gap-1"><span class="w-2 h-2 rounded-full" style="background: var(--chart-2);"></span>Bloom</span>
+          <span class="inline-flex items-center gap-1"><span class="w-2 h-2 rounded-full" style="background: var(--chart-3);"></span>Grover/Schwartz</span>
+          <span class="inline-flex items-center gap-1"><span class="w-2 h-2 rounded-full" style="background: var(--chart-5);"></span>Belfer/Skop</span>
+          <span class="inline-flex items-center gap-1"><span class="w-2 h-2 rounded-full" style="background: var(--chart-6);"></span>Lawrence UK</span>
         </div>
       </div>
 
@@ -1706,6 +1702,7 @@
         initRecordFilters();
         selectPerson("P001", false);
         document.getElementById("loading-splash").remove();
+        setTimeout(() => centerOnPerson("P001"), 80);
       })
       .catch(err => {
         document.getElementById("loading-splash").innerHTML = `
