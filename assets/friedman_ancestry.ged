@@ -1,6 +1,6 @@
 0 HEAD
-1 SOUR Antigravity_Friedman_Ancestry_V6
-2 NAME Friedman-Belfer-Lawrence Unified Master Archive (V6)
+1 SOUR Antigravity_Friedman_Ancestry_V7
+2 NAME Friedman-Belfer-Lawrence Unified Master Archive (V7)
 1 GEDC
 2 VERS 5.5.1
 2 FORM LINEAGE-LINKED
@@ -910,20 +910,21 @@
 1 NAME Alexei Leib /Belfer/
 1 SEX M
 1 BIRT
-2 PLAC Former Soviet Union (Tyumen / Chernivtsi roots)
-1 OCCU Founder of BALM Therapy (Manual & Bioenergy Therapist); M.S. Chemical Engineering
+2 DATE 1954-01-31
+2 PLAC Chernivtsi, Ukrainian SSR (Ukraine)
+1 OCCU Chemical Engineer (MSChE); Manual & Bioenergy Therapist; Creator of BALM Therapy
 1 FAMS @F42@
 1 FAMC @F49@
-1 NOTE Father of Esther A. Belfer; husband of Rozalia Getzel Belfer (née Levina); son of Leib Belfer and Ruhel (née Melman); maternal half-brother of Gennedy (Gennady) Joutovsky (and note: confirm whether family note 'Alexei half-brother' refers s
+1 NOTE Father of Dr. Esther A. Belfer & Roshelle Belfer; husband of Rozalia Getzel Belfer (née Levina, married 1989 in Chernivtsi). Born January 31, 1954 in Chernivtsi, Ukraine (Черновцы) to decorated WWII veteran Leib Belfer (1925–2012) and medic
 0 @IP103@ INDI
 1 NAME Rozalia Getzel /Belfer/
 1 SEX F
 1 BIRT
-2 PLAC Former Soviet Union
-1 OCCU Physician Assistant (PA), RWJBarnabas Health (Livingston, NJ)
+2 PLAC Ukrainian SSR / USSR
+1 OCCU Physician Assistant (NJ License #25MP00063800 — Vascular Surgery & Non-Invasive Cardiology); formerly Hydrometeorologist (Chernivtsi)
 1 FAMS @F42@
 1 FAMC @F43@
-1 NOTE Mother of Esther A. Belfer; wife of Alexei Leib Belfer; daughter of Getzel Skop (Levina) and Fayina (née Pozdnyakov). Carries her father's name 'Getzel' as her patronymic middle name. Registered Physician Assistant practicing in New Jersey.
+1 NOTE Mother of Dr. Esther A. Belfer & Roshelle Belfer; wife of Alexei Leib Belfer (married 1989 in Chernivtsi). Daughter of Getzel Skop (Levina) and Fayina Levina (née Pozdnyakov). Per Sofya Berezina's «Евреи Буковины. Славные имена», graduated 
 0 @IP104@ INDI
 1 NAME Getzel /Skop/
 1 SEX M
@@ -961,7 +962,7 @@
 1 BIRT
 2 PLAC Eastern Europe / Former USSR
 1 FAMC @F44@
-1 NOTE Brother of Getzel Skop and Chaya (Skop) Sendersky; son of Uri Skop and Leah Lifshitz (Лифшиц); maternal grand-uncle of Esther A. Belfer.
+1 NOTE Brother of Getzel Skop (Levina) and Chaya (Skop) Sendersky; son of Uri Skop & Leah Lifshitz (Лифшиц). [Israeli Cemetery Lead to Confirm with Rozalia]: Gravez.me records «לייבה סקופ» (Leiba Skop), died June 27, 2009, buried in Beer Sheva New
 0 @IP111@ INDI
 1 NAME Chaya /Sendersky/
 1 SEX F
@@ -976,7 +977,7 @@
 1 BIRT
 2 PLAC Eastern Europe / Former USSR
 1 FAMS @F45@
-1 NOTE Husband of Chaya Sendersky (née Skop); father of Alexander Sendersky and Fruma (Sendersky) Gandelman; namesake of great-grandson Joseph Gandelman.
+1 NOTE Husband of Chaya Sendersky (née Skop); father of Alexander Sendersky and Fruma (Sendersky) Gandelman. [Russian Archive Lead to Confirm with Rozalia]: Russian WWII veteran archives document Guards Major «Иосиф Альтерович Сендерский» (b. ~192
 0 @IP113@ INDI
 1 NAME Alexander /Sendersky/
 1 SEX M
@@ -1042,7 +1043,7 @@
 2 PLAC Eastern Europe / Former USSR
 1 FAMS @F5@
 1 FAMC @F44@
-1 NOTE Skop–Lifshitz branch relative listed right under Uri Skop & Leah Lifshitz (Лифшиц) — linked provisionally as sibling of Getzel/Leib/Chaya (confirm with Rozalia whether Raisa is a daughter of Uri & Leah or of Leib Skop). Mother of Guy, Uri (
+1 NOTE Relative on Esther's Skop–Lifshitz maternal lineage (Rozalia & Alexei Belfer family notes); branch connected to Guy, Uri & Yulia (children Etai & Yasmine). [Israeli Cemetery Lead to Confirm with Rozalia]: Gravez.me records «ראיסה רויטמן» (R
 0 @IP125@ INDI
 1 NAME Guy /Roitman/
 1 SEX M
@@ -1073,18 +1074,28 @@
 1 NAME Leib /Belfer/
 1 SEX M
 1 BIRT
+2 DATE 1925
 2 PLAC Eastern Europe / Former USSR
+1 DEAT
+2 DATE 2012
+2 PLAC Former USSR / Diaspora (verify city with Alexei)
+1 OCCU Decorated Red Army WWII Combat Veteran (Disabled); Factory Tool-and-Die Maker (слесарь-инструментальщик)
 1 FAMS @F49@
 1 FAMC @F50@
-1 NOTE Paternal grandfather of Esther A. Belfer! Husband of Ruhel (née Melman); father of Alexei Leib Belfer (who carries his patronymic middle name 'Leib'). Linked provisionally to Eliyahu Chaimovich Belfer -> Chaim Belfer (confirm exact generati
+1 NOTE Paternal grandfather of Dr. Esther A. Belfer; father of Alexei Leib Belfer (b. Jan 31, 1954, Chernivtsi); son of Eliyahu Chaimovich Belfer and grandson of Chaim Belfer. Per Sofya Berezina's «Евреи Буковины. Славные имена», Leib Belfer (Лейб
 0 @IP131@ INDI
 1 NAME Ruhel Belfer / /Joutovsky/
 1 SEX F
 1 BIRT
+2 DATE 1926
 2 PLAC Eastern Europe / Former USSR
+1 DEAT
+2 DATE 1984
+2 PLAC Chernivtsi, Ukrainian SSR (Ukraine)
+1 OCCU Medical Laboratory Technician (медицинский лаборант)
 1 FAMS @F49@
 1 FAMS @F52@
-1 NOTE Paternal grandmother of Esther A. Belfer! Maiden name Melman. Married Leib Belfer (mother of Alexei Leib Belfer) and Leonid Joutovsky (mother of Gennedy/Gennady Joutovsky, Alexei's maternal half-brother!).
+1 NOTE Paternal grandmother of Dr. Esther A. Belfer; née Melman (Мельман). Per Sofya Berezina's «Евреи Буковины. Славные имена», Ruhel / Rukhale (known in Russian as Rozalia / Розалия, 1926–1984) worked as a medical laboratory technician (медицинс
 0 @IP132@ INDI
 1 NAME Eliyahu Chaimovich /Belfer/
 1 SEX M
@@ -1114,7 +1125,7 @@
 2 PLAC Former USSR
 1 FAMS @F53@
 1 FAMC @F52@
-1 NOTE Maternal half-brother of Alexei Leib Belfer (son of Leonid Joutovsky and Ruhel née Melman); uncle of Esther A. Belfer! Father of Dr. Mikhail Joutovsky (DO), Leonid Joutovsky, and Dr. Boris Joutovsky (DO).
+1 NOTE Half-brother of Alexei Leib Belfer; son of Ruhel (née Melman, 1926–1984) and Leonid Joutovsky (Sr.); husband of Dr. Alla R. Joutovsky, M.D.; father of Dr. Mikhail Joutovsky (DO), Leonid ('Lenny') Joutovsky, and Dr. Boris Joutovsky (DO). [Ru
 0 @IP136@ INDI
 1 NAME Dr. Mikhail Joutovsky, /DO/
 1 SEX M
@@ -3193,14 +3204,16 @@
 1 NAME Roshelle /Belfer/
 1 SEX F
 1 BIRT
+2 DATE 1994
 2 PLAC USA
 1 FAMC @F42@
-1 NOTE Sister of Dr. Esther A. Belfer; daughter of Alexei Leib Belfer & Rozalia Getzel Belfer (née Levina). Portrait verified by Brett from Google Photos.
+1 NOTE Older sister of Dr. Esther A. Belfer; daughter of Alexei Leib Belfer & Rozalia Getzel Belfer (née Levina). Birth year 1994 confirmed in Sofya Berezina's «Евреи Буковины. Славные имена». Portrait verified by Brett from Google Photos.
 0 @IP154@ INDI
-1 NAME Alla /Joutovsky/
+1 NAME Dr. Alla R. Joutovsky, /M.D./
 1 SEX F
+1 OCCU Anatomic & Clinical Pathologist (NY License #229396; NYU School of Medicine / Mineola, NY)
 1 FAMS @F53@
-1 NOTE Wife of Gennedy Joutovsky (Alexei Belfer's half-brother); mother of Dr. Mikhail, Leonid ('Lenny'), and Dr. Boris Joutovsky (confirmed from Brett & Esther's wedding seating chart, Table 17).
+1 NOTE Wife of Gennedy Joutovsky (Alexei Belfer's half-brother); mother of Dr. Mikhail, Leonid ('Lenny'), and Dr. Boris Joutovsky. Confirmed via CMS NPI Registry (#1730141847) & NIH/PubMed as an Anatomic & Clinical Pathologist (medical school clas
 0 @IP338@ INDI
 1 NAME Brett /Diorio/
 1 SEX M
