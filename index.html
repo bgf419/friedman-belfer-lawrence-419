@@ -180,7 +180,7 @@
   <div id="loading-splash" class="fixed inset-0 z-50 flex flex-col items-center justify-center gap-3 bg-[var(--background)]">
     <div class="w-10 h-10 rounded-full border-2 border-[var(--border)] border-t-[var(--primary)] animate-spin"></div>
     <div class="font-display text-lg font-semibold text-[var(--foreground)]">Friedman · Belfer · Lawrence</div>
-    <div class="text-xs text-[var(--muted-foreground)]">Loading 422 relatives, 71 portraits &amp; 402 archive records…</div>
+    <div class="text-xs text-[var(--muted-foreground)]">Loading 422 relatives, 83 portraits &amp; 403 archive records…</div>
   </div>
 
   <!-- STICKY FULL-WIDTH APP SHELL HEADER -->
@@ -195,7 +195,7 @@
           Friedman · Belfer · Lawrence
         </div>
         <div id="header-sub" class="text-[11px] text-[var(--muted-foreground)] truncate hidden sm:block">
-          13 Generations (1645–2027) · 422 People · 71 Portraits
+          13 Generations (1645–2027) · 422 People · 83 Portraits
         </div>
       </div>
     </div>
@@ -212,7 +212,7 @@
         Originals <span class="opacity-75 font-mono text-[11px]" id="nav-cnt-docs">(16)</span>
       </button>
       <button class="tab-btn px-2.5 sm:px-3 py-1.5 rounded-lg text-xs font-semibold border border-transparent text-[var(--foreground)] hover:bg-[var(--accent)] whitespace-nowrap" data-tab="records" data-active="false">
-        Records <span class="opacity-75 font-mono text-[11px]" id="nav-cnt-recs">(402)</span>
+        Records <span class="opacity-75 font-mono text-[11px]" id="nav-cnt-recs">(403)</span>
       </button>
       <button class="tab-btn px-2.5 sm:px-3 py-1.5 rounded-lg text-xs font-semibold border border-transparent text-[var(--foreground)] hover:bg-[var(--accent)] whitespace-nowrap" data-tab="timeline" data-active="false">
         Timeline
@@ -291,7 +291,7 @@
           <div id="search-results-pop" class="hidden absolute right-0 sm:left-0 mt-1 w-80 max-h-80 overflow-y-auto rounded-xl border border-[var(--border)] bg-[var(--card)] p-1 z-40 text-xs" style="box-shadow: var(--shadow-md);"></div>
         </div>
         <button id="btn-photos-only" class="pill-btn px-2.5 py-1 rounded-lg text-xs font-medium border border-[var(--border)] bg-[var(--content)] text-[var(--foreground)] whitespace-nowrap" data-active="false">
-          Photos (71)
+          Photos (83)
         </button>
         <select id="tree-branch-select" class="px-2 py-1 rounded-lg text-xs border border-[var(--border)] bg-[var(--content)] text-[var(--foreground)] focus:outline-none">
           <option value="all">All 6 Lines (422)</option>
@@ -1161,9 +1161,18 @@
             ${p.birth_date || p.birth_place ? `<div><span class="text-[var(--muted-foreground)] font-medium">Born:</span> ${esc(p.birth_date || "—")}${p.birth_place ? ` · ${esc(p.birth_place)}` : ""}</div>` : ""}
             ${p.death_date || p.death_place ? `<div><span class="text-[var(--muted-foreground)] font-medium">Died:</span> ${esc(p.death_date || "—")}${p.death_place ? ` · ${esc(p.death_place)}` : ""}</div>` : ""}
             ${p.occupation ? `<div><span class="text-[var(--muted-foreground)] font-medium">Occupation:</span> ${esc(p.occupation)}</div>` : ""}
+            ${p.location ? `<div><span class="text-[var(--muted-foreground)] font-medium">Location:</span> ${esc(p.location)}</div>` : ""}
           </div>
 
           <p class="text-xs sm:text-sm leading-relaxed text-[var(--foreground)]">${esc(p.bio)}</p>
+          ${(p.social_links || []).length ? `
+            <div class="space-y-1.5">
+              <div class="text-[11px] font-semibold uppercase tracking-wider text-[var(--muted-foreground)]">Public Profiles & Links</div>
+              <div class="flex flex-wrap gap-1.5">
+                ${p.social_links.map(lk => `<a href="${esc(lk.url)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-xs font-medium border border-[var(--border)] bg-[var(--content)] hover:border-[var(--primary)] hover:text-[var(--primary)] text-[var(--foreground)] transition">${esc(lk.label)} <span class="opacity-60">↗</span></a>`).join("")}
+              </div>
+            </div>
+          ` : ""}
           ${relChips("Parents", parents)}
           ${relChips("Spouse(s)", spouses)}
           ${relChips("Children", children)}
@@ -1854,7 +1863,7 @@
     document.getElementById("rec-archive-select").addEventListener("change", e => { state.recArchive = e.target.value; state.recLimit = 40; renderRecords(); });
     document.getElementById("rec-load-more").addEventListener("click", () => { state.recLimit += 60; renderRecords(); });
     document.getElementById("rec-load-all").addEventListener("click", () => { state.recLimit = DATA.records.length; renderRecords(); });
-    document.getElementById("btn-export-csv").addEventListener("click", () => downloadCsv(DATA.records, "friedman_ancestry_393_records.csv"));
+    document.getElementById("btn-export-csv").addEventListener("click", () => downloadCsv(DATA.records, "friedman_ancestry_403_records.csv"));
     document.getElementById("btn-export-filtered").addEventListener("click", () => downloadCsv(getFilteredRecords(), "friedman_ancestry_filtered_records.csv"));
     document.getElementById("btn-export-photos").addEventListener("click", () => {
       const blob = new Blob([JSON.stringify(customPhotos, null, 2)], { type: "application/json" });

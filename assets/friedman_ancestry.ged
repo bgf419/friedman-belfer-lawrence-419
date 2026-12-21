@@ -1,12 +1,11 @@
 0 HEAD
-1 SOUR Antigravity_Friedman_Ancestry_V8
-2 NAME Friedman-Belfer-Lawrence Exhaustive Master Archive (V8)
+1 SOUR FRIEDMAN-BELFER-LAWRENCE-V9
+2 VERS 9.0
 1 GEDC
 2 VERS 5.5.1
 2 FORM LINEAGE-LINKED
 1 CHAR UTF-8
-1 DATE 20 DEC 2026
-0 @IP000@ INDI
+0 @I1@ INDI
 1 NAME Baby Boy /Friedman/
 1 SEX M
 1 BIRT
@@ -14,7 +13,7 @@
 2 PLAC Expected Feb 5, 2027
 1 FAMC @F12@
 1 NOTE Unnamed, unborn son of Brett Gregory Friedman and Esther A. Belfer, due February 5, 2027! Unites Brett's four Eastern European & Galician grandparent lines (Friedman, Kornreich/Werner/Ames/Frank, Bloom/Broder/Schechter, Grover/Cohen/Schwart
-0 @IP001@ INDI
+0 @I2@ INDI
 1 NAME Brett Gregory /Friedman/
 1 SEX M
 1 BIRT
@@ -24,7 +23,7 @@
 1 FAMS @F12@
 1 FAMC @F13@
 1 NOTE Research anchor. Born April 19, 1995 in Red Bank, NJ; married Esther A. Belfer (expecting their baby boy due Feb 5, 2027!). Descends across all four grandparent lines from Poland (Sanok, Brzozowiec, Szczawne-Kulaszne, Czaszyn, Drohobyczka, 
-0 @IP002@ INDI
+0 @I3@ INDI
 1 NAME Michelle Ilise /Lawrence/
 1 SEX F
 1 BIRT
@@ -34,7 +33,7 @@
 1 FAMS @F66@
 1 FAMC @F13@
 1 NOTE Older sister of Brett Gregory Friedman; born Jan 26, 1993 in Red Bank, NJ; married Stephen Philip Lawrence (from Maidstone, Kent, England); mother of Delilah Jeanne (2020), Chloe Leanne (2023), and Colin Lawrence! Built the 200-person Ances
-0 @IP003@ INDI
+0 @I4@ INDI
 1 NAME Jeffery Alan /Friedman/
 1 SEX M
 1 BIRT
@@ -43,7 +42,7 @@
 1 FAMS @F13@
 1 FAMC @F15@
 1 NOTE Father of Michelle and Brett Friedman; youngest of three sons of Murray Philip Friedman and Estelle (Kornreich) Friedman. (Note: Michelle's Ancestry tree lists 19 Sep 1963 vs. Brett's 19 Aug 1963 — preserved Brett's Aug 19 date.)
-0 @IP004@ INDI
+0 @I5@ INDI
 1 NAME Barbara Anne /Friedman/
 1 SEX F
 1 BIRT
@@ -52,7 +51,7 @@
 1 FAMS @F13@
 1 FAMC @F16@
 1 NOTE Mother of Michelle and Brett Friedman; older daughter of David Bloom and Carole Joyce (Grover) Bloom. Born Dec 23, 1965 in Brooklyn, NY; lived in Manalapan, NJ.
-0 @IP005@ INDI
+0 @I6@ INDI
 1 NAME Michael Scott /Friedman/
 1 SEX M
 1 BIRT
@@ -61,7 +60,7 @@
 1 FAMS @F14@
 1 FAMC @F15@
 1 NOTE Eldest brother of Jeffery Alan Friedman; married Melinda Rudnick on September 11, 1983 (per Frank Family Tree book); father of Stephanie Joy (b. 1987), Jennifer Nicole (b. 1990), and Ashley Jill (b. 1993).
-0 @IP006@ INDI
+0 @I7@ INDI
 1 NAME Richard Craig /Friedman/
 1 SEX M
 1 BIRT
@@ -69,7 +68,7 @@
 2 PLAC New York
 1 FAMC @F15@
 1 NOTE Older brother of Jeffery Alan Friedman.
-0 @IP007@ INDI
+0 @I8@ INDI
 1 NAME Lori Helaine /Bloom-Jefferson/
 1 SEX F
 1 BIRT
@@ -78,7 +77,7 @@
 1 FAMS @F80@
 1 FAMC @F16@
 1 NOTE Younger sister of Barbara Anne Friedman; born Oct 7, 1968 in Brooklyn, NY to David Bloom and Carole Joyce (Grover) Bloom. Married Matthew A. Jefferson on Sept 29, 2001 in Easton, CT; mother of Jordan (b. Jan 12, 2004) and Noah David Bloom-J
-0 @IP010@ INDI
+0 @I9@ INDI
 1 NAME Murray Philip /Friedman/
 1 SEX M
 1 BIRT
@@ -91,7 +90,7 @@
 1 FAMS @F15@
 1 FAMC @F23@
 1 NOTE Paternal grandfather of Brett Friedman! Born Feb 9, 1927 in New York, NY to Isidore (Poland) and Beatrice (Russia) Friedman. Confirmed on his original May 9, 1946 WWII Draft Card (age 19, already a WWII veteran, 6'0", 175 lbs, black hair, b
-0 @IP014@ INDI
+0 @I10@ INDI
 1 NAME Morton /Friedman/
 1 SEX M
 1 BIRT
@@ -102,7 +101,7 @@
 1 FAMS @F17@
 1 FAMC @F23@
 1 NOTE Older brother of Murray Philip Friedman (born 1925 in NY to Isidore & Beatrice Friedman). Married Ruth Resnick (c. 1922 Elizabeth, NJ – Apr 15, 2016 Houston, TX). Father of Kenneth ('Ken', b. Oct 25, 1949 Houston) and Steven Friedman (m. Ja
-0 @IP019@ INDI
+0 @I11@ INDI
 1 NAME Ruth Resnick /Friedman/
 1 SEX F
 1 BIRT
@@ -114,7 +113,7 @@
 1 FAMS @F17@
 1 FAMS @F153@
 1 NOTE Wife of Morton ('Morty') Friedman (later remarried Lester Weisman in 1988 in Harris County, TX). Born c. 1922 in Elizabeth, NJ; died April 15, 2016 in Houston, TX.
-0 @IP011@ INDI
+0 @I12@ INDI
 1 NAME Estelle /Friedman/
 1 SEX F
 1 BIRT
@@ -126,7 +125,7 @@
 1 FAMS @F15@
 1 FAMC @F20@
 1 NOTE Paternal grandmother of Brett Friedman! Born Feb 23, 1932 in New York to centenarian immigrants Leibusch ('Leo') Kornreich and Frieda (Werner) Kornreich from Sanok, Poland. Visually verified on the April 6, 1950 U.S. Census (age 18, single)
-0 @IP015@ INDI
+0 @I13@ INDI
 1 NAME Stanley L. /Kornreich/
 1 SEX M
 1 BIRT
@@ -137,7 +136,7 @@
 2 PLAC New York City, NY
 1 FAMC @F20@
 1 NOTE Paternal grand-uncle of Brett Friedman; younger brother of Estelle (Kornreich) Friedman. Born Oct 26, 1934 in NY; visually verified on the April 6, 1950 U.S. Census (age 15) at 1073 Eastern Parkway, Apt 2A, Brooklyn. Died July 29, 2016 in N
-0 @IP012@ INDI
+0 @I14@ INDI
 1 NAME David /Bloom/
 1 SEX M
 1 BIRT
@@ -149,7 +148,7 @@
 1 FAMS @F16@
 1 FAMC @F21@
 1 NOTE Maternal grandfather of Brett Friedman. Confirmed across the April 5, 1950 Census (age 7 at standing 964 Belmont Ave, Apt 2A, Brooklyn) and NARA Social Security NUMIDENT SS-5 & Death records (b. Dec 24, 1942 in Brooklyn to Meyer Bloom & Gus
-0 @IP016@ INDI
+0 @I15@ INDI
 1 NAME Sidney /Bloom/
 1 SEX M
 1 BIRT
@@ -158,7 +157,7 @@
 1 FAMS @F18@
 1 FAMC @F21@
 1 NOTE Brother of David Bloom; confirmed on the April 5, 1950 U.S. Census Sample Line 25 (age 6 at 964 Belmont Ave, Apt 2A, Brooklyn, attending 1st grade). Married Roberta Bloom (b. 1944).
-0 @IP013@ INDI
+0 @I16@ INDI
 1 NAME Carole Joyce /Bloom/
 1 SEX F
 1 BIRT
@@ -170,7 +169,7 @@
 1 FAMS @F16@
 1 FAMC @F22@
 1 NOTE Maternal grandmother of Brett Friedman. Born Dec 9, 1943 in Brooklyn, NY; confirmed as 'Carol J. Grover' (age 6, Sample Line 25, 1st grade) on the April 14, 1950 Census at standing 785 East 4th St, Apt A4, Kensington, Brooklyn. Married Davi
-0 @IP017@ INDI
+0 @I17@ INDI
 1 NAME Joan S. /Jones/
 1 SEX F
 1 BIRT
@@ -182,7 +181,7 @@
 1 FAMS @F19@
 1 FAMC @F22@
 1 NOTE Older sister of Carole Joyce (Grover) Bloom. Confirmed as 'Joan S. Grover' (age 10, born NY) on the 1950 Census at 785 East 4th St, Apt A4, Brooklyn. Married John F. Jones; lived in Atlanta, GA; mother of Karen Harrington (m. Terrance Harri
-0 @IP018@ INDI
+0 @I18@ INDI
 1 NAME John F. /Jones/
 1 SEX M
 1 DEAT
@@ -190,7 +189,7 @@
 2 PLAC Atlanta, Georgia
 1 FAMS @F19@
 1 NOTE Husband of Joan (Grover) Jones; lived in Atlanta, GA; father of Karen (mother of Nicole, Jenna, and Matt Harrington) and Allan Jones (married Jennifer; father of Sydney).
-0 @IP028@ INDI
+0 @I19@ INDI
 1 NAME Isidore /Friedman/
 1 SEX M
 1 BIRT
@@ -202,7 +201,7 @@
 1 OCCU Proprietor, Cleaning, Pressing & Alteration Tailor Shop (66 hrs/wk, 1950 Census)
 1 FAMS @F23@
 1 NOTE Paternal great-grandfather of Brett Friedman! Unlocked by combining Murray Philip Friedman's May 9, 1946 Draft Card ('430 W. 119 Street, UN 4-0400, Father Mr. Isadore Friedman') with our newly downloaded April 6, 1950 U.S. Federal Census (M
-0 @IP029@ INDI
+0 @I20@ INDI
 1 NAME Beatrice /Friedman/
 1 SEX F
 1 BIRT
@@ -214,7 +213,7 @@
 1 OCCU Homemaker (1950 Census, 430 West 119th St, Manhattan)
 1 FAMS @F23@
 1 NOTE Paternal great-grandmother of Brett Friedman! Visually verified on the April 6, 1950 U.S. Federal Census (Manhattan ED 31-1049, Sheet 5, Line 14): Beatrice Friedman, age 49 (b. c. 1900–1901 in Russia), naturalized U.S. citizen, living with 
-0 @IP020@ INDI
+0 @I21@ INDI
 1 NAME Leibusch /Kornreich/
 1 SEX M
 1 BIRT
@@ -227,7 +226,7 @@
 1 FAMS @F20@
 1 FAMC @F24@
 1 NOTE Paternal great-grandfather of Brett Friedman; lived to age 102! Born March 15, 1896 in Sanok, Galicia (Poland). Married Frieda Werner c. 1928 (verified by 1950 Census Sample Line 27: married 22 years!) and immigrated to NYC in late 1928/192
-0 @IP021@ INDI
+0 @I22@ INDI
 1 NAME Frieda /Kornreich/
 1 SEX F
 1 BIRT
@@ -240,7 +239,7 @@
 1 FAMS @F20@
 1 FAMC @F25@
 1 NOTE Paternal great-grandmother of Brett Friedman; lived to age 100 — and Brett was 100% right that her maiden name was WERNER! Born Dec 27/29, 1900 in Sanok, Poland, daughter of Solomon Werner (of Brzozowiec, Lesko, Poland; d. 1916 during WWI) 
-0 @IP022@ INDI
+0 @I23@ INDI
 1 NAME Meyer /Bloom/
 1 SEX M
 1 BIRT
@@ -253,7 +252,7 @@
 1 FAMS @F21@
 1 FAMC @F26@
 1 NOTE Maternal great-grandfather of Brett Friedman! Born Jan 14, 1915 in NY to Russian immigrants Louis Bloom and Anna Broder (lived Ramapo, Rockland County June 1915; Brooklyn 1920–1950). Married Golda 'Augusta' 'Gussie' Schechter on Jan 10, 194
-0 @IP023@ INDI
+0 @I24@ INDI
 1 NAME Golda 'Augusta' /Bloom/
 1 SEX F
 1 BIRT
@@ -266,7 +265,7 @@
 1 FAMS @F21@
 1 FAMC @F28@
 1 NOTE Maternal great-grandmother of Brett Friedman! Born c. 1912–1914 in Poland (daughter of Isaac & Anna Schechter; older brother Herman born Oct 21, 1908 in Podhajec, Poland [now Pidhaitsi, Ukraine]). Immigrated to America in 1921 with her moth
-0 @IP024@ INDI
+0 @I25@ INDI
 1 NAME Arthur 'Buddy' Bernard /Grover/
 1 SEX M
 1 BIRT
@@ -279,7 +278,7 @@
 1 FAMS @F22@
 1 FAMC @F34@
 1 NOTE Maternal great-grandfather of Brett Friedman! Born March 1, 1912 in Brooklyn to Irving Grover (from Pinsk, Belarus) and Minnie Cohen. Married Ruth Schwartz (1936/1937, Brooklyn). Confirmed on April 14, 1950 Census at standing 785 East 4th S
-0 @IP025@ INDI
+0 @I26@ INDI
 1 NAME Ruth /Grover/
 1 SEX F
 1 BIRT
@@ -292,7 +291,7 @@
 1 FAMS @F22@
 1 FAMC @F27@
 1 NOTE Maternal great-grandmother of Brett Friedman! Born Sept 8, 1918 in Brooklyn (confirmed on NARA SS-5; Michelle's tree notes Aug 9, 1918 — month/day transposition 8/9 vs 9/8!) to Henry Schwartz and Jeanette Glaser. Confirmed on April 14, 1950
-0 @IP030@ INDI
+0 @I27@ INDI
 1 NAME Myloch /Kornreich/
 1 SEX M
 1 BIRT
@@ -303,7 +302,7 @@
 2 PLAC Galicia / Poland
 1 FAMS @F24@
 1 NOTE Father of Leibusch ('Leo') Kornreich (b. 1896 Sanok), Max Kornreich (1887–1973 Bronx), Benny, Chavid, Lizer, Rivka, and Solomon Kornreich per Michelle's GEDCOM. (Data Audit Flag: Michelle's tree lists Myloch's birth as '20 Jun 1884', which 
-0 @IP031@ INDI
+0 @I28@ INDI
 1 NAME Esther /Kornreich/
 1 SEX F
 1 BIRT
@@ -314,7 +313,7 @@
 1 FAMS @F24@
 1 FAMC @F29@
 1 NOTE Mother of Leibusch ('Leo') Kornreich and 6 siblings (Max, Rivka, Benny, Lizer, Chavid, Solomon). Per the Frank Family Tree book footnote: 'Although the general consensus is that Esther Werner was the daughter of Lizer and Chavid Ames and th
-0 @IP032@ INDI
+0 @I29@ INDI
 1 NAME Solomon /Werner/
 1 SEX M
 1 BIRT
@@ -325,7 +324,7 @@
 2 PLAC Poland (during WWI)
 1 FAMS @F25@
 1 NOTE Father of Frieda (Werner) Kornreich (b. 1900 Sanok), David Werner (1903–1987), Joseph Werner (1906–1953), and Leo M. Werner (1910–1953). Resided in Dorf Brzozowiec, Lesko (Liska), Poland — right beside Sanok and Szczawne-Kulaszne! Died in P
-0 @IP033@ INDI
+0 @I30@ INDI
 1 NAME Regina /Werner/
 1 SEX F
 1 BIRT
@@ -337,7 +336,7 @@
 1 FAMS @F25@
 1 FAMC @F35@
 1 NOTE Mother of Frieda (Werner) Kornreich! Born April 4, 1880 in Austrian Galicia, daughter of David Ames and Esther (of Czaszyn, Poland) and granddaughter of Lizer & Chavid Ames (co-founders of the Frank Family Circle!). Survived WWII in Europe 
-0 @IP034@ INDI
+0 @I31@ INDI
 1 NAME Louis /Bloom/
 1 SEX M
 1 BIRT
@@ -349,7 +348,7 @@
 1 OCCU Garment Operator (1920, 1930); Painter (1940)
 1 FAMS @F26@
 1 NOTE Maternal 2x great-grandfather of Brett Friedman! Born c. 1883 in Russia; immigrated c. 1904–1906. Married Anna Broder; lived in Ramapo, Rockland County, NY (1915 State Census) and Brooklyn (1920 ED 84, 1925, 1930 ED 1214, 1940 ED 24-2831). 
-0 @IP035@ INDI
+0 @I32@ INDI
 1 NAME Anna /Bloom/
 1 SEX F
 1 BIRT
@@ -361,7 +360,7 @@
 1 OCCU Homemaker
 1 FAMS @F26@
 1 NOTE Maternal 2x great-grandmother of Brett Friedman! Born c. 1887 in Russia; immigrated c. 1904–1906. Married Louis Bloom; raised 5 children (Lillia, Isidore, Morris, Meyer, Esther) in Ramapo, NY and Brooklyn.
-0 @IP038@ INDI
+0 @I33@ INDI
 1 NAME Isaac /Schechter/
 1 SEX M
 1 BIRT
@@ -373,7 +372,7 @@
 1 OCCU Proprietor / Salesman (1930, 1940 Brooklyn)
 1 FAMS @F28@
 1 NOTE Maternal 2x great-grandfather of Brett Friedman! Born c. 1885 in Poland (son Herman born Oct 21, 1908 in Podhajec, Poland [now Pidhaitsi, Ukraine]). Immigrated ahead of his family in 1913 (just before WWI delayed reunion until 1921!); opera
-0 @IP039@ INDI
+0 @I34@ INDI
 1 NAME Anna /Schechter/
 1 SEX F
 1 BIRT
@@ -385,7 +384,7 @@
 1 OCCU Sales Clerk (1940 Brooklyn)
 1 FAMS @F28@
 1 NOTE Maternal 2x great-grandmother of Brett Friedman! Born c. 1885 in Poland; immigrated to America in 1921 with children Herman, Tess (Molin), and Golda ('Gussie') to reunite with husband Isaac in Brooklyn after WWI.
-0 @IP070@ INDI
+0 @I35@ INDI
 1 NAME Irving /Grover/
 1 SEX M
 1 BIRT
@@ -398,7 +397,7 @@
 1 FAMS @F34@
 1 FAMC @F36@
 1 NOTE Maternal 2x great-grandfather of Brett Friedman! Born Aug 1, 1885 in Pinsk, Russia (now Belarus), son of Abraham B. Grover and Rose/Rachel Wilson; arrived in America c. 1891–1893. Married Minnie Cohen Dec 22, 1908 in Manhattan; lived at 325
-0 @IP071@ INDI
+0 @I36@ INDI
 1 NAME Minnie /Grover/
 1 SEX F
 1 BIRT
@@ -411,7 +410,7 @@
 1 FAMS @F34@
 1 FAMC @F37@
 1 NOTE Maternal 2x great-grandmother of Brett Friedman! Daughter of Samuel Cohen and Rifka Kaufman; born c. 1888–1890 in Russia, arrived c. 1891. Married Irving Grover Dec 22, 1908 in Manhattan; mother of 4 children (confirmed on 1950 Census Sampl
-0 @IP036@ INDI
+0 @I37@ INDI
 1 NAME Henry /Schwartz/
 1 SEX M
 1 BIRT
@@ -424,7 +423,7 @@
 1 FAMS @F27@
 1 FAMC @F38@
 1 NOTE Maternal 2x great-grandfather of Brett Friedman! Born Feb 3, 1894 in Austrian Galicia to Benjamin & Jennie Schwartz; immigrated as a child (1894–1899). Married Jeanette Glaser May 18, 1918 in Manhattan (confirmed on daughter Ruth's NARA SS-
-0 @IP037@ INDI
+0 @I38@ INDI
 1 NAME Jeanette /Schwartz/
 1 SEX F
 1 BIRT
@@ -437,7 +436,7 @@
 1 FAMS @F27@
 1 FAMC @F31@
 1 NOTE Maternal 2x great-grandmother of Brett Friedman! Independently locked via TWO NARA SS-5 records (hers & daughter Ruth's) AND NYC Death Index AND Michelle's GEDCOM: born Feb 12, 1896 in NYC to Louis Glaser & Fannie Epstein; married Henry Sch
-0 @IP072@ INDI
+0 @I39@ INDI
 1 NAME David /Ames/
 1 SEX M
 1 BIRT
@@ -449,7 +448,7 @@
 1 FAMS @F35@
 1 FAMC @F29@
 1 NOTE Son of Lizer & Chavid Ames (brother of Richa Ames Frank and Ignatz/Isaac Ames). Married Esther of Czaszyn; father of Regina Ames (b. Apr 4, 1880 — mother of Frieda Werner Kornreich!), Rose Ames, and Channa Ames.
-0 @IP073@ INDI
+0 @I40@ INDI
 1 NAME Esther /Ames/
 1 SEX F
 1 BIRT
@@ -460,7 +459,7 @@
 2 PLAC Lesko, Podkarpackie, Poland
 1 FAMS @F35@
 1 NOTE Maternal grandmother of Frieda (Werner) Kornreich! Born 1836 in Czaszyn (just south of Sanok, adjacent to Szczawne & Kulaszne!), died 1921 in Lesko, Poland.
-0 @IP074@ INDI
+0 @I41@ INDI
 1 NAME Abraham B. /Grover/
 1 SEX M
 1 BIRT
@@ -471,7 +470,7 @@
 2 PLAC Manhattan, NY
 1 FAMS @F36@
 1 NOTE Maternal 3x great-grandfather of Brett Friedman! Born Dec 6, 1862 in Russia; arrived in New York Sept 23, 1892 (naturalization petition filed NYC NAI 5324244). Father of William Bernard Grover (b. Nov 7, 1884 Pinsk) and Irving Grover (b. Au
-0 @IP075@ INDI
+0 @I42@ INDI
 1 NAME Rose / Rachel /Grover/
 1 SEX F
 1 BIRT
@@ -482,7 +481,7 @@
 2 PLAC New York
 1 FAMS @F36@
 1 NOTE Wife of Abraham B. Grover and mother of Irving Grover (b. 1885 Pinsk) and William Bernard Grover (b. 1884 Pinsk).
-0 @IP076@ INDI
+0 @I43@ INDI
 1 NAME Samuel /Cohen/
 1 SEX M
 1 BIRT
@@ -492,7 +491,7 @@
 2 DATE Deceased
 1 FAMS @F37@
 1 NOTE Father of Minnie (Cohen) Grover; married Rifka Kaufman.
-0 @IP077@ INDI
+0 @I44@ INDI
 1 NAME Rifka /Cohen/
 1 SEX F
 1 BIRT
@@ -502,7 +501,7 @@
 2 DATE Deceased
 1 FAMS @F37@
 1 NOTE Mother of Minnie (Cohen) Grover; wife of Samuel Cohen.
-0 @IP078@ INDI
+0 @I45@ INDI
 1 NAME Benjamin /Schwartz/
 1 SEX M
 1 BIRT
@@ -515,7 +514,7 @@
 1 FAMS @F38@
 1 FAMC @F4@
 1 NOTE Maternal 3x great-grandfather of Brett Friedman! Born Dec 21, 1870 (c. 1867–1870) in Austrian Galicia, son of Bessie Weintraub (Schwartzbarth). Married Jennie in 1890; arrived NYC March 10, 1894; worked as a garment operator and presser in 
-0 @IP079@ INDI
+0 @I46@ INDI
 1 NAME Jennie /Schwartz/
 1 SEX F
 1 BIRT
@@ -527,7 +526,7 @@
 1 OCCU Homemaker
 1 FAMS @F38@
 1 NOTE Maternal 3x great-grandmother of Brett Friedman! Born 1872 in Austria; married Benjamin Schwartz in 1890; immigrated 1894–1898. Mother of Henry (1894), David (~1900), Morris (~1902), and Eva (~1905). Died Aug 24, 1925 in Manhattan.
-0 @IP044@ INDI
+0 @I47@ INDI
 1 NAME Louis /Glaser/
 1 SEX M
 1 BIRT
@@ -538,7 +537,7 @@
 2 PLAC Manhattan, NY
 1 FAMS @F31@
 1 NOTE Maternal 3x great-grandfather of Brett Friedman! Confirmed on Jeanette Glaser Schwartz's NARA SS-5 AND Michelle's GEDCOM: born c. 1874 in Russia, arrived 1888, married Fannie Epstein in 1891 in Manhattan; lived in Brooklyn Ward 26 (1900), M
-0 @IP045@ INDI
+0 @I48@ INDI
 1 NAME Fannie /Glaser/
 1 SEX F
 1 BIRT
@@ -551,7 +550,7 @@
 1 FAMS @F31@
 1 FAMC @F39@
 1 NOTE Maternal 3x great-grandmother of Brett Friedman! Confirmed as 'Fannie Epstein' on Jeanette Glaser's NARA SS-5 AND Michelle's GEDCOM: daughter of Wolfe & Goldie Epstein, born c. 1873 in Russia, arrived 1890, married Louis Glaser in 1891 in M
-0 @IP040@ INDI
+0 @I49@ INDI
 1 NAME Lizer /Ames/
 1 SEX M
 1 BIRT
@@ -562,7 +561,7 @@
 2 PLAC Drohobyczka, Podkarpackie, Poland
 1 FAMS @F29@
 1 NOTE 4x great-grandfather of Brett Friedman & co-founding patriarch of the Frank Family Circle! Born 1823, died 1905 in Drohobyczka, Podkarpackie, Poland. Father of David Ames (Brett's direct ancestor via Regina Ames & Frieda Werner!), Richa Ame
-0 @IP041@ INDI
+0 @I50@ INDI
 1 NAME Chavid /Ames/
 1 SEX F
 1 BIRT
@@ -573,7 +572,7 @@
 2 PLAC Galicia (Poland)
 1 FAMS @F29@
 1 NOTE 4x great-grandmother of Brett Friedman & co-founding matriarch of the Ames line in the Frank Family Circle alongside Lizer Ames.
-0 @IP080@ INDI
+0 @I51@ INDI
 1 NAME Bessie /Schwartzbarth/
 1 SEX F
 1 BIRT
@@ -584,7 +583,7 @@
 2 PLAC New York City, NY (buried Mount Hebron Cemetery)
 1 FAMS @F4@
 1 NOTE Maternal 4x great-grandmother of Brett Friedman! Born c. 1848 in Austrian Galicia (Lviv/Lvov region); mother of Benjamin Schwartz (1870–1951). Died Dec 11, 1924 in NYC; buried at Mount Hebron Cemetery, Flushing, Queens (FindAGrave #76754515
-0 @IP081@ INDI
+0 @I52@ INDI
 1 NAME Wolfe /Epstein/
 1 SEX M
 1 BIRT
@@ -595,7 +594,7 @@
 2 PLAC Manhattan, NY
 1 FAMS @F39@
 1 NOTE Maternal 4x great-grandfather of Brett Friedman (marked with '?' for further verification in Michelle's GEDCOM). Born June 1850 in Poland/Russia; husband of Goldie; father of Fannie (Epstein) Glaser (~1873) and Rubin Epstein (1885–1965). Di
-0 @IP082@ INDI
+0 @I53@ INDI
 1 NAME Goldie /Epstein/
 1 SEX F
 1 BIRT
@@ -606,7 +605,7 @@
 2 PLAC New York
 1 FAMS @F39@
 1 NOTE Maternal 4x great-grandmother of Brett Friedman! Born 1850 in Russia; resided in Manhattan Ward 17 on the 1910 U.S. Federal Census with daughter Fannie (Epstein) Glaser's family.
-0 @IP042@ INDI
+0 @I54@ INDI
 1 NAME Herschel & Rivka /Frank/
 1 SEX M
 1 BIRT
@@ -617,7 +616,7 @@
 2 PLAC Galicia (Poland)
 1 FAMS @F30@
 1 NOTE Founding patriarch & matriarch of the Frank Family Circle chronicle ('From Generation to Generation'). Their son Leibusch Frank married Lizer & Chavid Ames's daughter Richa Ames, uniting the Frank and Ames clans.
-0 @IP050@ INDI
+0 @I55@ INDI
 1 NAME Richa /Frank/
 1 SEX F
 1 BIRT
@@ -629,7 +628,7 @@
 1 FAMS @F32@
 1 FAMC @F29@
 1 NOTE Sister of Brett's 3x great-grandfather David Ames (daughter of Lizer & Chavid Ames). Married Leibusch ('Isaac') Frank; raised 10 children in Smerek & Sanok; died 1912.
-0 @IP051@ INDI
+0 @I56@ INDI
 1 NAME Leibusch /Frank/
 1 SEX M
 1 BIRT
@@ -642,7 +641,7 @@
 1 FAMS @F32@
 1 FAMC @F30@
 1 NOTE Son of Herschel & Rivka Frank; married Richa Ames; worked in the Carpathian lumber trade near Smerek & Sanok; father of the 10 Frank children who launched the Scranton, PA grocery trade and Crystal Lake reunions.
-0 @IP052@ INDI
+0 @I57@ INDI
 1 NAME Ignatz /Ames/
 1 SEX M
 1 BIRT
@@ -654,7 +653,7 @@
 1 FAMS @F33@
 1 FAMC @F29@
 1 NOTE Brother of Brett's 3x great-grandfather David Ames and Richa (Ames) Frank; married Molly Siegel (buried Mount Hebron Aug 5, 1942 beside son David Ames).
-0 @IP053@ INDI
+0 @I58@ INDI
 1 NAME Molly /Ames/
 1 SEX F
 1 BIRT
@@ -665,7 +664,7 @@
 2 PLAC New York (Mount Hebron Cemetery)
 1 FAMS @F33@
 1 NOTE Wife of Ignatz/Isaac Ames; buried next to son David Ames at Mount Hebron Cemetery (Block 10-1-A/B-1-13 & 14).
-0 @IP085@ INDI
+0 @I59@ INDI
 1 NAME David /Werner/
 1 SEX M
 1 BIRT
@@ -678,7 +677,7 @@
 1 FAMS @F40@
 1 FAMC @F25@
 1 NOTE Younger brother of Frieda (Werner) Kornreich! Born Feb 18, 1903 in Brzozowiec, Poland; immigrated 1928 (same year as Frieda!). Worked as a Diamond Polisher in the Bronx (1950 Census with wife Claire and children Steven & Lucy). Died May 13,
-0 @IP086@ INDI
+0 @I60@ INDI
 1 NAME Joseph /Werner/
 1 SEX M
 1 BIRT
@@ -690,7 +689,7 @@
 1 FAMS @F41@
 1 FAMC @F25@
 1 NOTE Younger brother of Frieda (Werner) Kornreich; born Aug 16, 1906 in Brzozowiec, Lesko, Poland; entered the U.S. via Montreal -> Rouses Point, NY on Nov 6, 1937. Died Oct 21, 1953 in NYC.
-0 @IP087@ INDI
+0 @I61@ INDI
 1 NAME Max /Kornreich/
 1 SEX M
 1 BIRT
@@ -702,7 +701,7 @@
 1 FAMS @F42@
 1 FAMC @F24@
 1 NOTE Older brother of Leibusch ('Leo') Kornreich per Michelle's GEDCOM; born March 15, 1887 in Austria, died Nov 3, 1973 in the Bronx, NY.
-0 @IP088@ INDI
+0 @I62@ INDI
 1 NAME Herman /Schechter/
 1 SEX M
 1 BIRT
@@ -714,7 +713,7 @@
 1 OCCU Salesman (1930 Brooklyn)
 1 FAMC @F28@
 1 NOTE Older brother of Gussie (Schechter) Bloom! His birth record unlocks the Schechter family's exact European shtetl: Podhajec, Galicia (now Pidhaitsi, Ternopil Oblast, Ukraine). Died March 14, 2005 (age 96).
-0 @IP089@ INDI
+0 @I63@ INDI
 1 NAME Isidore /Bloom/
 1 SEX M
 1 BIRT
@@ -725,7 +724,7 @@
 2 PLAC New York
 1 FAMC @F26@
 1 NOTE Older brother of Meyer Bloom (born c. 1913 in NY to Louis Bloom & Anna Broder; lived in Ramapo 1915 and Brooklyn 1920–1930) — the second 'Isidore' alongside Murray's father Isadore Friedman!
-0 @IP090@ INDI
+0 @I64@ INDI
 1 NAME Leonard Martin /Grover/
 1 SEX M
 1 BIRT
@@ -737,7 +736,7 @@
 1 OCCU Clerk / Assorter of Diamonds, Diamond Co. (1950 Census)
 1 FAMC @F34@
 1 NOTE Younger brother of Arthur 'Buddy' Grover. Visually verified on April 3, 1950 Census at standing 430 Ocean Parkway, Apt 3M, Brooklyn (age 30, single, Clerk — Assorter of Diamonds at a Diamond Co.). Died Apr 4, 1989 in Jamaica, Queens.
-0 @IP091@ INDI
+0 @I65@ INDI
 1 NAME Ruth Marion /Grover/
 1 SEX F
 1 BIRT
@@ -748,7 +747,7 @@
 2 PLAC Valley Village, Los Angeles County, CA
 1 FAMC @F34@
 1 NOTE Eldest sister of Arthur 'Buddy' Grover, born Sept 27, 1909 at 325 Bedford Ave, Williamsburg, Brooklyn. (In Michelle's Ancestry tree, her profile was accidentally merged with sister-in-law Ruth Schwartz Grover — cleanly separated here!)
-0 @IP092@ INDI
+0 @I66@ INDI
 1 NAME Lillian R. /Spitzer/
 1 SEX F
 1 BIRT
@@ -760,7 +759,7 @@
 1 FAMS @F44@
 1 FAMC @F27@
 1 NOTE Older sister of Ruth (Schwartz) Grover; married Morris 'Murray' Spitzer (Bronx 1950 ED 3-1775); children Jay Barry & Carol. Lived to age 96, passing Feb 4, 2013 in Margate, Broward County, FL (right near sister Ruth in Hollywood, FL!).
-0 @IP093@ INDI
+0 @I67@ INDI
 1 NAME Milton /Schwartz/
 1 SEX M
 1 BIRT
@@ -772,7 +771,7 @@
 1 FAMS @F43@
 1 FAMC @F27@
 1 NOTE Younger brother of Ruth (Schwartz) Grover; lived in Yonkers (1940, 1950 ED 74-163) and Eastchester, NY; died Oct 19, 2008 (age 84).
-0 @IP054@ INDI
+0 @I68@ INDI
 1 NAME Harry /Frank/
 1 SEX M
 1 BIRT
@@ -784,7 +783,7 @@
 1 OCCU Grocery Proprietor (Scranton); Crystal Lake Pioneer
 1 FAMC @F32@
 1 NOTE Son of Leibusch Frank & Richa Ames (1st cousin to Regina Ames Werner!). Launched the Scranton, PA grocery trade and 'discovered' Crystal Lake, PA in the early 1930s, sparking the Frank Family Circle.
-0 @IP055@ INDI
+0 @I69@ INDI
 1 NAME Gussie /Englander/
 1 SEX F
 1 BIRT
@@ -797,7 +796,7 @@
 1 FAMS @F1@
 1 FAMC @F32@
 1 NOTE Daughter of Leibusch Frank & Richa Ames (1st cousin to Regina Ames Werner!). Visually verified on April 4, 1950 Census at standing 815 Monroe Ave (2nd Fl), Scranton, PA directly upstairs from Morris & Esther (Frank) Weiss + Leonard Weiss! M
-0 @IP056@ INDI
+0 @I70@ INDI
 1 NAME Louis & Blanche /Frank/
 1 SEX M
 1 BIRT
@@ -809,7 +808,7 @@
 1 OCCU Proprietor, Retail Grocery Store (1950 Census, 1001 Monroe Ave, Scranton)
 1 FAMC @F32@
 1 NOTE Son of Leibusch Frank & Richa Ames; married Blanche Lehrman. Visually verified on April 7, 1950 Census (Sample Line 8!) at standing 1001 Monroe Ave, Scranton, PA — Retail Grocery Proprietor, 60 hrs/wk, $2,500 net income in 1949.
-0 @IP058@ INDI
+0 @I71@ INDI
 1 NAME Gertie Diernfeld / /Berkowitz/
 1 SEX F
 1 BIRT
@@ -821,7 +820,7 @@
 1 FAMS @F2@
 1 FAMC @F32@
 1 NOTE Daughter of Leibusch Frank & Richa Ames; married Sam Diernfeld & Sam Berkowitz. Mother of Leo Diernfeld (b. Mar 17, 1917 Scranton, confirmed via NARA SS-5 — 1st President of the Frank Family Circle!).
-0 @IP059@ INDI
+0 @I72@ INDI
 1 NAME Mary & Solomon /Weiss/
 1 SEX F
 1 BIRT
@@ -832,7 +831,7 @@
 2 PLAC New York (Mount Hebron, PROG SANOKER)
 1 FAMC @F32@
 1 NOTE Daughter of Leibusch Frank & Richa Ames; husband Solomon ('Sol') Weiss is buried in the Progressive Sanoker Society plot at Mount Hebron Cemetery (39-15-J-3-2).
-0 @IP061@ INDI
+0 @I73@ INDI
 1 NAME Sarah /Kornfeld/
 1 SEX F
 1 BIRT
@@ -844,7 +843,7 @@
 1 FAMS @F3@
 1 FAMC @F32@
 1 NOTE Daughter of Leibusch Frank & Richa Ames; mother of David Kornfeld (Lumber Proprietor at standing 941 Monroe Ave, Scranton, 1950 Census).
-0 @IP062@ INDI
+0 @I74@ INDI
 1 NAME Morris & Esther Weiss + Leonard /Weiss/
 1 SEX M
 1 BIRT
@@ -856,7 +855,7 @@
 1 OCCU Retail Grocery Proprietor; Leonard = 2000 Frank Family Book Coordinator
 1 FAMC @F32@
 1 NOTE Visually verified on April 4, 1950 Census at standing 815 Monroe Ave (1st Fl), Scranton, PA (directly below Gussie Frank Englander!). Son Leonard Weiss (24, WWII Vet, Sample Line 15) coordinated the 2000 'From Generation to Generation' Fran
-0 @IP063@ INDI
+0 @I75@ INDI
 1 NAME David /Kornfeld/
 1 SEX M
 1 BIRT
@@ -868,7 +867,7 @@
 1 OCCU Proprietor, Lumber (1950 Census, 941 Monroe Ave, Scranton)
 1 FAMC @F3@
 1 NOTE Grandson of Leibusch Frank & Richa Ames; visually verified on April 4, 1950 Census at standing 941 Monroe Ave (2nd Fl), Scranton, PA (Lumber Proprietor, 50 hrs/wk, Sample Line 29: parents born Austria).
-0 @IP064@ INDI
+0 @I76@ INDI
 1 NAME Leo /Diernfeld/
 1 SEX M
 1 BIRT
@@ -880,7 +879,7 @@
 1 OCCU 1st President, Frank Family Circle (1959)
 1 FAMC @F2@
 1 NOTE Confirmed via NARA NUMIDENT SS-5 (b. March 17, 1917 Scranton to Samuel Diernfeld & Gertrude Frank); became the founding President of the Frank Family Circle in 1959 at Crystal Lake.
-0 @IP065@ INDI
+0 @I77@ INDI
 1 NAME Edward James /Englander/
 1 SEX M
 1 BIRT
@@ -892,7 +891,7 @@
 1 OCCU File Clerk, Dept. of Public Assistance (1950)
 1 FAMC @F1@
 1 NOTE Confirmed via NARA SS-5 (b. June 12, 1918 Scranton to Harry Englander & Gussie Frank) AND April 4, 1950 Census at standing 815 Monroe Ave (2nd Fl), Scranton, PA.
-0 @IP066@ INDI
+0 @I78@ INDI
 1 NAME Nathan & Hannah /Kornreich/
 1 SEX M
 1 BIRT
@@ -903,7 +902,7 @@
 2 PLAC Mount Hebron Cemetery (1st Sanoker S&B)
 1 OCCU Fund Raiser, Religious Organization (1950 Census, Laurelton, Queens)
 1 NOTE Verified Sanoker kin at 222-12 130th Ave, Laurelton, Queens (1950 Census Sample Line 3) and buried together in Mount Hebron Cemetery's 1st Sanoker S&B plot (25-13-I/J-9-15 & 16).
-0 @IP101@ INDI
+0 @I79@ INDI
 1 NAME Dr. Esther A. Belfer, PT, DPT, /LMT/
 1 SEX F
 1 BIRT
@@ -912,7 +911,7 @@
 1 FAMS @F12@
 1 FAMC @F50@
 1 NOTE Wife of Brett Gregory Friedman (expecting their baby boy due Feb 5, 2027!). Born October 26, 1995 to Alexei Leib Belfer and Rozalia Getzel Belfer (née Levina). B.S. Biology (Seton Hall), Doctorate of Physical Therapy (Stony Brook), and Lice
-0 @IP102@ INDI
+0 @I80@ INDI
 1 NAME Alexei Leib /Belfer/
 1 SEX M
 1 BIRT
@@ -922,7 +921,7 @@
 1 FAMS @F50@
 1 FAMC @F57@
 1 NOTE Father of Dr. Esther A. Belfer & Roshelle Belfer; husband of Rozalia Getzel Belfer (née Levina, married 1989 in Chernivtsi). Born January 31, 1954 in Chernivtsi, Ukraine (Черновцы) to decorated WWII veteran Leib Belfer (1925–2012) and medic
-0 @IP103@ INDI
+0 @I81@ INDI
 1 NAME Rozalia Getzel /Belfer/
 1 SEX F
 1 BIRT
@@ -931,7 +930,7 @@
 1 FAMS @F50@
 1 FAMC @F51@
 1 NOTE Mother of Dr. Esther A. Belfer & Roshelle Belfer; wife of Alexei Leib Belfer (married 1989 in Chernivtsi). Daughter of Getzel Skop (Levina) and Fayina Levina (née Pozdnyakov). Per Sofya Berezina's «Евреи Буковины. Славные имена», graduated 
-0 @IP104@ INDI
+0 @I82@ INDI
 1 NAME Getzel /Skop/
 1 SEX M
 1 BIRT
@@ -940,7 +939,7 @@
 1 FAMS @F51@
 1 FAMC @F52@
 1 NOTE Maternal grandfather of Esther A. Belfer; father of Rozalia Getzel Belfer (née Levina); husband of Fayina (née Pozdnyakov). Confirmed son of Uri Skop and Leah Lifshitz (Лифшиц)! Brother of Leib Skop and Chaya Sendersky (née Skop). Came from
-0 @IP105@ INDI
+0 @I83@ INDI
 1 NAME Fayina /Levina/
 1 SEX F
 1 BIRT
@@ -948,28 +947,28 @@
 1 FAMS @F51@
 1 FAMC @F62@
 1 NOTE Maternal grandmother of Esther A. Belfer; wife of Getzel Skop (Levina); mother of Rozalia Getzel Belfer (née Levina). Confirmed daughter of Naftul Pozdnyakov (Podznakol) and Ruhel (née Shanin)! Siblings: older brother Leib Pozdnyakov (m. Pr
-0 @IP106@ INDI
+0 @I84@ INDI
 1 NAME Uri /Skop/
 1 SEX M
 1 BIRT
 2 PLAC Eastern Europe
 1 FAMS @F52@
 1 NOTE Confirmed maternal great-grandfather of Esther A. Belfer (father of Getzel Skop, Leib Skop, and Chaya Sendersky née Skop)! Husband of Leah Lifshitz (Лифшиц). Honored in naming across later generations (including Uri Gandelman and Uri Roitma
-0 @IP107@ INDI
+0 @I85@ INDI
 1 NAME Leah /Skop/
 1 SEX F
 1 BIRT
 2 PLAC Eastern Europe
 1 FAMS @F52@
 1 NOTE Confirmed maternal great-grandmother of Esther A. Belfer (mother of Getzel Skop, Leib Skop, and Chaya Sendersky née Skop)! Wife of Uri Skop; maiden name Lifshitz (Лифшиц — classic Ashkenazi / Litvak / Belarusian-Ukrainian surname).
-0 @IP110@ INDI
+0 @I86@ INDI
 1 NAME Leib /Skop/
 1 SEX M
 1 BIRT
 2 PLAC Eastern Europe / Former USSR
 1 FAMC @F52@
 1 NOTE Brother of Getzel Skop (Levina) and Chaya (Skop) Sendersky; son of Uri Skop & Leah Lifshitz (Лифшиц). [Israeli Cemetery Lead to Confirm with Rozalia]: Gravez.me records «לייבה סקופ» (Leiba Skop), died June 27, 2009, buried in Beer Sheva New
-0 @IP111@ INDI
+0 @I87@ INDI
 1 NAME Chaya /Sendersky/
 1 SEX F
 1 BIRT
@@ -977,72 +976,75 @@
 1 FAMS @F53@
 1 FAMC @F52@
 1 NOTE Sister of Getzel Skop and Leib Skop; daughter of Uri Skop and Leah Lifshitz (Лифшиц); married Joseph Sendersky. Mother of Alexander Sendersky and Fruma (Sendersky) Gandelman.
-0 @IP112@ INDI
+0 @I88@ INDI
 1 NAME Joseph /Sendersky/
 1 SEX M
 1 BIRT
 2 PLAC Eastern Europe / Former USSR
 1 FAMS @F53@
 1 NOTE Husband of Chaya Sendersky (née Skop); father of Alexander Sendersky and Fruma (Sendersky) Gandelman. [Russian Archive Lead to Confirm with Rozalia]: Russian WWII veteran archives document Guards Major «Иосиф Альтерович Сендерский» (b. ~192
-0 @IP113@ INDI
+0 @I89@ INDI
 1 NAME Alexander /Sendersky/
 1 SEX M
 1 FAMC @F53@
 1 NOTE Older brother of Fruma (Sendersky) Gandelman; son of Joseph and Chaya (Skop) Sendersky; first cousin of Rozalia Getzel Belfer (née Levina).
-0 @IP114@ INDI
+0 @I90@ INDI
 1 NAME Fruma /Gandelman/
 1 SEX F
 1 FAMS @F54@
 1 FAMC @F53@
 1 NOTE Daughter of Joseph and Chaya (Skop) Sendersky; younger sister of Alexander Sendersky; first cousin of Rozalia Getzel Belfer; married Anatoly Gandelman. Mother of Uri and Alex Gandelman.
-0 @IP115@ INDI
+0 @I91@ INDI
 1 NAME Anatoly /Gandelman/
 1 SEX M
 1 FAMS @F54@
 1 NOTE Husband of Fruma Gandelman (née Sendersky); father of Uri Gandelman and Alex Gandelman.
-0 @IP116@ INDI
+0 @I92@ INDI
 1 NAME Uri /Gandelman/
 1 SEX M
+1 OCCU VP of Commercial Leasing, OfficeNYC.com / VIZA Group (MedicalOfficeNYC.com)
 1 FAMS @F55@
 1 FAMC @F54@
-1 NOTE Son of Anatoly and Fruma (Sendersky) Gandelman; second cousin of Esther A. Belfer (named in honor of great-grandfather Uri Skop!). Married Alice; father of Joseph and Jenna Gandelman.
-0 @IP117@ INDI
+1 NOTE Son of Anatoly Gandelman & Fruma Sendersky; brother of Alex Gandelman; cousin of Dr. Esther A. Belfer. Born in Ukraine and raised in Brooklyn, NY; Russian-speaking commercial and residential real estate professional serving as Vice Presiden
+0 @I93@ INDI
 1 NAME Alice /Gandelman/
 1 SEX F
 1 FAMS @F55@
 1 NOTE Wife of Uri Gandelman; mother of Joseph and Jenna Gandelman.
-0 @IP118@ INDI
+0 @I94@ INDI
 1 NAME Joseph /Gandelman/
 1 SEX M
 1 FAMC @F55@
 1 NOTE Son of Uri and Alice Gandelman; honors great-grandfather Joseph Sendersky; same generation as Baby Boy Friedman, Delilah, and Chloe.
-0 @IP119@ INDI
+0 @I95@ INDI
 1 NAME Jenna /Gandelman/
 1 SEX F
 1 FAMC @F55@
 1 NOTE Daughter of Uri and Alice Gandelman; sister of Joseph Gandelman.
-0 @IP120@ INDI
+0 @I96@ INDI
 1 NAME Alex /Gandelman/
 1 SEX M
+1 OCCU Licensed Associate Real Estate Broker & Team Lead, SERHANT.
 1 FAMS @F56@
 1 FAMC @F54@
-1 NOTE Son of Anatoly and Fruma (Sendersky) Gandelman; brother of Uri Gandelman; second cousin of Esther A. Belfer. Married Soraiya; father of Atticus and Solomon Gandelman.
-0 @IP121@ INDI
+1 NOTE Son of Anatoly Gandelman & Fruma Sendersky; brother of Uri Gandelman; husband of neurosurgeon Dr. Soriaya Motivala; cousin of Dr. Esther A. Belfer. Midwood HS & CUNY Brooklyn College graduate (B.S. Finance & Business Management). Licensed A
+0 @I97@ INDI
 1 NAME Soraiya Motivala /Gandelman/
 1 SEX F
+1 OCCU Vice Chair of Neurosurgery & Neurosurgeon, Northwell Health (Staten Island Univ. Hospital)
 1 FAMS @F56@
-1 NOTE Wife of Alex Gandelman; mother of Atticus and Solomon Gandelman.
-0 @IP122@ INDI
+1 NOTE Wife of Alex Gandelman (cousin-in-law of Dr. Esther A. Belfer). Listed professionally as Dr. Soriaya Lizette Motivala, MD (Indiana University School of Medicine, 2007; Chief Resident, Icahn School of Medicine at Mount Sinai, 2014). Vice Cha
+0 @I98@ INDI
 1 NAME Atticus /Gandelman/
 1 SEX M
 1 FAMC @F56@
 1 NOTE Son of Alex and Soraiya Gandelman; brother of Solomon Gandelman.
-0 @IP123@ INDI
+0 @I99@ INDI
 1 NAME Solomon /Gandelman/
 1 SEX M
 1 FAMC @F56@
 1 NOTE Son of Alex and Soraiya Gandelman; brother of Atticus Gandelman.
-0 @IP124@ INDI
+0 @I100@ INDI
 1 NAME Raisa /Roitman/
 1 SEX F
 1 BIRT
@@ -1050,33 +1052,33 @@
 1 FAMS @F5@
 1 FAMC @F52@
 1 NOTE Relative on Esther's Skop–Lifshitz maternal lineage (Rozalia & Alexei Belfer family notes); branch connected to Guy, Uri & Yulia (children Etai & Yasmine). [Israeli Cemetery Lead to Confirm with Rozalia]: Gravez.me records «ראיסה רויטמן» (R
-0 @IP125@ INDI
+0 @I101@ INDI
 1 NAME Guy /Roitman/
 1 SEX M
 1 FAMC @F5@
 1 NOTE Son of Raisa Roitman on the Skop–Lifshitz branch; brother of Uri and Yulia.
-0 @IP126@ INDI
+0 @I102@ INDI
 1 NAME Uri /Roitman/
 1 SEX M
 1 FAMC @F5@
 1 NOTE Son of Raisa Roitman on the Skop–Lifshitz branch (honoring patriarch Uri Skop!); brother of Guy and Yulia.
-0 @IP127@ INDI
+0 @I103@ INDI
 1 NAME Yulia //
 1 SEX F
 1 FAMS @F6@
 1 FAMC @F5@
 1 NOTE Daughter of Raisa Roitman on the Skop–Lifshitz branch; sister of Guy and Uri; mother of Etai and Yasmine (confirm exact parent among Guy/Uri/Yulia with Rozalia).
-0 @IP128@ INDI
+0 @I104@ INDI
 1 NAME Etai //
 1 SEX M
 1 FAMC @F6@
 1 NOTE Child on Raisa Roitman's Skop–Lifshitz branch (listed under Yulia alongside Yasmine).
-0 @IP129@ INDI
+0 @I105@ INDI
 1 NAME Yasmine //
 1 SEX F
 1 FAMC @F6@
 1 NOTE Child on Raisa Roitman's Skop–Lifshitz branch (listed under Yulia alongside Etai).
-0 @IP130@ INDI
+0 @I106@ INDI
 1 NAME Leib /Belfer/
 1 SEX M
 1 BIRT
@@ -1089,7 +1091,7 @@
 1 FAMS @F57@
 1 FAMC @F58@
 1 NOTE Paternal grandfather of Dr. Esther A. Belfer; father of Alexei Leib Belfer (b. Jan 31, 1954, Chernivtsi); son of Eliyahu Chaimovich Belfer and grandson of Chaim Belfer. Per Sofya Berezina's «Евреи Буковины. Славные имена», Leib Belfer (Лейб
-0 @IP131@ INDI
+0 @I107@ INDI
 1 NAME Ruhel Belfer / /Joutovsky/
 1 SEX F
 1 BIRT
@@ -1102,7 +1104,7 @@
 1 FAMS @F57@
 1 FAMS @F60@
 1 NOTE Paternal grandmother of Dr. Esther A. Belfer; née Melman (Мельман). Per Sofya Berezina's «Евреи Буковины. Славные имена», Ruhel / Rukhale (known in Russian as Rozalia / Розалия, 1926–1984) worked as a medical laboratory technician (медицинс
-0 @IP132@ INDI
+0 @I108@ INDI
 1 NAME Eliyahu Chaimovich /Belfer/
 1 SEX M
 1 BIRT
@@ -1110,21 +1112,21 @@
 1 FAMS @F58@
 1 FAMC @F59@
 1 NOTE Son of Chaim Belfer (proven by Russian patronymic 'Chaimovich' = son of Chaim!). Linked here as paternal great-grandfather of Esther A. Belfer (father of Leib Belfer — confirm with Alexei whether Eliyahu Chaimovich is Leib's father, brother
-0 @IP133@ INDI
+0 @I109@ INDI
 1 NAME Chaim /Belfer/
 1 SEX M
 1 BIRT
 2 PLAC Eastern Europe
 1 FAMS @F59@
 1 NOTE Earliest named patriarch on Esther A. Belfer's paternal Belfer line! Father of Eliyahu Chaimovich Belfer (confirmed by patronymic 'Chaimovich'); 2x great-grandfather of Esther A. Belfer and 3x great-grandfather of Baby Boy Friedman.
-0 @IP134@ INDI
+0 @I110@ INDI
 1 NAME Leonid /Joutovsky/
 1 SEX M
 1 BIRT
 2 PLAC Eastern Europe / Former USSR
 1 FAMS @F60@
 1 NOTE Husband of Ruhel (née Melman); father of Gennedy (Gennady) Joutovsky (Alexei Belfer's half-brother); grandfather and namesake of Leonid Joutovsky (Jr.).
-0 @IP135@ INDI
+0 @I111@ INDI
 1 NAME Gennedy /Joutovsky/
 1 SEX M
 1 BIRT
@@ -1132,38 +1134,39 @@
 1 FAMS @F61@
 1 FAMC @F60@
 1 NOTE Half-brother of Alexei Leib Belfer; son of Ruhel (née Melman, 1926–1984) and Leonid Joutovsky (Sr.); husband of Dr. Alla R. Joutovsky, M.D.; father of Dr. Mikhail Joutovsky (DO), Leonid ('Lenny') Joutovsky, and Dr. Boris Joutovsky (DO). [Ru
-0 @IP136@ INDI
+0 @I112@ INDI
 1 NAME Dr. Mikhail Joutovsky, /DO/
 1 SEX M
 1 OCCU Physician (DO, NYITCOM 2004); Former General Surgeon & Addiction Medicine Medical Director
 1 FAMC @F61@
 1 NOTE Son of Gennedy (Gennady) Joutovsky; first cousin of Esther A. Belfer! Earned DO from NYIT College of Osteopathic Medicine (2004), practiced general surgery in NY before completing Addiction Medicine fellowship at Univ. of Florida (2020) and
-0 @IP137@ INDI
+0 @I113@ INDI
 1 NAME Leonid /Joutovsky/
 1 SEX M
+1 OCCU Tanker / Ship Broker (Clean Petroleum Products), True North Chartering LLC
 1 FAMC @F61@
-1 NOTE Son of Gennedy (Gennady) Joutovsky (named after grandfather Leonid Joutovsky Sr.); brother of Dr. Mikhail and Dr. Boris Joutovsky; first cousin of Esther A. Belfer.
-0 @IP138@ INDI
+1 NOTE Leonid M. ('Lenny') Joutovsky, twin brother of Dr. Boris Joutovsky, DO; grew up in Port Washington, NY (Paul D. Schreiber HS Class of 2011; M.S. Energy Systems Engineering, West Virginia University). Former petroleum engineer; joined Wilton
+0 @I114@ INDI
 1 NAME Dr. Boris Joutovsky, /DO/
 1 SEX M
 1 OCCU Physician & General Surgery Resident (DO, RVUCOM 2021; NYU Langone Health)
 1 FAMC @F61@
 1 NOTE Son of Gennedy (Gennady) Joutovsky; first cousin of Esther A. Belfer! Earned DO from Rocky Vista University (2021), General Surgery Resident & researcher at NYU Langone Health (Long Island), publishing on surgical care and Osteopathic Manip
-0 @IP140@ INDI
+0 @I115@ INDI
 1 NAME Naftul /Pozdnyakov/
 1 SEX M
 1 BIRT
 2 PLAC Eastern Europe / Former USSR
 1 FAMS @F62@
 1 NOTE Confirmed maternal great-grandfather of Esther A. Belfer! Husband of Ruhel (née Shanin); father of Leib Pozdnyakov, Yakov Pozdnyakov, Fayina Levina (née Pozdnyakov), and Genya Losef (née Pozdnyakov). Surname spelled Pozdnyakov / Podznakol /
-0 @IP141@ INDI
+0 @I116@ INDI
 1 NAME Ruhel /Pozdnyakov/
 1 SEX F
 1 BIRT
 2 PLAC Eastern Europe / Former USSR
 1 FAMS @F62@
 1 NOTE Confirmed maternal great-grandmother of Esther A. Belfer! Maiden name Shanin (Шанин). Married Naftul Pozdnyakov; mother of Leib, Yakov, Fayina, and Genya.
-0 @IP142@ INDI
+0 @I117@ INDI
 1 NAME Leib /Pozdnyakov/
 1 SEX M
 1 BIRT
@@ -1171,26 +1174,26 @@
 1 FAMS @F63@
 1 FAMC @F62@
 1 NOTE Older brother of Fayina (Pozdnyakov) Levina; eldest son of Naftul Pozdnyakov and Ruhel (née Shanin); maternal grand-uncle of Esther A. Belfer. Married Proskovia; father of three daughters (oldest: Nadezhda).
-0 @IP143@ INDI
+0 @I118@ INDI
 1 NAME Proskovia /Pozdnyakov/
 1 SEX F
 1 BIRT
 2 PLAC Eastern Europe / Former USSR
 1 FAMS @F63@
 1 NOTE Wife of Leib Pozdnyakov (Fayina's older brother); mother of three daughters including eldest daughter Nadezhda.
-0 @IP144@ INDI
+0 @I119@ INDI
 1 NAME Nadezhda //
 1 SEX F
 1 FAMC @F63@
 1 NOTE Oldest of the three daughters of Leib and Proskovia Pozdnyakov; first cousin of Rozalia Getzel Belfer. Family note: husband died young, had no children.
-0 @IP145@ INDI
+0 @I120@ INDI
 1 NAME Yakov /Pozdnyakov/
 1 SEX M
 1 BIRT
 2 PLAC Eastern Europe / Former USSR
 1 FAMC @F62@
 1 NOTE Middle brother of Fayina (Pozdnyakov) Levina; son of Naftul Pozdnyakov and Ruhel (née Shanin). Family note: married three times — first wife died young of breast cancer; had one daughter with his second wife (who was not Jewish).
-0 @IP146@ INDI
+0 @I121@ INDI
 1 NAME Genya /Losef/
 1 SEX F
 1 BIRT
@@ -1198,41 +1201,41 @@
 1 FAMS @F64@
 1 FAMC @F62@
 1 NOTE Sister of Fayina (Pozdnyakov) Levina; daughter of Naftul Pozdnyakov and Ruhel (née Shanin); married Anatoliy Losef. Mother of Vladimir and Ludmila.
-0 @IP147@ INDI
+0 @I122@ INDI
 1 NAME Anatoliy /Losef/
 1 SEX M
 1 BIRT
 2 PLAC Eastern Europe / Former USSR
 1 FAMS @F64@
 1 NOTE Husband of Genya Losef (née Pozdnyakov); father of Vladimir Losef and Ludmila.
-0 @IP148@ INDI
+0 @I123@ INDI
 1 NAME Vladimir /Losef/
 1 SEX M
 1 FAMC @F64@
 1 NOTE Son of Anatoliy and Genya (Pozdnyakov) Losef; brother of Ludmila; first cousin of Rozalia Getzel Belfer.
-0 @IP149@ INDI
+0 @I124@ INDI
 1 NAME Ludmila //
 1 SEX F
 1 FAMS @F7@
 1 FAMC @F64@
 1 NOTE Daughter of Anatoliy and Genya (Pozdnyakov) Losef; sister of Vladimir Losef; first cousin of Rozalia Getzel Belfer. Mother of two children: Vitaliy and Yelena.
-0 @IP150@ INDI
+0 @I125@ INDI
 1 NAME Vitaliy //
 1 SEX M
 1 FAMC @F7@
 1 NOTE Son of Ludmila (Losef); brother of Yelena; second cousin of Esther A. Belfer. Family note: had a short marriage.
-0 @IP151@ INDI
+0 @I126@ INDI
 1 NAME Yelena //
 1 SEX F
 1 FAMS @F65@
 1 FAMC @F7@
 1 NOTE Daughter of Ludmila (Losef); sister of Vitaliy; second cousin of Esther A. Belfer. Married Maxim; mother of two children.
-0 @IP152@ INDI
+0 @I127@ INDI
 1 NAME Maxim //
 1 SEX M
 1 FAMS @F65@
 1 NOTE Husband of Yelena (Ludmila Losef's daughter); father of two children.
-0 @IP200A@ INDI
+0 @I128@ INDI
 1 NAME Delilah Jeanne /Lawrence/
 1 SEX F
 1 BIRT
@@ -1240,7 +1243,7 @@
 2 PLAC USA
 1 FAMC @F66@
 1 NOTE Eldest child of Michelle Ilise Lawrence (née Friedman) & Stephen Philip Lawrence; born Oct 14, 2020. Middle name Jeanne honors great-grandmother Jeanne Mary Kemp Lawrence (1926–2019). Portrait from Uncle Peter's Ancestry tree.
-0 @IP200B@ INDI
+0 @I129@ INDI
 1 NAME Chloe Leanne /Lawrence/
 1 SEX F
 1 BIRT
@@ -1248,7 +1251,7 @@
 2 PLAC USA
 1 FAMC @F66@
 1 NOTE Younger daughter of Michelle Ilise (Friedman) and Stephen Philip Lawrence; niece of Brett Gregory Friedman. Born Feb 2, 2023 in New Brunswick, NJ.
-0 @IP200C@ INDI
+0 @I130@ INDI
 1 NAME Colin Roy /Lawrence/
 1 SEX M
 1 BIRT
@@ -1256,7 +1259,7 @@
 2 PLAC USA
 1 FAMC @F66@
 1 NOTE Son of Michelle Ilise Lawrence (née Friedman) & Stephen Philip Lawrence; born July 16, 2026 (younger brother of Delilah & Chloe, cousin to Brett & Esther's son due Feb 2027). Middle name Roy honors great-grandfather Master Builder Roy Cliff
-0 @IP201@ INDI
+0 @I131@ INDI
 1 NAME Stephen Philip /Lawrence/
 1 SEX M
 1 BIRT
@@ -1265,7 +1268,7 @@
 1 FAMS @F66@
 1 FAMC @F67@
 1 NOTE Husband of Michelle Ilise Friedman; brother-in-law of Brett Gregory Friedman; father of Delilah Jeanne (2020), Chloe Leanne (2023), and Colin Lawrence! Born July 22, 1989 in Maidstone, Kent, England; resided in Norwich, Norfolk, UK (2008–20
-0 @IP202@ INDI
+0 @I132@ INDI
 1 NAME Peter James /Lawrence/
 1 SEX M
 1 BIRT
@@ -1273,7 +1276,7 @@
 2 PLAC Maidstone, Kent, England
 1 FAMC @F67@
 1 NOTE Older brother of Stephen Philip Lawrence; born Apr 8, 1986 in Maidstone, Kent. Family historian and maintainer of the 1,133-person Lawrence/Collins/Kemp/Bayliss Ancestry tree (`My Tree`, 39751243).
-0 @IP203@ INDI
+0 @I133@ INDI
 1 NAME Amy Louise /Knight/
 1 SEX F
 1 BIRT
@@ -1282,7 +1285,7 @@
 1 FAMS @F76@
 1 FAMC @F67@
 1 NOTE Older sister of Stephen Philip Lawrence; born Aug 19, 1987 in Maidstone, Kent; lived in Sevenoaks, Kent; married Daniel David Knight (b. Dec 2, 1983, Maidstone); mother of Jessica Daisy and Poppy Knight.
-0 @IP204@ INDI
+0 @I134@ INDI
 1 NAME Jeremy James /Lawrence/
 1 SEX M
 1 BIRT
@@ -1292,7 +1295,7 @@
 1 FAMS @F67@
 1 FAMC @F68@
 1 NOTE Father of Stephen Philip Lawrence; born Jun 10, 1958 in Maidstone, Kent and baptized in Barming, Kent. Fourth-generation Kent Builder; married Janice Elaine Collins on Sep 20, 1983 in Chainhurst, Kent; resided in West Farleigh, Kent. Older 
-0 @IP205@ INDI
+0 @I135@ INDI
 1 NAME Janice Elaine /Lawrence/
 1 SEX F
 1 BIRT
@@ -1301,7 +1304,7 @@
 1 FAMS @F67@
 1 FAMC @F69@
 1 NOTE Mother of Stephen Philip Lawrence; born Jun 21, 1961, one of 11 children of Harold Arthur Collins & Zillah Mannerings in Kent. Married Jeremy James Lawrence on Sep 20, 1983 in Chainhurst, Kent.
-0 @IP206@ INDI
+0 @I136@ INDI
 1 NAME Roy Clifford /Lawrence/
 1 SEX M
 1 BIRT
@@ -1314,7 +1317,7 @@
 1 FAMS @F68@
 1 FAMC @F84@
 1 NOTE Paternal grandfather of Stephen Philip Lawrence; born Dec 10, 1929 in Maidstone, Kent, passed away June 8, 2025 in Norwich, Norfolk (aged 95). Third-generation Master Builder with R. Lawrence & Sons; grew up at Matterdale (Barming House) al
-0 @IP207@ INDI
+0 @I137@ INDI
 1 NAME Jeanne Mary /Lawrence/
 1 SEX F
 1 BIRT
@@ -1327,7 +1330,7 @@
 1 FAMS @F68@
 1 FAMC @F70@
 1 NOTE Paternal grandmother of Stephen Philip Lawrence; born Jul 30, 1926 in Birmingham, Warwickshire, died Mar 19, 2019 in Barton Turf, Norfolk (buried St Michael & All Angels). Worked as a Scientific Research Assistant at the world-renowned East
-0 @IP208@ INDI
+0 @I138@ INDI
 1 NAME Harold Arthur /Collins/
 1 SEX M
 1 BIRT
@@ -1339,7 +1342,7 @@
 1 FAMS @F69@
 1 FAMC @F71@
 1 NOTE Maternal grandfather of Stephen Philip Lawrence; born Dec 19, 1914 in Maidstone, Kent, died Oct 5, 1991. Raised 11 children with wife Zillah Mannerings in Marden/Maidstone, Kent.
-0 @IP209@ INDI
+0 @I139@ INDI
 1 NAME Zillah /Collins/
 1 SEX F
 1 BIRT
@@ -1351,7 +1354,7 @@
 1 FAMS @F69@
 1 FAMC @F72@
 1 NOTE Maternal grandmother of Stephen Philip Lawrence; born Mar 18, 1922 in Chelsea, London, died Feb 28, 2010 in Kent. Raised 11 children with Harold Arthur Collins.
-0 @IP210@ INDI
+0 @I140@ INDI
 1 NAME George Henry /Kemp/
 1 SEX M
 1 BIRT
@@ -1363,7 +1366,7 @@
 1 FAMS @F70@
 1 FAMC @F73@
 1 NOTE Great-grandfather of Stephen Philip Lawrence; born Aug 24, 1896 in Birmingham to Robert William Kemp and Emily Angell; died Oct 1981 in Solihull, West Midlands (age 85).
-0 @IP211@ INDI
+0 @I141@ INDI
 1 NAME Doris Winifred Kate /Kemp/
 1 SEX F
 1 BIRT
@@ -1376,7 +1379,7 @@
 1 FAMS @F70@
 1 FAMC @F86@
 1 NOTE Great-grandmother of Stephen Philip Lawrence; daughter of Albert John Bayliss & Mary Jane Sheargold of Swiss Cottage, Warwick Road, Solihull. Trained and worked as a Maternity Nurse (pictured in her period nursing veil); married George Henr
-0 @IP212@ INDI
+0 @I142@ INDI
 1 NAME Frederick /Collins/
 1 SEX M
 1 BIRT
@@ -1388,7 +1391,7 @@
 1 FAMS @F71@
 1 FAMC @F90@
 1 NOTE Great-grandfather of Stephen Philip Lawrence; son of Edwin Collins & Sarah Ann Fever. Lived at Beal Farm, Sherenden Lane, Marden, Kent; buried at Marden Cemetery.
-0 @IP213@ INDI
+0 @I143@ INDI
 1 NAME Emma Rosetta /Collins/
 1 SEX F
 1 BIRT
@@ -1400,7 +1403,7 @@
 1 FAMS @F71@
 1 FAMC @F88@
 1 NOTE Great-grandmother of Stephen Philip Lawrence; daughter of George Tampsett & Alice Grounds of Cranbrook/Sissinghurst, Kent. Died May 27, 1948 at Beal Farm, Sherenden Lane, Marden; buried at Marden Cemetery.
-0 @IP214@ INDI
+0 @I144@ INDI
 1 NAME Frank William /Mannerings/
 1 SEX M
 1 BIRT
@@ -1412,7 +1415,7 @@
 1 FAMS @F72@
 1 FAMC @F85@
 1 NOTE Great-grandfather of Stephen Philip Lawrence; born Oct 1887 in Boughton Monchelsea, Kent; married Edith Nellie Smith Dec 1921 in Chelsea, London; father of Zillah, Lucy, Frank G., and Ronald Mannerings; died Dec 13, 1964 in Maidstone.
-0 @IP215@ INDI
+0 @I145@ INDI
 1 NAME Edith Nellie /Mannerings/
 1 SEX F
 1 BIRT
@@ -1423,7 +1426,7 @@
 2 PLAC Tunbridge Wells, Kent, England
 1 FAMS @F72@
 1 NOTE Great-grandmother of Stephen Philip Lawrence; born Jan 18, 1893 in East Molesey, Surrey (near Hampton Court Palace!); married Frank William Mannerings Dec 1921 in Chelsea, London; died Apr 8, 1982 in Tunbridge Wells, Kent (age 89).
-0 @IP216@ INDI
+0 @I146@ INDI
 1 NAME Robert William /Kemp/
 1 SEX M
 1 BIRT
@@ -1435,7 +1438,7 @@
 1 FAMS @F73@
 1 FAMC @F74@
 1 NOTE 2x great-grandfather of Stephen Philip Lawrence; born c. 1851 in Purley, Berkshire to Thomas Kemp and Anna Vacher; married Emily Angell; died before March 27, 1924 in Reading, Berkshire.
-0 @IP217@ INDI
+0 @I147@ INDI
 1 NAME Emily /Kemp/
 1 SEX F
 1 BIRT
@@ -1447,7 +1450,7 @@
 1 FAMS @F73@
 1 FAMC @F75@
 1 NOTE 2x great-grandmother of Stephen Philip Lawrence; born Oct 1854 in Caversham, Oxfordshire to Robert Angell and Mary Jerram; died April 1939 in Reading, Berkshire (age 84).
-0 @IP218@ INDI
+0 @I148@ INDI
 1 NAME Thomas /Kemp/
 1 SEX M
 1 BIRT
@@ -1459,7 +1462,7 @@
 1 FAMS @F74@
 1 FAMC @F101@
 1 NOTE Earliest dated ancestor in the entire combined archive! 3x great-grandfather of Stephen Philip Lawrence (4x great-grandfather of Delilah & Chloe Lawrence!). Born 1813 in Kintbury, Berkshire, England; married Anna Vacher; died April 16, 1885
-0 @IP219@ INDI
+0 @I149@ INDI
 1 NAME Anna /Kemp/
 1 SEX F
 1 BIRT
@@ -1470,7 +1473,7 @@
 2 PLAC Reading, Berkshire, England
 1 FAMS @F74@
 1 NOTE 3x great-grandmother of Stephen Philip Lawrence; born 1816 in Appleshaw, Hampshire, England; married Thomas Kemp; died 1880 in Reading, Berkshire.
-0 @IP220@ INDI
+0 @I150@ INDI
 1 NAME Robert /Angell/
 1 SEX M
 1 BIRT
@@ -1482,7 +1485,7 @@
 1 FAMS @F75@
 1 FAMC @F102@
 1 NOTE 3x great-grandfather of Stephen Philip Lawrence; born 1819 in Purton, Wiltshire, England; married Mary Jerram; died March 8, 1905 at Church Road, Caversham, Oxfordshire (age 86).
-0 @IP221@ INDI
+0 @I151@ INDI
 1 NAME Mary /Angell/
 1 SEX F
 1 BIRT
@@ -1493,7 +1496,7 @@
 2 PLAC Henley, Oxfordshire, England
 1 FAMS @F75@
 1 NOTE 3x great-grandmother of Stephen Philip Lawrence; born c. 1819 in Sonning, Oxfordshire on the River Thames; married Robert Angell; died Feb 24, 1887 in Henley, Oxfordshire.
-0 @IP222@ INDI
+0 @I152@ INDI
 1 NAME Daniel David /Knight/
 1 SEX M
 1 BIRT
@@ -1501,7 +1504,7 @@
 2 PLAC Maidstone, Kent, England
 1 FAMS @F76@
 1 NOTE Husband of Amy Louise Knight (née Lawrence, Stephen Philip Lawrence's sister); born Dec 2, 1983 in Maidstone, Kent, England; father of Jessica Daisy and Poppy Knight.
-0 @IP223@ INDI
+0 @I153@ INDI
 1 NAME Jessica Daisy /Knight/
 1 SEX F
 1 BIRT
@@ -1509,7 +1512,7 @@
 2 PLAC Kent, England
 1 FAMC @F76@
 1 NOTE Daughter of Daniel David Knight and Amy Louise Knight (née Lawrence); niece of Stephen Philip Lawrence; first cousin of Delilah, Chloe, and Colin Lawrence.
-0 @IP224@ INDI
+0 @I154@ INDI
 1 NAME Poppy Louise /Knight/
 1 SEX F
 1 BIRT
@@ -1517,7 +1520,7 @@
 2 PLAC Kent, England
 1 FAMC @F76@
 1 NOTE Daughter of Daniel David Knight and Amy Louise Knight (née Lawrence); sister of Jessica Daisy Knight; niece of Stephen Philip Lawrence; first cousin of Delilah, Chloe, and Colin Lawrence.
-0 @IP225@ INDI
+0 @I155@ INDI
 1 NAME Zillah May /Guess/
 1 SEX F
 1 BIRT
@@ -1529,14 +1532,14 @@
 1 FAMS @F77@
 1 FAMC @F69@
 1 NOTE Eldest sister of Janice Elaine (Collins) Lawrence; aunt of Stephen Philip Lawrence. Born May 1, 1943 in Maidstone, Kent to Harold Arthur Collins and Zillah Mannerings; married Martin O. Guess in Jan 1963 in Maidstone; died Sept 10, 2016 in 
-0 @IP226@ INDI
+0 @I156@ INDI
 1 NAME Martin O. /Guess/
 1 SEX M
 1 BIRT
 2 PLAC England
 1 FAMS @F77@
 1 NOTE Husband of Zillah May Guess (née Collins); married Jan 1963 in Maidstone, Kent, England; uncle by marriage of Stephen Philip Lawrence.
-0 @IP227@ INDI
+0 @I157@ INDI
 1 NAME Sheila June /Larkin/
 1 SEX F
 1 BIRT
@@ -1545,14 +1548,14 @@
 1 FAMS @F78@
 1 FAMC @F69@
 1 NOTE Older sister of Janice Elaine (Collins) Lawrence; aunt of Stephen Philip Lawrence. Born June 8, 1946 to Harold Arthur Collins and Zillah Mannerings; married Robert B. Larkin in Jan 1972 in Battle, Sussex, England.
-0 @IP228@ INDI
+0 @I158@ INDI
 1 NAME Robert B. /Larkin/
 1 SEX M
 1 BIRT
 2 PLAC England
 1 FAMS @F78@
 1 NOTE Husband of Sheila June Larkin (née Collins); married Jan 1972 in Battle, Sussex, England; uncle by marriage of Stephen Philip Lawrence.
-0 @IP229@ INDI
+0 @I159@ INDI
 1 NAME Gary Mark /Collins/
 1 SEX M
 1 BIRT
@@ -1563,7 +1566,7 @@
 2 PLAC Greenwich, Greater London, England
 1 FAMC @F69@
 1 NOTE Older brother of Janice Elaine (Collins) Lawrence; uncle of Stephen Philip Lawrence. Born March 7, 1959 in Maidstone, Kent to Harold Arthur Collins and Zillah Mannerings; passed away tragically young on April 17, 1973 in Greenwich, Greater 
-0 @IP230@ INDI
+0 @I160@ INDI
 1 NAME Lucy /Mannerings/
 1 SEX F
 1 BIRT
@@ -1574,7 +1577,7 @@
 2 PLAC Frome, Somerset (Catherine House), England
 1 FAMC @F72@
 1 NOTE Younger sister of Zillah (Mannerings) Collins; grand-aunt of Stephen Philip Lawrence. Born Feb 6, 1925 in Goudhurst, Kent to Frank William Mannerings and Edith Nellie Smith; died Aug 10, 2015 in Frome, Somerset (age 90).
-0 @IP231@ INDI
+0 @I161@ INDI
 1 NAME Frank G. /Mannerings/
 1 SEX M
 1 BIRT
@@ -1585,7 +1588,7 @@
 2 PLAC Alton, Hampshire, England
 1 FAMC @F72@
 1 NOTE Younger brother of Zillah (Mannerings) Collins; grand-uncle of Stephen Philip Lawrence. Born June 1927 in Cranbrook, Kent to Frank William Mannerings and Edith Nellie Smith; died 2007 in Alton, Hampshire (age 80).
-0 @IP232@ INDI
+0 @I162@ INDI
 1 NAME Ronald /Mannerings/
 1 SEX M
 1 BIRT
@@ -1596,7 +1599,7 @@
 2 PLAC Tunbridge Wells, Kent, England
 1 FAMC @F72@
 1 NOTE Youngest brother of Zillah (Mannerings) Collins; grand-uncle of Stephen Philip Lawrence. Born March 19, 1929 in Cranbrook, Kent to Frank William Mannerings and Edith Nellie Smith; died June 2002 in Tunbridge Wells, Kent (age 73).
-0 @IP301@ INDI
+0 @I163@ INDI
 1 NAME Kenneth /Friedman/
 1 SEX M
 1 BIRT
@@ -1604,71 +1607,73 @@
 2 PLAC Houston, Texas
 1 FAMC @F17@
 1 NOTE Son of Morton ('Morty') Friedman and Ruth (Resnick) Friedman; brother of Steven Friedman; first cousin of Jeffery, Michael, and Richard Friedman. Born Oct 25, 1949 in Houston, TX.
-0 @IP302@ INDI
+0 @I164@ INDI
 1 NAME Steven /Friedman/
 1 SEX M
 1 BIRT
 2 PLAC Texas / New York
+1 OCCU Insurance Broker & Financial Services Executive (McNeil, Levy & Friedman, LP)
 1 FAMS @F79@
 1 FAMC @F17@
-1 NOTE Son of Morton ('Morty') Friedman and Ruth (Resnick) Friedman; brother of Kenneth ('Ken') Friedman; married Jane; father of Cindy (Cynthia) Schulwolf (née Friedman) and Sanford ('Sandy') Friedman.
-0 @IP303@ INDI
+1 NOTE Son of Morton ('Morty') & Ruth (Resnick) Friedman; brother of Kenneth ('Ken') Friedman; husband of Jane Friedman; father of Cindy Schulwolf (Austin, TX) and Sanford ('Sandy') Friedman. Longtime Houston/Sugar Land, TX insurance broker and fi
+0 @I165@ INDI
 1 NAME Jane /Friedman/
 1 SEX F
 1 FAMS @F79@
-1 NOTE Wife of Steven Friedman; mother of Cindy (Cynthia) Schulwolf (née Friedman) and Sanford ('Sandy') Friedman.
-0 @IP304@ INDI
+1 NOTE Wife of Steven Friedman (Sugar Land, TX); daughter of the late Adele Siegel (El Paso Times obituary, Feb 2013); mother of Cindy Friedman-Schulwolf (Austin, TX) and Sanford ('Sandy') Friedman (Orlando, FL), and grandmother of Zac Schulwolf.
+0 @I166@ INDI
 1 NAME Cindy /Schulwolf/
 1 SEX F
 1 BIRT
 2 DATE 1967-02-25
 2 PLAC Texas
+1 OCCU Founder, Brand Strategist & Creative Director, Sparklecreative
 1 FAMS @F8@
 1 FAMC @F79@
-1 NOTE Daughter of Steven and Jane Friedman (granddaughter of Morton 'Morty' & Ruth Resnick Friedman); sister of Sanford ('Sandy') Friedman; second cousin of Brett and Michelle Friedman; mother of Zac Schulwolf.
-0 @IP305@ INDI
+1 NOTE Daughter of Steven & Jane Friedman (Sugar Land, TX); sister of Sanford ('Sandy') Friedman; mother of Zac Schulwolf (born Feb 25, 1967). Studied Communication Design at Parsons School for Design. Austin-based founder and Creative Director ('
+0 @I167@ INDI
 1 NAME Zac /Schulwolf/
 1 SEX M
-1 OCCU Co-Founder & CTO, BiteSight (Y Combinator)
+1 OCCU Co-Founder & CTO, BiteSight (YC W24, acquired by Snoonu)
 1 FAMC @F8@
-1 NOTE Son of Cindy Schulwolf (née Friedman); great-grandson of Morton ('Morty') & Ruth (Resnick) Friedman; cousin of Brett Friedman. Co-founder and CTO of BiteSight (video-first food delivery startup backed by Y Combinator).
-0 @IP306@ INDI
+1 NOTE Son of Cindy Schulwolf (née Friedman); great-grandson of Morton ('Morty') & Ruth (Resnick) Friedman; cousin of Brett Friedman. LASA (Austin, TX) & UT Austin graduate (B.S. Computer Science, Turing Scholar '22; M.S. CS). Co-founder and CTO (
+0 @I168@ INDI
 1 NAME Sanford /Friedman/
 1 SEX M
 1 BIRT
 2 DATE 1970-05-04
 2 PLAC Houston, Texas
 1 FAMC @F79@
-1 NOTE Son of Steven and Jane Friedman (grandson of Morton 'Morty' & Ruth Resnick Friedman); brother of Cindy Schulwolf (née Friedman); born May 4, 1970 in Houston, TX.
-0 @IP310@ INDI
+1 NOTE Son of Steven & Jane Friedman (Sugar Land, TX); brother of Cindy Schulwolf; uncle of Zac Schulwolf; great-grandson of Isidore & Beatrice Friedman (born May 4, 1970, Houston, TX). Listed as residing in Orlando, FL in maternal grandmother Ade
+0 @I169@ INDI
 1 NAME Stephanie Joy /Diorio/
 1 SEX F
 1 BIRT
 2 DATE 1987-05-06
 1 FAMS @F83@
 1 FAMC @F14@
-1 NOTE Daughter of Uncle Michael Friedman; first cousin of Brett and Michelle Friedman; sister of Jennifer Friedman and Ashley Prendergast (née Friedman). Mother of four children: Brianna, Jaxson, Dylan, and Mason Diorio.
-0 @IP311@ INDI
+1 NOTE Eldest daughter of Michael Scott Friedman & Melinda Rudnick (born May 6, 1987); sister of Jennifer Nicole Friedman and Ashley Jill Prendergast; married Brett Diorio (August 2019); mother of Brianna, Jaxson, Dylan, and Mason Diorio. Active i
+0 @I170@ INDI
 1 NAME Brianna /Diorio/
 1 SEX F
 1 FAMC @F83@
 1 NOTE Daughter of Stephanie Diorio (née Friedman); sister of Jaxson, Dylan, and Mason Diorio; granddaughter of Uncle Michael Friedman.
-0 @IP312@ INDI
+0 @I171@ INDI
 1 NAME Jaxson /Diorio/
 1 SEX M
 1 FAMC @F83@
 1 NOTE Son of Stephanie Diorio (née Friedman); brother of Brianna, Dylan, and Mason Diorio; grandson of Uncle Michael Friedman.
-0 @IP313@ INDI
+0 @I172@ INDI
 1 NAME Dylan /Diorio/
 1 SEX M
 1 FAMC @F83@
 1 NOTE Child of Stephanie Diorio (née Friedman); sibling of Brianna, Jaxson, and Mason Diorio; grandchild of Uncle Michael Friedman.
-0 @IP314@ INDI
+0 @I173@ INDI
 1 NAME Mason /Diorio/
 1 SEX M
 1 FAMC @F83@
 1 NOTE Son of Stephanie Diorio (née Friedman); brother of Brianna, Jaxson, and Dylan Diorio; grandson of Uncle Michael Friedman.
-0 @IP315@ INDI
+0 @I174@ INDI
 1 NAME Jennifer Nicole /Friedman/
 1 SEX F
 1 BIRT
@@ -1676,7 +1681,7 @@
 1 FAMS @F9@
 1 FAMC @F14@
 1 NOTE Daughter of Uncle Michael Friedman; first cousin of Brett and Michelle Friedman; sister of Stephanie Diorio and Ashley Prendergast. Expecting a baby girl due within 2 weeks of Brett & Esther's baby boy (~Feb 2027)!
-0 @IP316@ INDI
+0 @I175@ INDI
 1 NAME Baby /Girl/
 1 SEX F
 1 BIRT
@@ -1684,7 +1689,7 @@
 2 PLAC Expected ~Feb 2027
 1 FAMC @F9@
 1 NOTE Expected daughter of Jennifer Friedman (granddaughter of Uncle Michael Friedman) — due within 2 weeks of Brett & Esther's baby boy (Feb 5, 2027)! Built-in second-cousin best friend from day one!
-0 @IP317@ INDI
+0 @I176@ INDI
 1 NAME Ashley Jill /Prendergast/
 1 SEX F
 1 BIRT
@@ -1692,12 +1697,12 @@
 1 FAMS @F10@
 1 FAMC @F14@
 1 NOTE Youngest daughter of Uncle Michael & Aunt Melinda Friedman (born April 19, 1993 — sharing the exact April 19 birthday with cousin Brett two years earlier!); mother of Cameron.
-0 @IP318@ INDI
+0 @I177@ INDI
 1 NAME Cameron /Prendergast/
 1 SEX M
 1 FAMC @F10@
 1 NOTE Child of Ashley Prendergast (née Friedman); grandchild of Uncle Michael Friedman.
-0 @IP320@ INDI
+0 @I178@ INDI
 1 NAME Matthew A. /Jefferson/
 1 SEX M
 1 BIRT
@@ -1706,64 +1711,65 @@
 1 FAMS @F80@
 1 FAMC @F150@
 1 NOTE Husband of Aunt Lori Helaine Bloom-Jefferson (married Sept 29, 2001 in Easton, CT); son of Alfred and Patricia Ann Jefferson; father of Jordan and Noah David Bloom-Jefferson; uncle of Brett and Michelle Friedman.
-0 @IP321@ INDI
+0 @I179@ INDI
 1 NAME Jordan /Bloom-Jefferson/
 1 SEX M
 1 BIRT
 2 DATE 2004-01-12
 1 FAMC @F80@
 1 NOTE Elder son of Aunt Lori Helaine Bloom-Jefferson and Matthew A. Jefferson; older brother of Noah David Bloom-Jefferson; maternal first cousin of Brett and Michelle Friedman. Born Jan 12, 2004.
-0 @IP322@ INDI
+0 @I180@ INDI
 1 NAME Noah David /Bloom-Jefferson/
 1 SEX M
 1 BIRT
 2 DATE 2008-12-25
 1 FAMC @F80@
 1 NOTE Younger son of Aunt Lori Helaine Bloom-Jefferson and Matthew A. Jefferson; younger brother of Jordan Bloom-Jefferson; maternal first cousin of Brett and Michelle Friedman. Born Dec 25, 2008 (middle name David honors grandfather David Bloom!
-0 @IP323@ INDI
+0 @I181@ INDI
 1 NAME Roberta /Bloom/
 1 SEX F
 1 BIRT
 2 DATE 1944
 1 FAMS @F18@
 1 NOTE Wife of Grand-Uncle Sidney ('Sid') Bloom (brother of maternal grandfather David Bloom); born 1944.
-0 @IP330@ INDI
+0 @I182@ INDI
 1 NAME Karen /Harrington/
 1 SEX F
 1 BIRT
 2 PLAC Atlanta, Georgia
 1 FAMS @F81@
 1 FAMC @F19@
-1 NOTE Daughter of Grand-Aunt Joan S. (Grover) and John F. Jones in Atlanta, GA; sister of Alan ('Allen') Jones; first cousin of Barbara Friedman and Lori Bloom-Jefferson. Married Terrance Harrington; mother of Nicole (eldest), Jenna, and Matthew 
-0 @IP331@ INDI
+1 NOTE Daughter of Joan Grover Jones & John Jones; married Terrance M. Harrington; mother of Nicole, Jenna, and Matthew ('Matt') Harrington (raised in Buford, GA, per paternal grandmother Joyce Marie Harrington's March 2018 obituary).
+0 @I183@ INDI
 1 NAME Terrance /Harrington/
 1 SEX M
 1 BIRT
 2 PLAC Atlanta, Georgia
 1 FAMS @F81@
-1 NOTE Husband of Karen Harrington (née Jones) in Atlanta, GA; father of Nicole, Jenna, and Matthew ('Matt') Harrington.
-0 @IP332@ INDI
+1 NOTE Husband of Karen Harrington (née Jones); son of the late Joyce Marie Harrington (1938–2018); father of Nicole, Jenna, and Matthew ('Matt') Harrington of Buford, GA.
+0 @I184@ INDI
 1 NAME Nicole /Harrington/
 1 SEX F
 1 BIRT
 2 PLAC Atlanta, Georgia
 1 FAMC @F81@
-1 NOTE Eldest of the three children of Karen (Jones) and Terrance Harrington in Atlanta, GA; older sister of Jenna and Matt Harrington; second cousin of Brett and Michelle Friedman.
-0 @IP333@ INDI
+1 NOTE Eldest daughter of Karen Harrington (née Jones) & Terrance M. Harrington; older sister of Jenna and Matthew ('Matt') Harrington; granddaughter of Joan Grover Jones & John Jones (and Joyce Marie Harrington, 1938–2018). Raised in Buford, GA.
+0 @I185@ INDI
 1 NAME Jenna /Harrington/
 1 SEX F
 1 BIRT
 2 PLAC Atlanta, Georgia
 1 FAMC @F81@
-1 NOTE Middle child of Karen (Jones) and Terrance Harrington in Atlanta, GA; sister of Nicole (eldest) and Matt (youngest) Harrington; second cousin of Brett and Michelle Friedman.
-0 @IP334@ INDI
+1 NOTE Middle child of Karen Harrington (née Jones) & Terrance M. Harrington; sister of Nicole and Matthew ('Matt') Harrington; granddaughter of Joan Grover Jones & John Jones (and Joyce Marie Harrington, 1938–2018). Raised in Buford, GA.
+0 @I186@ INDI
 1 NAME Matthew /Harrington/
 1 SEX M
 1 BIRT
 2 PLAC Atlanta, Georgia
+1 OCCU Front Desk Supervisor, University of Georgia Center for Continuing Education & Hotel
 1 FAMC @F81@
-1 NOTE Youngest of the three children of Karen (Jones) and Terrance Harrington in Atlanta, GA; younger brother of Nicole and Jenna Harrington; second cousin of Brett and Michelle Friedman.
-0 @IP335@ INDI
+1 NOTE Youngest child of Karen Harrington (née Jones) & Terrance M. Harrington; brother of Nicole and Jenna Harrington; grandson of Joan Grover Jones & John Jones (and Joyce Marie Harrington, 1938–2018). Buford, GA native and University of Georgia
+0 @I187@ INDI
 1 NAME Alan /Jones/
 1 SEX M
 1 BIRT
@@ -1771,21 +1777,21 @@
 1 FAMS @F82@
 1 FAMC @F19@
 1 NOTE Son of Grand-Aunt Joan S. (Grover) and John F. Jones in Atlanta, GA; brother of Karen Harrington (née Jones); first cousin of Barbara Friedman and Lori Bloom-Jefferson. Married Jennifer ('Jen'); father of Sydney ('Sidney') Jones.
-0 @IP336@ INDI
+0 @I188@ INDI
 1 NAME Jennifer /Jones/
 1 SEX F
 1 BIRT
 2 PLAC Atlanta, Georgia
 1 FAMS @F82@
 1 NOTE Wife of Alan ('Allen') Jones in Atlanta, GA; mother of Sydney ('Sidney') Jones.
-0 @IP337@ INDI
+0 @I189@ INDI
 1 NAME Sydney /Jones/
 1 SEX F
 1 BIRT
 2 PLAC Atlanta, Georgia
 1 FAMC @F82@
 1 NOTE Child of Alan ('Allen') and Jennifer ('Jen') Jones in Atlanta, GA; second cousin of Brett and Michelle Friedman.
-0 @IP401@ INDI
+0 @I190@ INDI
 1 NAME May Eliza /Pettitt/
 1 SEX F
 1 BIRT
@@ -1797,7 +1803,7 @@
 1 FAMS @F84@
 1 FAMC @F89@
 1 NOTE Paternal great-grandmother of Stephen Philip Lawrence; daughter of Bricklayer John Harry Pettitt & Annie Nicholls. Married Philip Lawrence on Aug 11, 1924 in Maidstone; raised Norman, Roy, Colin, and Kindertransport daughter Helene Ingrid G
-0 @IP402@ INDI
+0 @I191@ INDI
 1 NAME Philip /Lawrence/
 1 SEX M
 1 BIRT
@@ -1810,7 +1816,7 @@
 1 FAMS @F84@
 1 FAMC @F87@
 1 NOTE Paternal great-grandfather of Stephen Philip Lawrence (honored in Stephen's middle name). Second-generation Master Builder with R. Lawrence & Sons in Barming, Kent; served in 1918/WWII; married May Eliza Pettitt on Aug 11, 1924. Resided at 
-0 @IP403@ INDI
+0 @I192@ INDI
 1 NAME Alfred /Mannering/
 1 SEX M
 1 BIRT
@@ -1822,7 +1828,7 @@
 1 FAMS @F85@
 1 FAMC @F91@
 1 NOTE 2x great-grandparent of Stephen Philip Lawrence (English lineage via Peter James Lawrence's Ancestry tree 39751243).
-0 @IP404@ INDI
+0 @I193@ INDI
 1 NAME Emma /Drawbridge/
 1 SEX F
 1 BIRT
@@ -1833,7 +1839,7 @@
 2 PLAC Maidstone, Kent, England
 1 FAMS @F85@
 1 NOTE 2x great-grandparent of Stephen Philip Lawrence (English lineage via Peter James Lawrence's Ancestry tree 39751243).
-0 @IP405@ INDI
+0 @I194@ INDI
 1 NAME Albert John /Bayliss/
 1 SEX M
 1 BIRT
@@ -1846,7 +1852,7 @@
 1 FAMS @F86@
 1 FAMC @F98@
 1 NOTE 2x great-grandfather of Stephen Philip Lawrence; born Apr 24, 1874 in Wixford, Warwickshire, died Mar 1947. Lived at Swiss Cottage, Warwick Road, Solihull, Warwickshire with wife Mary Jane Sheargold; father of Maternity Nurse Doris Bayliss 
-0 @IP406@ INDI
+0 @I195@ INDI
 1 NAME Robert /Lawrence/
 1 SEX M
 1 BIRT
@@ -1859,7 +1865,7 @@
 1 FAMS @F87@
 1 FAMC @F11@
 1 NOTE Paternal 2x great-grandfather of Stephen Philip Lawrence; born Mar 19, 1871 in Aylesford, Kent, died Mar 24, 1952 in Maidstone. Founder of the Barming family building firm R. Lawrence & Sons (est. 1902 — whose branded iron manhole covers st
-0 @IP407@ INDI
+0 @I196@ INDI
 1 NAME Minnie /Stanford/
 1 SEX F
 1 BIRT
@@ -1871,7 +1877,7 @@
 1 FAMS @F87@
 1 FAMC @F94@
 1 NOTE Paternal 2x great-grandmother of Stephen Philip Lawrence; born Oct 9, 1869 in Maidstone, Kent, lived to age 97 (d. Jun 1967). Married Robert Lawrence on Aug 21, 1893; lived at Cop Cottage, Rocky Hill & East Barming, Kent.
-0 @IP408@ INDI
+0 @I197@ INDI
 1 NAME Annie /Nicholls/
 1 SEX F
 1 BIRT
@@ -1883,7 +1889,7 @@
 1 FAMS @F89@
 1 FAMC @F97@
 1 NOTE 2x great-grandmother of Stephen Philip Lawrence; born Jun 24, 1868 in Bapchild, Kent, died Oct 5, 1960 at 51 Glebe Lane, Barming, Kent (aged 92).
-0 @IP409@ INDI
+0 @I198@ INDI
 1 NAME Sarah Ann /Fever/
 1 SEX F
 1 BIRT
@@ -1895,7 +1901,7 @@
 1 FAMS @F90@
 1 FAMC @F93@
 1 NOTE 2x great-grandparent of Stephen Philip Lawrence (English lineage via Peter James Lawrence's Ancestry tree 39751243).
-0 @IP410@ INDI
+0 @I199@ INDI
 1 NAME George /Tampsett/
 1 SEX M
 1 BIRT
@@ -1907,7 +1913,7 @@
 1 FAMS @F88@
 1 FAMC @F100@
 1 NOTE 2x great-grandparent of Stephen Philip Lawrence (English lineage via Peter James Lawrence's Ancestry tree 39751243).
-0 @IP411@ INDI
+0 @I200@ INDI
 1 NAME Mary Jane /Sheargold/
 1 SEX F
 1 BIRT
@@ -1919,7 +1925,7 @@
 1 FAMS @F86@
 1 FAMC @F96@
 1 NOTE 2x great-grandmother of Stephen Philip Lawrence; born Aug 4, 1869 in Staffordshire, died Feb 6, 1952. Descended from 7 documented generations of Sheargold/Crundall ancestors back to 1645.
-0 @IP412@ INDI
+0 @I201@ INDI
 1 NAME Alice /Grounds/
 1 SEX F
 1 BIRT
@@ -1928,7 +1934,7 @@
 1 FAMS @F88@
 1 FAMC @F99@
 1 NOTE 2x great-grandparent of Stephen Philip Lawrence (English lineage via Peter James Lawrence's Ancestry tree 39751243).
-0 @IP413@ INDI
+0 @I202@ INDI
 1 NAME John Harry /Pettitt/
 1 SEX M
 1 BIRT
@@ -1941,7 +1947,7 @@
 1 FAMS @F89@
 1 FAMC @F95@
 1 NOTE 2x great-grandfather of Stephen Philip Lawrence; Bricklayer in Milton-next-Sittingbourne & Maidstone, Kent. Married Annie Nicholls on Jul 12, 1894.
-0 @IP414@ INDI
+0 @I203@ INDI
 1 NAME Edwin /Collins/
 1 SEX M
 1 BIRT
@@ -1954,7 +1960,7 @@
 1 FAMS @F90@
 1 FAMC @F92@
 1 NOTE 2x great-grandfather of Stephen Philip Lawrence; born 1855 in Marden, Kent (pictured in his striking Victorian bowler-hat portrait). Father of Frederick Collins.
-0 @IP415@ INDI
+0 @I204@ INDI
 1 NAME Jesse /Mannerings/
 1 SEX M
 1 BIRT
@@ -1966,7 +1972,7 @@
 1 FAMS @F91@
 1 FAMC @F103@
 1 NOTE 3x great-grandparent of Stephen Philip Lawrence (English lineage via Peter James Lawrence's Ancestry tree 39751243).
-0 @IP416@ INDI
+0 @I205@ INDI
 1 NAME Lucy /Mannerings/
 1 SEX F
 1 BIRT
@@ -1977,7 +1983,7 @@
 2 PLAC Loose, Kent, England
 1 FAMS @F91@
 1 NOTE 3x great-grandparent of Stephen Philip Lawrence (English lineage via Peter James Lawrence's Ancestry tree 39751243).
-0 @IP417@ INDI
+0 @I206@ INDI
 1 NAME Fanny /Nicholls/
 1 SEX F
 1 BIRT
@@ -1985,7 +1991,7 @@
 2 PLAC Doddington, Kent, England
 1 FAMS @F97@
 1 NOTE 3x great-grandparent of Stephen Philip Lawrence (English lineage via Peter James Lawrence's Ancestry tree 39751243).
-0 @IP418@ INDI
+0 @I207@ INDI
 1 NAME John /Collins/
 1 SEX M
 1 BIRT
@@ -1997,7 +2003,7 @@
 1 FAMS @F92@
 1 FAMC @F106@
 1 NOTE 3x great-grandparent of Stephen Philip Lawrence (English lineage via Peter James Lawrence's Ancestry tree 39751243). Occupation: Farmer, Widehurst Farm/ West End tavern.
-0 @IP419@ INDI
+0 @I208@ INDI
 1 NAME Edward /Fever/
 1 SEX M
 1 BIRT
@@ -2005,7 +2011,7 @@
 2 PLAC Benneden, Kent, England
 1 FAMS @F93@
 1 NOTE 3x great-grandparent of Stephen Philip Lawrence (English lineage via Peter James Lawrence's Ancestry tree 39751243).
-0 @IP420@ INDI
+0 @I209@ INDI
 1 NAME Edmund /Stanford/
 1 SEX M
 1 BIRT
@@ -2018,7 +2024,7 @@
 1 FAMS @F94@
 1 FAMC @F113@
 1 NOTE 3x great-grandparent of Stephen Philip Lawrence (English lineage via Peter James Lawrence's Ancestry tree 39751243). Occupation: Wood Dealer.
-0 @IP421@ INDI
+0 @I210@ INDI
 1 NAME Susannah /Campin/
 1 SEX F
 1 BIRT
@@ -2027,7 +2033,7 @@
 1 FAMS @F98@
 1 FAMC @F109@
 1 NOTE 3x great-grandparent of Stephen Philip Lawrence (English lineage via Peter James Lawrence's Ancestry tree 39751243).
-0 @IP422@ INDI
+0 @I211@ INDI
 1 NAME Mercy /Fever/
 1 SEX F
 1 BIRT
@@ -2035,7 +2041,7 @@
 2 PLAC Marden, Kent, England
 1 FAMS @F93@
 1 NOTE 3x great-grandparent of Stephen Philip Lawrence (English lineage via Peter James Lawrence's Ancestry tree 39751243).
-0 @IP423@ INDI
+0 @I212@ INDI
 1 NAME Emily /Lawrence/
 1 SEX F
 1 BIRT
@@ -2048,7 +2054,7 @@
 1 FAMS @F11@
 1 FAMC @F112@
 1 NOTE 3x great-grandparent of Stephen Philip Lawrence (English lineage via Peter James Lawrence's Ancestry tree 39751243). Occupation: Servant.
-0 @IP424@ INDI
+0 @I213@ INDI
 1 NAME John Harry /Pettitt/
 1 SEX M
 1 BIRT
@@ -2060,7 +2066,7 @@
 1 OCCU Foreman Bricklayer
 1 FAMS @F95@
 1 NOTE 3x great-grandparent of Stephen Philip Lawrence (English lineage via Peter James Lawrence's Ancestry tree 39751243). Occupation: Foreman Bricklayer.
-0 @IP425@ INDI
+0 @I214@ INDI
 1 NAME Andrew /Sheargold/
 1 SEX M
 1 BIRT
@@ -2070,7 +2076,7 @@
 1 FAMS @F96@
 1 FAMC @F108@
 1 NOTE 3x great-grandparent of Stephen Philip Lawrence (English lineage via Peter James Lawrence's Ancestry tree 39751243). Occupation: Puddler.
-0 @IP426@ INDI
+0 @I215@ INDI
 1 NAME Marianne Mary /Collins/
 1 SEX F
 1 BIRT
@@ -2082,7 +2088,7 @@
 1 FAMS @F92@
 1 FAMC @F111@
 1 NOTE 3x great-grandparent of Stephen Philip Lawrence (English lineage via Peter James Lawrence's Ancestry tree 39751243). Occupation: Nurse at Couchmans.
-0 @IP427@ INDI
+0 @I216@ INDI
 1 NAME Elizabeth /Skelton/
 1 SEX F
 1 BIRT
@@ -2091,7 +2097,7 @@
 1 FAMS @F96@
 1 FAMC @F110@
 1 NOTE 3x great-grandparent of Stephen Philip Lawrence (English lineage via Peter James Lawrence's Ancestry tree 39751243).
-0 @IP428@ INDI
+0 @I217@ INDI
 1 NAME James Harry /Nicholls/
 1 SEX M
 1 BIRT
@@ -2099,7 +2105,7 @@
 2 PLAC Tonge, Kent, England
 1 FAMS @F97@
 1 NOTE 3x great-grandparent of Stephen Philip Lawrence (English lineage via Peter James Lawrence's Ancestry tree 39751243).
-0 @IP429@ INDI
+0 @I218@ INDI
 1 NAME John /Bayliss/
 1 SEX M
 1 BIRT
@@ -2109,7 +2115,7 @@
 1 FAMS @F98@
 1 FAMC @F104@
 1 NOTE 3x great-grandparent of Stephen Philip Lawrence (English lineage via Peter James Lawrence's Ancestry tree 39751243). Occupation: Pudler/Labourer; Agriculutral Labourer.
-0 @IP430@ INDI
+0 @I219@ INDI
 1 NAME Eliza Emma /Owlett/
 1 SEX F
 1 BIRT
@@ -2121,7 +2127,7 @@
 1 FAMS @F95@
 1 FAMC @F107@
 1 NOTE 3x great-grandparent of Stephen Philip Lawrence (English lineage via Peter James Lawrence's Ancestry tree 39751243).
-0 @IP431@ INDI
+0 @I220@ INDI
 1 NAME Caroline /Barton/
 1 SEX F
 1 BIRT
@@ -2130,7 +2136,7 @@
 1 FAMS @F94@
 1 FAMC @F105@
 1 NOTE 3x great-grandparent of Stephen Philip Lawrence (English lineage via Peter James Lawrence's Ancestry tree 39751243).
-0 @IP432@ INDI
+0 @I221@ INDI
 1 NAME Thomas /Grounds/
 1 SEX M
 1 BIRT
@@ -2138,7 +2144,7 @@
 2 PLAC Bethersden, Kent, England
 1 FAMS @F99@
 1 NOTE 3x great-grandparent of Stephen Philip Lawrence (English lineage via Peter James Lawrence's Ancestry tree 39751243).
-0 @IP433@ INDI
+0 @I222@ INDI
 1 NAME Frances /Grounds/
 1 SEX F
 1 BIRT
@@ -2146,7 +2152,7 @@
 2 PLAC Cranbrook, Kent, England
 1 FAMS @F99@
 1 NOTE 3x great-grandparent of Stephen Philip Lawrence (English lineage via Peter James Lawrence's Ancestry tree 39751243).
-0 @IP434@ INDI
+0 @I223@ INDI
 1 NAME William /Tampsett/
 1 SEX M
 1 BIRT
@@ -2158,7 +2164,7 @@
 1 FAMS @F100@
 1 FAMC @F114@
 1 NOTE 3x great-grandparent of Stephen Philip Lawrence (English lineage via Peter James Lawrence's Ancestry tree 39751243).
-0 @IP435@ INDI
+0 @I224@ INDI
 1 NAME Mary /Tampsett/
 1 SEX F
 1 BIRT
@@ -2169,17 +2175,17 @@
 2 PLAC Cranbrook, Kent, England
 1 FAMS @F100@
 1 NOTE 3x great-grandparent of Stephen Philip Lawrence (English lineage via Peter James Lawrence's Ancestry tree 39751243).
-0 @IP436@ INDI
+0 @I225@ INDI
 1 NAME Jonathan /Kemp/
 1 SEX M
 1 FAMS @F101@
 1 NOTE 4x great-grandparent of Stephen Philip Lawrence (English lineage via Peter James Lawrence's Ancestry tree 39751243).
-0 @IP437@ INDI
+0 @I226@ INDI
 1 NAME Mary /Smith/
 1 SEX F
 1 FAMS @F101@
 1 NOTE 4x great-grandparent of Stephen Philip Lawrence (English lineage via Peter James Lawrence's Ancestry tree 39751243).
-0 @IP438@ INDI
+0 @I227@ INDI
 1 NAME Walter /Angel/
 1 SEX M
 1 BIRT
@@ -2190,7 +2196,7 @@
 2 PLAC Reading, Berkshire, England
 1 FAMS @F102@
 1 NOTE 4x great-grandparent of Stephen Philip Lawrence (English lineage via Peter James Lawrence's Ancestry tree 39751243).
-0 @IP439@ INDI
+0 @I228@ INDI
 1 NAME Mary /Godwin/
 1 SEX F
 1 BIRT
@@ -2201,7 +2207,7 @@
 2 PLAC Faringdon, Berkshire, England
 1 FAMS @F102@
 1 NOTE 4x great-grandparent of Stephen Philip Lawrence (English lineage via Peter James Lawrence's Ancestry tree 39751243).
-0 @IP440@ INDI
+0 @I229@ INDI
 1 NAME James /Mannering/
 1 SEX M
 1 BIRT
@@ -2212,7 +2218,7 @@
 2 PLAC Marden, Kent
 1 FAMS @F103@
 1 NOTE 4x great-grandparent of Stephen Philip Lawrence (English lineage via Peter James Lawrence's Ancestry tree 39751243).
-0 @IP441@ INDI
+0 @I230@ INDI
 1 NAME Mary /Susan/
 1 SEX F
 1 BIRT
@@ -2223,7 +2229,7 @@
 2 PLAC Marden, Kent, England
 1 FAMS @F103@
 1 NOTE 4x great-grandparent of Stephen Philip Lawrence (English lineage via Peter James Lawrence's Ancestry tree 39751243).
-0 @IP442@ INDI
+0 @I231@ INDI
 1 NAME Ann /Springett/
 1 SEX F
 1 BIRT
@@ -2234,7 +2240,7 @@
 2 PLAC Maidstone, Kent, England
 1 FAMS @F112@
 1 NOTE 4x great-grandparent of Stephen Philip Lawrence (English lineage via Peter James Lawrence's Ancestry tree 39751243).
-0 @IP443@ INDI
+0 @I232@ INDI
 1 NAME Samuel /Baylis/
 1 SEX M
 1 BIRT
@@ -2242,7 +2248,7 @@
 2 PLAC Aston, Worcestershire, England
 1 FAMS @F104@
 1 NOTE 4x great-grandparent of Stephen Philip Lawrence (English lineage via Peter James Lawrence's Ancestry tree 39751243).
-0 @IP444@ INDI
+0 @I233@ INDI
 1 NAME Sarah /Smith/
 1 SEX F
 1 BIRT
@@ -2250,7 +2256,7 @@
 2 PLAC Aston, Worcestershire, England
 1 FAMS @F104@
 1 NOTE 4x great-grandparent of Stephen Philip Lawrence (English lineage via Peter James Lawrence's Ancestry tree 39751243).
-0 @IP445@ INDI
+0 @I234@ INDI
 1 NAME John /Barton/
 1 SEX M
 1 BIRT
@@ -2258,7 +2264,7 @@
 2 PLAC Kent, England
 1 FAMS @F105@
 1 NOTE 4x great-grandparent of Stephen Philip Lawrence (English lineage via Peter James Lawrence's Ancestry tree 39751243).
-0 @IP446@ INDI
+0 @I235@ INDI
 1 NAME John /Collins/
 1 SEX M
 1 BIRT
@@ -2270,7 +2276,7 @@
 1 FAMS @F106@
 1 FAMC @F116@
 1 NOTE 4x great-grandparent of Stephen Philip Lawrence (English lineage via Peter James Lawrence's Ancestry tree 39751243).
-0 @IP447@ INDI
+0 @I236@ INDI
 1 NAME William /Owlett/
 1 SEX M
 1 BIRT
@@ -2282,7 +2288,7 @@
 1 FAMS @F107@
 1 FAMC @F117@
 1 NOTE 4x great-grandparent of Stephen Philip Lawrence (English lineage via Peter James Lawrence's Ancestry tree 39751243). Occupation: Baker.
-0 @IP448@ INDI
+0 @I237@ INDI
 1 NAME Andrew /Sheargold/
 1 SEX M
 1 BIRT
@@ -2292,7 +2298,7 @@
 1 FAMS @F108@
 1 FAMC @F119@
 1 NOTE 4x great-grandparent of Stephen Philip Lawrence (English lineage via Peter James Lawrence's Ancestry tree 39751243). Occupation: Puddler.
-0 @IP449@ INDI
+0 @I238@ INDI
 1 NAME Catherine /Sheargold/
 1 SEX F
 1 BIRT
@@ -2304,7 +2310,7 @@
 1 FAMS @F108@
 1 FAMC @F118@
 1 NOTE 4x great-grandparent of Stephen Philip Lawrence (English lineage via Peter James Lawrence's Ancestry tree 39751243).
-0 @IP450@ INDI
+0 @I239@ INDI
 1 NAME Ann /Turley/
 1 SEX F
 1 BIRT
@@ -2312,7 +2318,7 @@
 2 PLAC Marden, Kent, England
 1 FAMS @F106@
 1 NOTE 4x great-grandparent of Stephen Philip Lawrence (English lineage via Peter James Lawrence's Ancestry tree 39751243).
-0 @IP451@ INDI
+0 @I240@ INDI
 1 NAME Henry /Campion/
 1 SEX M
 1 BIRT
@@ -2320,7 +2326,7 @@
 2 PLAC Stow on the Wold, Gloucestershire, England
 1 FAMS @F109@
 1 NOTE 4x great-grandparent of Stephen Philip Lawrence (English lineage via Peter James Lawrence's Ancestry tree 39751243).
-0 @IP452@ INDI
+0 @I241@ INDI
 1 NAME James /Skelton/
 1 SEX M
 1 BIRT
@@ -2329,7 +2335,7 @@
 1 OCCU Shingler/Forgeman
 1 FAMS @F110@
 1 NOTE 4x great-grandparent of Stephen Philip Lawrence (English lineage via Peter James Lawrence's Ancestry tree 39751243). Occupation: Shingler/Forgeman.
-0 @IP453@ INDI
+0 @I242@ INDI
 1 NAME Elizabeth /Campion/
 1 SEX F
 1 BIRT
@@ -2337,7 +2343,7 @@
 2 PLAC Wescotte
 1 FAMS @F109@
 1 NOTE 4x great-grandparent of Stephen Philip Lawrence (English lineage via Peter James Lawrence's Ancestry tree 39751243).
-0 @IP454@ INDI
+0 @I243@ INDI
 1 NAME Frances /Owlett/
 1 SEX F
 1 BIRT
@@ -2348,7 +2354,7 @@
 2 PLAC Kent, England
 1 FAMS @F107@
 1 NOTE 4x great-grandparent of Stephen Philip Lawrence (English lineage via Peter James Lawrence's Ancestry tree 39751243).
-0 @IP455@ INDI
+0 @I244@ INDI
 1 NAME Samuel /Corke/
 1 SEX M
 1 BIRT
@@ -2359,7 +2365,7 @@
 1 FAMS @F111@
 1 FAMC @F121@
 1 NOTE 4x great-grandparent of Stephen Philip Lawrence (English lineage via Peter James Lawrence's Ancestry tree 39751243).
-0 @IP456@ INDI
+0 @I245@ INDI
 1 NAME George /Lawrence/
 1 SEX M
 1 BIRT
@@ -2372,7 +2378,7 @@
 1 FAMS @F112@
 1 FAMC @F115@
 1 NOTE 4x great-grandparent of Stephen Philip Lawrence (English lineage via Peter James Lawrence's Ancestry tree 39751243). Occupation: Agricultural Labourer.
-0 @IP457@ INDI
+0 @I246@ INDI
 1 NAME Jane /Skelton/
 1 SEX F
 1 BIRT
@@ -2380,14 +2386,14 @@
 2 PLAC Newport
 1 FAMS @F110@
 1 NOTE 4x great-grandparent of Stephen Philip Lawrence (English lineage via Peter James Lawrence's Ancestry tree 39751243).
-0 @IP458@ INDI
+0 @I247@ INDI
 1 NAME Mary //
 1 SEX F
 1 BIRT
 2 DATE Abt. 1801
 1 FAMS @F105@
 1 NOTE 4x great-grandparent of Stephen Philip Lawrence (English lineage via Peter James Lawrence's Ancestry tree 39751243).
-0 @IP459@ INDI
+0 @I248@ INDI
 1 NAME Ann /Corke/
 1 SEX F
 1 BIRT
@@ -2397,7 +2403,7 @@
 2 DATE Mar 1851
 1 FAMS @F111@
 1 NOTE 4x great-grandparent of Stephen Philip Lawrence (English lineage via Peter James Lawrence's Ancestry tree 39751243).
-0 @IP460@ INDI
+0 @I249@ INDI
 1 NAME William /Stanford/
 1 SEX M
 1 BIRT
@@ -2408,7 +2414,7 @@
 2 PLAC Kent, England
 1 FAMS @F113@
 1 NOTE 4x great-grandparent of Stephen Philip Lawrence (English lineage via Peter James Lawrence's Ancestry tree 39751243).
-0 @IP461@ INDI
+0 @I250@ INDI
 1 NAME Mary /Stanford/
 1 SEX F
 1 BIRT
@@ -2416,7 +2422,7 @@
 2 PLAC Maidstone, Kent, England
 1 FAMS @F113@
 1 NOTE 4x great-grandparent of Stephen Philip Lawrence (English lineage via Peter James Lawrence's Ancestry tree 39751243).
-0 @IP462@ INDI
+0 @I251@ INDI
 1 NAME Richard /Tamsett/
 1 SEX M
 1 BIRT
@@ -2428,7 +2434,7 @@
 1 FAMS @F114@
 1 FAMC @F120@
 1 NOTE 4x great-grandparent of Stephen Philip Lawrence (English lineage via Peter James Lawrence's Ancestry tree 39751243).
-0 @IP463@ INDI
+0 @I252@ INDI
 1 NAME Elizabeth /Gilbert/
 1 SEX F
 1 BIRT
@@ -2439,7 +2445,7 @@
 2 PLAC Cranbrook, Kent, England
 1 FAMS @F114@
 1 NOTE 4x great-grandparent of Stephen Philip Lawrence (English lineage via Peter James Lawrence's Ancestry tree 39751243).
-0 @IP464@ INDI
+0 @I253@ INDI
 1 NAME George /Lawrence/
 1 SEX M
 1 BIRT
@@ -2451,7 +2457,7 @@
 1 FAMS @F115@
 1 FAMC @F122@
 1 NOTE 5x great-grandparent of Stephen Philip Lawrence (English lineage via Peter James Lawrence's Ancestry tree 39751243).
-0 @IP465@ INDI
+0 @I254@ INDI
 1 NAME Rebekah /Price/
 1 SEX F
 1 BIRT
@@ -2462,7 +2468,7 @@
 2 PLAC Sevenoaks District, Kent, England
 1 FAMS @F115@
 1 NOTE 5x great-grandparent of Stephen Philip Lawrence (English lineage via Peter James Lawrence's Ancestry tree 39751243).
-0 @IP466@ INDI
+0 @I255@ INDI
 1 NAME William /Collins/
 1 SEX M
 1 BIRT
@@ -2471,7 +2477,7 @@
 2 DATE 1828
 1 FAMS @F116@
 1 NOTE 5x great-grandparent of Stephen Philip Lawrence (English lineage via Peter James Lawrence's Ancestry tree 39751243).
-0 @IP467@ INDI
+0 @I256@ INDI
 1 NAME Sarah /Sheargold/
 1 SEX F
 1 DEAT
@@ -2479,22 +2485,22 @@
 2 PLAC Abberley, Worcestershire, England
 1 FAMS @F119@
 1 NOTE 5x great-grandparent of Stephen Philip Lawrence (English lineage via Peter James Lawrence's Ancestry tree 39751243).
-0 @IP468@ INDI
+0 @I257@ INDI
 1 NAME Mary /Jackson/
 1 SEX F
 1 FAMS @F118@
 1 NOTE 5x great-grandparent of Stephen Philip Lawrence (English lineage via Peter James Lawrence's Ancestry tree 39751243).
-0 @IP469@ INDI
+0 @I258@ INDI
 1 NAME John /Owlett/
 1 SEX M
 1 FAMS @F117@
 1 NOTE 5x great-grandparent of Stephen Philip Lawrence (English lineage via Peter James Lawrence's Ancestry tree 39751243).
-0 @IP470@ INDI
+0 @I259@ INDI
 1 NAME Robert /Jackson/
 1 SEX M
 1 FAMS @F118@
 1 NOTE 5x great-grandparent of Stephen Philip Lawrence (English lineage via Peter James Lawrence's Ancestry tree 39751243).
-0 @IP471@ INDI
+0 @I260@ INDI
 1 NAME Thomas /Sheargold/
 1 SEX M
 1 BIRT
@@ -2506,7 +2512,7 @@
 1 FAMS @F119@
 1 FAMC @F123@
 1 NOTE 5x great-grandparent of Stephen Philip Lawrence (English lineage via Peter James Lawrence's Ancestry tree 39751243).
-0 @IP472@ INDI
+0 @I261@ INDI
 1 NAME Ann /Hodd/
 1 SEX F
 1 BIRT
@@ -2517,7 +2523,7 @@
 1 FAMS @F116@
 1 FAMC @F124@
 1 NOTE 5x great-grandparent of Stephen Philip Lawrence (English lineage via Peter James Lawrence's Ancestry tree 39751243).
-0 @IP473@ INDI
+0 @I262@ INDI
 1 NAME James /Tamsett/
 1 SEX M
 1 BIRT
@@ -2528,7 +2534,7 @@
 2 PLAC Cranbrook, Kent, England
 1 FAMS @F120@
 1 NOTE 5x great-grandparent of Stephen Philip Lawrence (English lineage via Peter James Lawrence's Ancestry tree 39751243).
-0 @IP474@ INDI
+0 @I263@ INDI
 1 NAME Barbara /Tamsett/
 1 SEX F
 1 BIRT
@@ -2539,7 +2545,7 @@
 2 PLAC Cranbrook, Kent, England
 1 FAMS @F120@
 1 NOTE 5x great-grandparent of Stephen Philip Lawrence (English lineage via Peter James Lawrence's Ancestry tree 39751243).
-0 @IP475@ INDI
+0 @I264@ INDI
 1 NAME Samuel /Cork/
 1 SEX M
 1 BIRT
@@ -2550,7 +2556,7 @@
 2 PLAC England
 1 FAMS @F121@
 1 NOTE 5x great-grandparent of Stephen Philip Lawrence (English lineage via Peter James Lawrence's Ancestry tree 39751243).
-0 @IP476@ INDI
+0 @I265@ INDI
 1 NAME Elizabeth /Allchin/
 1 SEX F
 1 BIRT
@@ -2561,7 +2567,7 @@
 2 PLAC England
 1 FAMS @F121@
 1 NOTE 5x great-grandparent of Stephen Philip Lawrence (English lineage via Peter James Lawrence's Ancestry tree 39751243).
-0 @IP477@ INDI
+0 @I266@ INDI
 1 NAME George /Lawrence/
 1 SEX M
 1 BIRT
@@ -2573,7 +2579,7 @@
 1 FAMS @F122@
 1 FAMC @F125@
 1 NOTE 6x great-grandparent of Stephen Philip Lawrence (English lineage via Peter James Lawrence's Ancestry tree 39751243).
-0 @IP478@ INDI
+0 @I267@ INDI
 1 NAME Elizabeth /Down/
 1 SEX F
 1 BIRT
@@ -2584,12 +2590,12 @@
 2 PLAC Ightham, Kent, England
 1 FAMS @F122@
 1 NOTE 6x great-grandparent of Stephen Philip Lawrence (English lineage via Peter James Lawrence's Ancestry tree 39751243).
-0 @IP479@ INDI
+0 @I268@ INDI
 1 NAME Anne /Jury/
 1 SEX F
 1 FAMS @F124@
 1 NOTE 6x great-grandparent of Stephen Philip Lawrence (English lineage via Peter James Lawrence's Ancestry tree 39751243).
-0 @IP480@ INDI
+0 @I269@ INDI
 1 NAME Henry /Sheargold/
 1 SEX M
 1 BIRT
@@ -2601,17 +2607,17 @@
 1 FAMS @F123@
 1 FAMC @F126@
 1 NOTE 6x great-grandparent of Stephen Philip Lawrence (English lineage via Peter James Lawrence's Ancestry tree 39751243). Occupation: Chapel Warden?.
-0 @IP481@ INDI
+0 @I270@ INDI
 1 NAME Thomas /Hodd/
 1 SEX M
 1 FAMS @F124@
 1 NOTE 6x great-grandparent of Stephen Philip Lawrence (English lineage via Peter James Lawrence's Ancestry tree 39751243).
-0 @IP482@ INDI
+0 @I271@ INDI
 1 NAME Hannah /Sheargold/
 1 SEX F
 1 FAMS @F123@
 1 NOTE 6x great-grandparent of Stephen Philip Lawrence (English lineage via Peter James Lawrence's Ancestry tree 39751243).
-0 @IP483@ INDI
+0 @I272@ INDI
 1 NAME Cornelius /Laurence/
 1 SEX M
 1 BIRT
@@ -2623,18 +2629,18 @@
 1 FAMS @F125@
 1 FAMC @F127@
 1 NOTE 7x great-grandfather of Stephen Philip Lawrence; christened Nov 11, 1739 in Brenchley, Kent (primary parish christening image preserved in Peter's Ancestry tree), died Feb 1814 in Wrotham, Kent. Married Elizabeth Cook.
-0 @IP484@ INDI
+0 @I273@ INDI
 1 NAME Elizabeth /Cook/
 1 SEX F
 1 FAMS @F125@
 1 FAMC @F128@
 1 NOTE 7x great-grandparent of Stephen Philip Lawrence (English lineage via Peter James Lawrence's Ancestry tree 39751243).
-0 @IP485@ INDI
+0 @I274@ INDI
 1 NAME Hannah /Sheargold/
 1 SEX F
 1 FAMS @F126@
 1 NOTE 7x great-grandparent of Stephen Philip Lawrence (English lineage via Peter James Lawrence's Ancestry tree 39751243).
-0 @IP486@ INDI
+0 @I275@ INDI
 1 NAME Henry /Sheargold/
 1 SEX M
 1 BIRT
@@ -2643,7 +2649,7 @@
 1 FAMS @F126@
 1 FAMC @F129@
 1 NOTE 7x great-grandparent of Stephen Philip Lawrence (English lineage via Peter James Lawrence's Ancestry tree 39751243).
-0 @IP487@ INDI
+0 @I276@ INDI
 1 NAME Charles /Laurence/
 1 SEX M
 1 BIRT
@@ -2654,7 +2660,7 @@
 2 PLAC Tonbridge, Kent, England
 1 FAMS @F127@
 1 NOTE 8x great-grandfather of Stephen Philip Lawrence; born 1700 in Tudeley, Kent, died Nov 1742 in Tonbridge, Kent. Note: Peter's Ancestry tree also contains a parallel 'John Lawrence (1700–Nov 1742, Tudeley)' married to Mary Amherst (linking to
-0 @IP488@ INDI
+0 @I277@ INDI
 1 NAME George /Cook/
 1 SEX M
 1 BIRT
@@ -2664,7 +2670,7 @@
 2 PLAC Tonbridge, Kent, England
 1 FAMS @F128@
 1 NOTE 8x great-grandparent of Stephen Philip Lawrence (English lineage via Peter James Lawrence's Ancestry tree 39751243).
-0 @IP489@ INDI
+0 @I278@ INDI
 1 NAME Mary /Sheargold/
 1 SEX F
 1 BIRT
@@ -2676,7 +2682,7 @@
 1 FAMS @F129@
 1 FAMC @F130@
 1 NOTE 8x great-grandmother of Stephen Philip Lawrence (Bayliss/Sheargold maternal line); born Mar 26, 1645 in Lindridge, Worcestershire, died Oct 14, 1709 — one of the earliest parish-dated direct ancestors in the entire archive!
-0 @IP490@ INDI
+0 @I279@ INDI
 1 NAME Henry /Sheargold/
 1 SEX M
 1 BIRT
@@ -2687,17 +2693,17 @@
 2 PLAC Rock
 1 FAMS @F129@
 1 NOTE 8x great-grandparent of Stephen Philip Lawrence (English lineage via Peter James Lawrence's Ancestry tree 39751243).
-0 @IP491@ INDI
+0 @I280@ INDI
 1 NAME Humfry /Crundall/
 1 SEX M
 1 FAMS @F130@
 1 NOTE 9x great-grandfather of Stephen Philip Lawrence (Bayliss/Sheargold maternal line, fl. c. 1620–1645), father of Mary Crundall Sheargold (b. 1645).
-0 @IP492@ INDI
+0 @I281@ INDI
 1 NAME Eliner /Crundall/
 1 SEX F
 1 FAMS @F130@
 1 NOTE 9x great-grandmother of Stephen Philip Lawrence (Bayliss/Sheargold maternal line, fl. c. 1620–1645), mother of Mary Crundall Sheargold (b. 1645).
-0 @IP493@ INDI
+0 @I282@ INDI
 1 NAME Kerry Jane /Green/
 1 SEX F
 1 BIRT
@@ -2705,15 +2711,16 @@
 2 PLAC Tonbridge
 1 FAMC @F136@
 1 NOTE Maternal first cousin of Stephen Philip Lawrence (child of Marion Anne Collins).
-0 @IP494@ INDI
+0 @I283@ INDI
 1 NAME Daniel James /Stern/
 1 SEX M
 1 BIRT
 2 DATE 1980-12-11
 2 PLAC Tunbridge Wells
+1 OCCU Registered Farrier (DipWCF), D.J. Stern Farrier Services; BFBA CPD Committee
 1 FAMC @F136@
-1 NOTE Maternal first cousin of Stephen Philip Lawrence (child of Marion Anne Collins).
-0 @IP495@ INDI
+1 NOTE Son of Trevor Stern & Marion Anne Collins; cousin of Stephen Philip Lawrence (b. Dec 11, 1980, Kent). Registered farrier (DipWCF) based in Gillingham, Kent, operating D.J. Stern Farrier Services and carrying on the family farriery tradition
+0 @I284@ INDI
 1 NAME Sarah Jane /Lawrence/
 1 SEX F
 1 BIRT
@@ -2721,7 +2728,7 @@
 2 PLAC Ely, Cambridgeshire, Bedfordshire, Huntingdonshire, Essex
 1 FAMC @F135@
 1 NOTE Paternal first cousin of Stephen Philip Lawrence (daughter of Robert John & Anne Lawrence).
-0 @IP496@ INDI
+0 @I285@ INDI
 1 NAME Alice Louise /Lawrence/
 1 SEX F
 1 BIRT
@@ -2729,7 +2736,7 @@
 2 PLAC Ely, Cambridgeshire/Bedfordshire, Huntingdonshire, Essex
 1 FAMC @F135@
 1 NOTE Paternal first cousin of Stephen Philip Lawrence (daughter of Robert John & Anne Lawrence).
-0 @IP497@ INDI
+0 @I286@ INDI
 1 NAME Hannah Louise /Till/
 1 SEX F
 1 BIRT
@@ -2737,30 +2744,32 @@
 2 PLAC Tonbridge
 1 FAMC @F132@
 1 NOTE Maternal first cousin of Stephen Philip Lawrence (child of Kathleen Joy Collins).
-0 @IP498@ INDI
+0 @I287@ INDI
 1 NAME Caroline Ann /Osbourne/
 1 SEX F
 1 BIRT
 2 DATE 1974-09-08
 2 PLAC East Farleigh, Kent, England
+1 OCCU Former Company Secretary (Westleafe Developments Ltd; Maze Building Services Ltd)
 1 FAMC @F78@
-1 NOTE Maternal first cousin of Stephen Philip Lawrence (child of Sheila June Collins).
-0 @IP499@ INDI
+1 NOTE Cousin of Stephen Philip Lawrence; born Sep 8, 1974 in Kent (née Larkin; Companies House records spell middle name Anne, surname Osborne). Based in the Tonbridge / East Peckham / Paddock Wood area of Kent; served as company secretary for We
+0 @I288@ INDI
 1 NAME Katie /Stern/
 1 SEX F
 1 BIRT
 2 DATE 1983-06-04
 1 FAMC @F139@
 1 NOTE Maternal first cousin of Stephen Philip Lawrence (child of Maureen Lynn Collins).
-0 @IP500@ INDI
+0 @I289@ INDI
 1 NAME Rebecca Louise /Collins/
 1 SEX F
 1 BIRT
 2 DATE 1982-11-15
 2 PLAC Tunbridge Wells, Kent
+1 OCCU Co-Founder & Salon Owner, Little Eden Limited
 1 FAMC @F138@
-1 NOTE Maternal first cousin of Stephen Philip Lawrence (child of Dennis Harold Collins).
-0 @IP501@ INDI
+1 NOTE Cousin of Stephen Philip Lawrence (b. Nov 15, 1982, Kent). Based in Marden, Tonbridge, Kent, where she co-founded the hairdressing and beauty salon Little Eden Limited in September 2006 alongside her mother, Elaine Collins.
+0 @I290@ INDI
 1 NAME Vivian John /Collins/
 1 SEX M
 1 BIRT
@@ -2768,7 +2777,7 @@
 2 PLAC Tonbridge
 1 FAMC @F137@
 1 NOTE Maternal first cousin of Stephen Philip Lawrence (child of Norman John Collins).
-0 @IP502@ INDI
+0 @I291@ INDI
 1 NAME Chloe /Collins/
 1 SEX F
 1 BIRT
@@ -2776,7 +2785,7 @@
 2 PLAC Tonbridge
 1 FAMC @F131@
 1 NOTE Maternal first cousin of Stephen Philip Lawrence (child of Frederick Victor Collins).
-0 @IP503@ INDI
+0 @I292@ INDI
 1 NAME Emma Louise /Collins/
 1 SEX F
 1 BIRT
@@ -2784,14 +2793,14 @@
 2 PLAC Maidstone, Kent, England
 1 FAMC @F131@
 1 NOTE Maternal first cousin of Stephen Philip Lawrence (child of Frederick Victor Collins).
-0 @IP504@ INDI
+0 @I293@ INDI
 1 NAME Melissa Jane /Larkin/
 1 SEX F
 1 BIRT
 2 DATE 1969-07-03
 1 FAMC @F78@
 1 NOTE Maternal first cousin of Stephen Philip Lawrence (child of Sheila June Collins).
-0 @IP505@ INDI
+0 @I294@ INDI
 1 NAME Hayley Louise /Stern/
 1 SEX F
 1 BIRT
@@ -2799,14 +2808,14 @@
 2 PLAC Tonbridge
 1 FAMC @F136@
 1 NOTE Maternal first cousin of Stephen Philip Lawrence (child of Marion Anne Collins).
-0 @IP506@ INDI
+0 @I295@ INDI
 1 NAME Gary /Collins/
 1 SEX M
 1 BIRT
 2 DATE 1981-06-24
 1 FAMC @F138@
 1 NOTE Maternal first cousin of Stephen Philip Lawrence (child of Dennis Harold Collins).
-0 @IP507@ INDI
+0 @I296@ INDI
 1 NAME Victoria /Collins/
 1 SEX F
 1 BIRT
@@ -2814,21 +2823,21 @@
 2 PLAC Maidstone, Kent, England
 1 FAMC @F131@
 1 NOTE Maternal first cousin of Stephen Philip Lawrence (child of Frederick Victor Collins).
-0 @IP508@ INDI
+0 @I297@ INDI
 1 NAME Amanda Zillah June /Stewart/
 1 SEX F
 1 BIRT
 2 DATE 1964-10-10
 1 FAMC @F77@
 1 NOTE Maternal first cousin of Stephen Philip Lawrence (child of Zillah May Collins).
-0 @IP509@ INDI
+0 @I298@ INDI
 1 NAME Ben /Stern/
 1 SEX M
 1 BIRT
 2 DATE 1980-04-08
 1 FAMC @F139@
 1 NOTE Maternal first cousin of Stephen Philip Lawrence (child of Maureen Lynn Collins).
-0 @IP510@ INDI
+0 @I299@ INDI
 1 NAME Mark Julian /Larkin/
 1 SEX M
 1 BIRT
@@ -2836,29 +2845,30 @@
 2 PLAC Coxheath, Kent, England
 1 FAMC @F78@
 1 NOTE Maternal first cousin of Stephen Philip Lawrence (child of Sheila June Collins).
-0 @IP511@ INDI
+0 @I300@ INDI
 1 NAME Robert Ian /Larkin/
 1 SEX M
 1 BIRT
 2 DATE 1968-07-24
 2 PLAC Sevenoaks
+1 OCCU Director, Larkin Enterprises Ltd (Landscape & Fencing Services)
 1 FAMC @F78@
-1 NOTE Maternal first cousin of Stephen Philip Lawrence (child of Sheila June Collins).
-0 @IP512@ INDI
+1 NOTE Cousin of Stephen Philip Lawrence (b. Jul 24, 1968, Sevenoaks, Kent). Based in East Peckham, Tonbridge, Kent; active director of Larkin Enterprises Ltd (landscape maintenance and fencing services) since 2003.
+0 @I301@ INDI
 1 NAME Matthew /Till/
 1 SEX M
 1 BIRT
 2 DATE 1974-04-23
 1 FAMC @F132@
 1 NOTE Maternal first cousin of Stephen Philip Lawrence (child of Kathleen Joy Collins).
-0 @IP513@ INDI
+0 @I302@ INDI
 1 NAME Martin John /Guess/
 1 SEX M
 1 BIRT
 2 DATE 1963-11-25
 1 FAMC @F77@
 1 NOTE Maternal first cousin of Stephen Philip Lawrence (child of Zillah May Collins).
-0 @IP514@ INDI
+0 @I303@ INDI
 1 NAME Simon James /Till/
 1 SEX M
 1 BIRT
@@ -2866,7 +2876,7 @@
 2 PLAC Tunbridge Wells
 1 FAMC @F132@
 1 NOTE Maternal first cousin of Stephen Philip Lawrence (child of Kathleen Joy Collins).
-0 @IP515@ INDI
+0 @I304@ INDI
 1 NAME Joanne Michelle /Collins/
 1 SEX F
 1 BIRT
@@ -2874,7 +2884,7 @@
 2 PLAC Tonbridge, Kent
 1 FAMC @F137@
 1 NOTE Maternal first cousin of Stephen Philip Lawrence (child of Norman John Collins).
-0 @IP516@ INDI
+0 @I305@ INDI
 1 NAME Sarah Jane /Coles/
 1 SEX F
 1 BIRT
@@ -2882,7 +2892,7 @@
 2 PLAC Tonbridge
 1 FAMC @F132@
 1 NOTE Maternal first cousin of Stephen Philip Lawrence (child of Kathleen Joy Collins).
-0 @IP517@ INDI
+0 @I306@ INDI
 1 NAME Claire Helen /Stern/
 1 SEX F
 1 BIRT
@@ -2890,19 +2900,19 @@
 2 PLAC Tonbridge
 1 FAMC @F136@
 1 NOTE Maternal first cousin of Stephen Philip Lawrence (child of Marion Anne Collins).
-0 @IP518@ INDI
+0 @I307@ INDI
 1 NAME Lucy /Whitehill/
 1 SEX F
 1 BIRT
 2 DATE 1978-11-01
 1 FAMC @F139@
 1 NOTE Maternal first cousin of Stephen Philip Lawrence (child of Maureen Lynn Collins).
-0 @IP519@ INDI
+0 @I308@ INDI
 1 NAME Emma /Starks/
 1 SEX F
 1 FAMS @F133@
 1 NOTE Spouse of Richard Henry Collins (Stephen Philip Lawrence's maternal Collins aunt/uncle by marriage).
-0 @IP520@ INDI
+0 @I309@ INDI
 1 NAME Frederick Victor /Collins/
 1 SEX M
 1 BIRT
@@ -2911,7 +2921,7 @@
 1 FAMS @F131@
 1 FAMC @F69@
 1 NOTE Maternal aunt/uncle of Stephen Philip Lawrence (one of Harold Arthur & Zillah Collins's 11 children in Kent).
-0 @IP521@ INDI
+0 @I310@ INDI
 1 NAME Kathleen Joy /Collins/
 1 SEX F
 1 BIRT
@@ -2920,7 +2930,7 @@
 1 FAMS @F132@
 1 FAMC @F69@
 1 NOTE Maternal aunt/uncle of Stephen Philip Lawrence (one of Harold Arthur & Zillah Collins's 11 children in Kent).
-0 @IP522@ INDI
+0 @I311@ INDI
 1 NAME Brian /Till/
 1 SEX M
 1 BIRT
@@ -2928,7 +2938,7 @@
 2 PLAC Tonbridge, Kent
 1 FAMS @F132@
 1 NOTE Spouse of Kathleen Joy Collins (Stephen Philip Lawrence's maternal Collins aunt/uncle by marriage).
-0 @IP523@ INDI
+0 @I312@ INDI
 1 NAME Richard Henry /Collins/
 1 SEX M
 1 BIRT
@@ -2938,7 +2948,7 @@
 1 FAMS @F134@
 1 FAMC @F69@
 1 NOTE Maternal aunt/uncle of Stephen Philip Lawrence (one of Harold Arthur & Zillah Collins's 11 children in Kent).
-0 @IP524@ INDI
+0 @I313@ INDI
 1 NAME Dawn A /Dolbear/
 1 SEX F
 1 BIRT
@@ -2947,7 +2957,7 @@
 2 DATE 2015-09-20
 1 FAMS @F134@
 1 NOTE Spouse of Richard Henry Collins (Stephen Philip Lawrence's maternal Collins aunt/uncle by marriage).
-0 @IP525@ INDI
+0 @I314@ INDI
 1 NAME Robert John /Lawrence/
 1 SEX M
 1 BIRT
@@ -2957,7 +2967,7 @@
 1 FAMS @F135@
 1 FAMC @F68@
 1 NOTE Paternal uncle of Stephen Philip Lawrence (Jeremy's older brother); Farm Manager.
-0 @IP526@ INDI
+0 @I315@ INDI
 1 NAME Marion Anne /Collins/
 1 SEX F
 1 BIRT
@@ -2966,7 +2976,7 @@
 1 FAMS @F136@
 1 FAMC @F69@
 1 NOTE Maternal aunt/uncle of Stephen Philip Lawrence (one of Harold Arthur & Zillah Collins's 11 children in Kent).
-0 @IP527@ INDI
+0 @I316@ INDI
 1 NAME Maureen Lynn /Collins/
 1 SEX F
 1 BIRT
@@ -2975,12 +2985,12 @@
 1 FAMS @F139@
 1 FAMC @F69@
 1 NOTE Maternal aunt/uncle of Stephen Philip Lawrence (one of Harold Arthur & Zillah Collins's 11 children in Kent).
-0 @IP528@ INDI
+0 @I317@ INDI
 1 NAME Janet /Excell/
 1 SEX F
 1 FAMS @F131@
 1 NOTE Spouse of Frederick Victor Collins (Stephen Philip Lawrence's maternal Collins aunt/uncle by marriage).
-0 @IP529@ INDI
+0 @I318@ INDI
 1 NAME Trevor /Stern/
 1 SEX M
 1 BIRT
@@ -2988,7 +2998,7 @@
 2 PLAC Maidstone, Kent
 1 FAMS @F136@
 1 NOTE Spouse of Marion Anne Collins (Stephen Philip Lawrence's maternal Collins aunt/uncle by marriage).
-0 @IP530@ INDI
+0 @I319@ INDI
 1 NAME Norman John /Collins/
 1 SEX M
 1 BIRT
@@ -2997,7 +3007,7 @@
 1 FAMS @F137@
 1 FAMC @F69@
 1 NOTE Maternal aunt/uncle of Stephen Philip Lawrence (one of Harold Arthur & Zillah Collins's 11 children in Kent).
-0 @IP531@ INDI
+0 @I320@ INDI
 1 NAME Dennis Harold /Collins/
 1 SEX M
 1 BIRT
@@ -3006,7 +3016,7 @@
 1 FAMS @F138@
 1 FAMC @F69@
 1 NOTE Maternal aunt/uncle of Stephen Philip Lawrence (one of Harold Arthur & Zillah Collins's 11 children in Kent).
-0 @IP532@ INDI
+0 @I321@ INDI
 1 NAME June /Davies/
 1 SEX F
 1 BIRT
@@ -3017,7 +3027,7 @@
 2 PLAC Kent, Kent, England
 1 FAMS @F137@
 1 NOTE Spouse of Norman John Collins (Stephen Philip Lawrence's maternal Collins aunt/uncle by marriage).
-0 @IP533@ INDI
+0 @I322@ INDI
 1 NAME Elaine /Coombes/
 1 SEX F
 1 BIRT
@@ -3025,7 +3035,7 @@
 2 PLAC Maidstone, Kent, England
 1 FAMS @F138@
 1 NOTE Spouse of Dennis Harold Collins (Stephen Philip Lawrence's maternal Collins aunt/uncle by marriage).
-0 @IP534@ INDI
+0 @I323@ INDI
 1 NAME Anne /Cowburn/
 1 SEX F
 1 BIRT
@@ -3033,7 +3043,7 @@
 2 PLAC Amounderness, Lancashire
 1 FAMS @F135@
 1 NOTE Aunt by marriage of Stephen Philip Lawrence; wife of Robert John Lawrence.
-0 @IP535@ INDI
+0 @I324@ INDI
 1 NAME Clive /Stern/
 1 SEX M
 1 BIRT
@@ -3041,7 +3051,7 @@
 2 PLAC Maidstone, Kent
 1 FAMS @F139@
 1 NOTE Spouse of Maureen Lynn Collins (Stephen Philip Lawrence's maternal Collins aunt/uncle by marriage).
-0 @IP536@ INDI
+0 @I325@ INDI
 1 NAME Helene Ingrid /Gassmann/
 1 SEX F
 1 BIRT
@@ -3052,7 +3062,7 @@
 2 PLAC Kidlington, Oxfordshire, England
 1 FAMC @F84@
 1 NOTE German-Jewish Kindertransport evacuee (born Hamburg, 8 Jul 1927) taken in and raised as a daughter by Philip & May Lawrence at Matterdale, Barming, Kent in 1938/1939; lived the rest of her life in the UK (d. Kidlington, Oxfordshire, 2011).
-0 @IP537@ INDI
+0 @I326@ INDI
 1 NAME John Anthony /Kemp/
 1 SEX M
 1 BIRT
@@ -3061,7 +3071,7 @@
 1 OCCU Construction
 1 FAMC @F70@
 1 NOTE Great-uncle of Stephen Philip Lawrence (Jeanne Mary Kemp's older brother); served in uniform & worked in construction.
-0 @IP538@ INDI
+0 @I327@ INDI
 1 NAME Norman Philip /Lawrence/
 1 SEX M
 1 BIRT
@@ -3073,7 +3083,7 @@
 1 OCCU Master Builder
 1 FAMC @F84@
 1 NOTE Paternal great-uncle of Stephen Philip Lawrence (Roy's eldest brother); Master Builder at R. Lawrence & Sons.
-0 @IP539@ INDI
+0 @I328@ INDI
 1 NAME Royle /Kemp/
 1 SEX F
 1 BIRT
@@ -3084,7 +3094,7 @@
 2 PLAC newport, Isle of Wight, England
 1 FAMC @F70@
 1 NOTE Great-aunt of Stephen Philip Lawrence (Jeanne Mary Kemp's younger sister); born Solihull, lived on Isle of Wight.
-0 @IP540@ INDI
+0 @I329@ INDI
 1 NAME Colin Albert /Lawrence/
 1 SEX M
 1 BIRT
@@ -3097,7 +3107,7 @@
 1 FAMS @F140@
 1 FAMC @F84@
 1 NOTE Paternal great-uncle of Stephen Philip Lawrence (Roy's younger brother); Land Surveyor; married Marjorie Helen Harrison (28 May 1966).
-0 @IP541@ INDI
+0 @I330@ INDI
 1 NAME Marjorie Helen /Harrison/
 1 SEX F
 1 BIRT
@@ -3106,7 +3116,7 @@
 2 DATE 2013-08-21
 1 FAMS @F140@
 1 NOTE Wife of Colin Albert Lawrence (married 28 May 1966); paternal great-aunt by marriage of Stephen Philip Lawrence.
-0 @IP542@ INDI
+0 @I331@ INDI
 1 NAME Alfred Victor /Bayliss/
 1 SEX M
 1 BIRT
@@ -3117,7 +3127,7 @@
 2 PLAC Bodmin, Cornwall, England
 1 FAMC @F86@
 1 NOTE 2x great-uncle of Stephen Philip Lawrence (Doris Bayliss's brother), born Solihull, retired to Cornwall.
-0 @IP543@ INDI
+0 @I332@ INDI
 1 NAME Douglas Stanford /Lawrence/
 1 SEX M
 1 BIRT
@@ -3129,7 +3139,7 @@
 1 OCCU Local Government
 1 FAMC @F87@
 1 NOTE 2x great-uncle of Stephen Philip Lawrence (Philip Lawrence's older brother); Local Government officer, Maidstone & Chatham.
-0 @IP544@ INDI
+0 @I333@ INDI
 1 NAME Ronald /Lawrence/
 1 SEX M
 1 BIRT
@@ -3141,7 +3151,7 @@
 1 OCCU Master Builder
 1 FAMC @F87@
 1 NOTE 2x great-uncle of Stephen Philip Lawrence (Philip Lawrence's younger brother); Master Builder with R. Lawrence & Sons.
-0 @IP545@ INDI
+0 @I334@ INDI
 1 NAME Edna Royle /Bayliss/
 1 SEX F
 1 BIRT
@@ -3152,7 +3162,7 @@
 2 PLAC Solihull, Warwickshire, England
 1 FAMC @F86@
 1 NOTE 2x great-aunt of Stephen Philip Lawrence (Doris Bayliss's sister), born & lived in Solihull, Warwickshire.
-0 @IP546@ INDI
+0 @I335@ INDI
 1 NAME May /Lawrence/
 1 SEX F
 1 BIRT
@@ -3163,7 +3173,7 @@
 2 PLAC Maidstone, Kent, England
 1 FAMC @F87@
 1 NOTE 2x great-aunt of Stephen Philip Lawrence (Philip Lawrence's older sister; married Daniel C. Lindberg).
-0 @IP547@ INDI
+0 @I336@ INDI
 1 NAME Zena Jane /Bayliss/
 1 SEX F
 1 BIRT
@@ -3175,7 +3185,7 @@
 1 OCCU Chief Pharmacist at Solihull Hospital for 21 years
 1 FAMC @F86@
 1 NOTE 2x great-aunt of Stephen Philip Lawrence (Doris Bayliss's sister); served as Chief Pharmacist at Solihull Hospital for 21 years.
-0 @IP548@ INDI
+0 @I337@ INDI
 1 NAME Violet Annie /Bayliss/
 1 SEX F
 1 BIRT
@@ -3186,7 +3196,7 @@
 2 PLAC Lingfield, Surrey
 1 FAMC @F86@
 1 NOTE 2x great-aunt of Stephen Philip Lawrence (Doris Bayliss's sister), born Solihull, Warwickshire.
-0 @IP549@ INDI
+0 @I338@ INDI
 1 NAME Ida Mary /Bayliss/
 1 SEX F
 1 BIRT
@@ -3197,7 +3207,7 @@
 2 PLAC Mid Warwickshire, Warwickshire, England
 1 FAMC @F86@
 1 NOTE 2x great-aunt of Stephen Philip Lawrence (Doris Bayliss's sister), born Solihull, Warwickshire.
-0 @IP094@ INDI
+0 @I339@ INDI
 1 NAME Morris 'Murray' /Spitzer/
 1 SEX M
 1 BIRT
@@ -3209,28 +3219,29 @@
 1 FAMS @F44@
 1 FAMC @F152@
 1 NOTE Husband of Brett's maternal great-aunt Lillian R. Spitzer (née Schwartz; married June 26, 1941; celebrated their 50th anniversary in June 1991). Portrait (~1950) from Michelle's Ancestry family gallery.
-0 @IP153@ INDI
+0 @I340@ INDI
 1 NAME Roshelle /Belfer/
 1 SEX F
 1 BIRT
 2 DATE 1994
 2 PLAC USA
+1 OCCU Social Media Marketing Manager, The Tel Aviv Institute
 1 FAMC @F50@
-1 NOTE Older sister of Dr. Esther A. Belfer; daughter of Alexei Leib Belfer & Rozalia Getzel Belfer (née Levina). Birth year 1994 confirmed in Sofya Berezina's «Евреи Буковины. Славные имена». Portrait verified by Brett from Google Photos.
-0 @IP154@ INDI
+1 NOTE Elder daughter of Alexei Leib Belfer & Rozalia Getzel Belfer (née Levina); older sister of Dr. Esther A. Belfer (born 1994; raised in Morganville, NJ). Graduated from Fairleigh Dickinson University (Florham Campus, B.S. Biology, 2017; FDU W
+0 @I341@ INDI
 1 NAME Dr. Alla R. Joutovsky, /M.D./
 1 SEX F
 1 OCCU Anatomic & Clinical Pathologist (NY License #229396; NYU School of Medicine / Mineola, NY)
 1 FAMS @F61@
 1 NOTE Wife of Gennedy Joutovsky (Alexei Belfer's half-brother); mother of Dr. Mikhail, Leonid ('Lenny'), and Dr. Boris Joutovsky. Confirmed via CMS NPI Registry (#1730141847) & NIH/PubMed as an Anatomic & Clinical Pathologist (medical school clas
-0 @IP338@ INDI
+0 @I342@ INDI
 1 NAME Brett /Diorio/
 1 SEX M
 1 BIRT
 2 PLAC USA
 1 FAMS @F83@
 1 NOTE Husband of Brett's first cousin Stephanie Joy Diorio (née Friedman); father of Brianna, Jaxson, Dylan, and Mason Diorio. Portrait verified by Brett from Google Photos.
-0 @IP339@ INDI
+0 @I343@ INDI
 1 NAME Melinda /Friedman/
 1 SEX F
 1 BIRT
@@ -3238,7 +3249,7 @@
 2 PLAC USA
 1 FAMS @F14@
 1 NOTE Wife of Uncle Michael Scott Friedman (married September 11, 1983, per Frank Family Tree book); mother of Stephanie Joy, Jennifer Nicole, and Ashley Jill Friedman. Portrait verified by Brett from Google Photos.
-0 @IP095@ INDI
+0 @I344@ INDI
 1 NAME Rivka /Kornreich/
 1 SEX F
 1 BIRT
@@ -3247,7 +3258,7 @@
 2 DATE Deceased
 1 FAMC @F24@
 1 NOTE Sister of Leibusch ('Leo') Kornreich; listed in the Frank Family Tree book ('Esther Werner* Branch — Descendants of Lizer and Chavid').
-0 @IP096@ INDI
+0 @I345@ INDI
 1 NAME Benny /Kornreich/
 1 SEX M
 1 BIRT
@@ -3256,7 +3267,7 @@
 2 DATE Deceased
 1 FAMC @F24@
 1 NOTE Brother of Leibusch ('Leo') Kornreich; listed in the Frank Family Tree book ('Esther Werner* Branch').
-0 @IP097@ INDI
+0 @I346@ INDI
 1 NAME Lizer /Kornreich/
 1 SEX M
 1 BIRT
@@ -3265,7 +3276,7 @@
 2 DATE Deceased
 1 FAMC @F24@
 1 NOTE Brother of Leibusch ('Leo') Kornreich (named for maternal grandfather Lizer Ames, 1823–1905); listed in the Frank Family Tree book.
-0 @IP098@ INDI
+0 @I347@ INDI
 1 NAME Chavid /Kornreich/
 1 SEX F
 1 BIRT
@@ -3274,7 +3285,7 @@
 2 DATE Deceased
 1 FAMC @F24@
 1 NOTE Sister of Leibusch ('Leo') Kornreich (named for maternal grandmother Chavid Ames); listed in the Frank Family Tree book.
-0 @IP099@ INDI
+0 @I348@ INDI
 1 NAME Solomon /Kornreich/
 1 SEX M
 1 BIRT
@@ -3284,7 +3295,7 @@
 1 FAMS @F45@
 1 FAMC @F24@
 1 NOTE Brother of Leibusch ('Leo') Kornreich; married Esther; father of Eddie Kornreich & Sandra (Kornreich) Jurman (Frank Family Tree book).
-0 @IP099B@ INDI
+0 @I349@ INDI
 1 NAME Rose /Kornreich/
 1 SEX F
 1 BIRT
@@ -3294,17 +3305,20 @@
 2 PLAC USA
 1 FAMS @F42@
 1 NOTE Wife of Max Kornreich (Leo's older brother; married Dec 1927); mother of Dr. Milton Kornrich (b. 1933) and Ruth Kornreich (b. 1930) per Frank Family Tree book.
-0 @IP099C@ INDI
+0 @I350@ INDI
 1 NAME Dr. Milton /Kornrich/
 1 SEX M
 1 BIRT
 2 DATE 1933-08-14
 2 PLAC USA
-1 OCCU Doctor
+1 DEAT
+2 DATE 2020-03-17
+2 PLAC Dix Hills, NY
+1 OCCU Clinical Psychologist (Ph.D.), Author & Editor
 1 FAMS @F46@
 1 FAMC @F42@
-1 NOTE First cousin of Estelle (Kornreich) Friedman; son of Max Kornreich & Rose Brown (married Linda Kramer Dec 17, 1955; father of Dr. William Jon, Evan Kennedy & twin Dr. Jason Marc Kornrich) per Frank Family Tree book.
-0 @IP099D@ INDI
+1 NOTE Dr. Milton Kornrich (Aug 14, 1933 – Mar 17, 2020) earned his Ph.D. in Psychology from Adelphi University, lived on Long Island (Coram and Dix Hills, NY), and edited the 1965 volumes Psychological Test Modifications and Underachievement. Fat
+0 @I351@ INDI
 1 NAME Ruth /Kornreich/
 1 SEX F
 1 BIRT
@@ -3314,14 +3328,14 @@
 1 FAMS @F48@
 1 FAMC @F42@
 1 NOTE First cousin of Estelle (Kornreich) Friedman; daughter of Max Kornreich & Rose Brown; married Herbert Liebman (1951; children James, Ellen & Daniel) and Adolf Kerber (1968) per Frank Family Tree book.
-0 @IP099E@ INDI
+0 @I352@ INDI
 1 NAME Esther /Kornreich/
 1 SEX F
 1 DEAT
 2 DATE Deceased
 1 FAMS @F45@
 1 NOTE Wife of Solomon Kornreich (Leo Kornreich's brother); mother of Eddie Kornreich and Sandra (Kornreich) Jurman (Frank Family Tree book, Esther Werner* Branch).
-0 @IP099F@ INDI
+0 @I353@ INDI
 1 NAME Linda /Kornrich/
 1 SEX F
 1 BIRT
@@ -3329,7 +3343,7 @@
 2 PLAC USA
 1 FAMS @F46@
 1 NOTE Married Dr. Milton Kornrich on December 17, 1955 (div. October 19, 1972); mother of Dr. William Jon Kornrich (1962) and twins Evan Kennedy & Dr. Jason Marc Kornrich (1965) per Frank Family Tree book.
-0 @IP099G@ INDI
+0 @I354@ INDI
 1 NAME Herbert /Liebman/
 1 SEX M
 1 BIRT
@@ -3337,21 +3351,21 @@
 2 PLAC USA
 1 FAMS @F47@
 1 NOTE First husband of Ruth Kornreich (married July 8, 1951; div. 1966); father of James (1952), Ellen (1953), and Daniel Martin Liebman (1958) per Frank Family Tree book.
-0 @IP099H@ INDI
+0 @I355@ INDI
 1 NAME Adolf /Kerber/
 1 SEX M
 1 BIRT
 2 DATE 1920-03-24
 1 FAMS @F48@
 1 NOTE Second husband of Ruth Kornreich (married July 4, 1968) per Frank Family Tree book.
-0 @IP099I@ INDI
+0 @I356@ INDI
 1 NAME Eddie /Kornreich/
 1 SEX M
 1 BIRT
 2 PLAC USA
 1 FAMC @F45@
 1 NOTE First cousin of Estelle (Kornreich) Friedman; son of Solomon & Esther Kornreich (Frank Family Tree book, 4th Generation).
-0 @IP099J@ INDI
+0 @I357@ INDI
 1 NAME Sandra /Jurman/
 1 SEX F
 1 BIRT
@@ -3359,198 +3373,217 @@
 1 FAMS @F49@
 1 FAMC @F45@
 1 NOTE First cousin of Estelle (Kornreich) Friedman; daughter of Solomon & Esther Kornreich; married William Jurman (Frank Family Tree book, 4th Generation).
-0 @IP099K@ INDI
+0 @I358@ INDI
 1 NAME William /Jurman/
 1 SEX M
 1 BIRT
 2 PLAC USA
 1 FAMS @F49@
 1 NOTE Husband of Sandra (Kornreich) Jurman (Frank Family Tree book, 4th Generation).
-0 @IP601@ INDI
+0 @I359@ INDI
 1 NAME Dr. William Jon /Kornrich/
 1 SEX M
 1 BIRT
 2 DATE 1962-07-03
 2 PLAC USA
-1 OCCU Doctor
+1 OCCU Internal Medicine Physician (MD), NYU Langone Ambulatory Care – Suffolk County
 1 FAMS @F141@
 1 FAMC @F46@
-1 NOTE Second cousin of Jeffery, Michael & Rick Friedman; son of Dr. Milton Kornrich & Linda Kramer; father of Christine (1991), Nick (1992), and Michael Kornrich (1995) per Frank Family Tree book.
-0 @IP602@ INDI
+1 NOTE Son of Dr. Milton Kornrich & Linda Kramer; second cousin of Jeffery, Michael & Rick Friedman. Board-certified internal medicine physician (MD, SUNY Stony Brook School of Medicine, 1988; NPI #1144332198) serving as Director of Primary Care S
+0 @I360@ INDI
 1 NAME Evan Kennedy /Kornrich/
 1 SEX M
 1 BIRT
 2 DATE 1965-12-27
 2 PLAC USA
+1 OCCU Attorney (NY Bar #2414118); formerly Acting General Counsel, Monster Worldwide
 1 FAMS @F142@
 1 FAMC @F46@
-1 NOTE Twin brother of Dr. Jason Marc Kornrich (born Dec 27, 1965); son of Dr. Milton Kornrich & Linda Kramer; father of Joshua (1992) and Michelle Kornrich (1995) per Frank Family Tree book.
-0 @IP603@ INDI
+1 NOTE Twin brother of Dr. Jason Marc Kornrich (born Dec 27, 1965); son of Dr. Milton Kornrich & Linda Kramer. Corporate attorney (NY Bar #2414118; NYU Law Journal of International Law & Politics, 1988–89) based in Ardsley, Westchester County, NY;
+0 @I361@ INDI
 1 NAME Dr. Jason Marc /Kornrich/
 1 SEX M
 1 BIRT
 2 DATE 1965-12-27
 2 PLAC USA
-1 OCCU Doctor
+1 OCCU Clinical Psychologist (Ph.D.), Northwell Health (Zucker Hillside & WTC Health Program)
 1 FAMS @F143@
 1 FAMC @F46@
-1 NOTE Twin brother of Evan Kennedy Kornrich (born Dec 27, 1965); son of Dr. Milton Kornrich & Linda Kramer; father of Allison Kornrich (1995) per Frank Family Tree book.
-0 @IP604@ INDI
+1 NOTE Twin brother of Evan Kennedy Kornrich (born Dec 27, 1965); son of Dr. Milton Kornrich & Linda Kramer. Board-certified clinical psychologist (Ph.D., Long Island University–Brooklyn; NPI #1770668600) with Northwell Health's Zucker Hillside Ho
+0 @I362@ INDI
 1 NAME James /Liebman/
 1 SEX M
 1 BIRT
 2 DATE 1952-07-25
 2 PLAC USA
+1 OCCU Attorney at Law, Liebman and Liebman; Franklin County Special Master Commissioner
 1 FAMS @F144@
 1 FAMC @F47@
-1 NOTE Second cousin of Jeffery, Michael & Rick Friedman; eldest son of Ruth Kornreich & Herbert Liebman; married Karen on July 22, 1989 per Frank Family Tree book.
-0 @IP605@ INDI
+1 NOTE Second cousin of Jeffery, Michael & Rick Friedman; eldest son of Ruth (Kornreich) & Herbert Liebman (b. July 25, 1952). Practicing attorney in Frankfort, Kentucky (Vanderbilt B.A., 1974; Univ. of Louisville J.D., 1977) and Special Master Co
+0 @I363@ INDI
 1 NAME Karen /Liebman/
 1 SEX F
 1 BIRT
 2 DATE 1953-05-12
 2 PLAC USA
+1 OCCU Volunteer Board Member, The Capital Ovarian Cancer Organization (C.O.C.O.)
 1 FAMS @F144@
-1 NOTE Wife of James Liebman (married July 22, 1989) per Frank Family Tree book.
-0 @IP606@ INDI
+1 NOTE Wife of Frankfort, KY attorney James Liebman (married July 22, 1989); active civic volunteer in Frankfort serving on the board of The Capital Ovarian Cancer Organization Inc. (C.O.C.O.).
+0 @I364@ INDI
 1 NAME Ellen /Koch/
 1 SEX F
 1 BIRT
 2 DATE 1953-11-22
 2 PLAC USA
+1 DEAT
+2 DATE 2005-12-26
+2 PLAC Chicago, IL
+1 OCCU Law Professor (Univ. of Arkansas; UChicago Law Bigelow Fellow) & Civic Leader
 1 FAMS @F145@
 1 FAMC @F47@
-1 NOTE Daughter of Ruth Kornreich & Herbert Liebman; married Steve Koch on May 17, 1985; mother of Jacob (1987), Rebecca Rose (1989), and Leah Davida Liebman Koch (1992) per Frank Family Tree book.
-0 @IP607@ INDI
+1 NOTE Ellen Myra Liebman (Nov 22, 1953 – Dec 26, 2005), daughter of Ruth (Kornreich) & Herbert Liebman; Colorado College B.A. (1975), Univ. of Kentucky J.D. (1979), Yale LL.M. Former Assistant Attorney General of Kentucky, law professor at the Un
+0 @I365@ INDI
 1 NAME Steve /Koch/
 1 SEX M
 1 BIRT
 2 DATE 1956-02-09
 2 PLAC USA
+1 OCCU Managing Partner, Bowline Group LLP; Former Deputy Mayor of Chicago (2012–2017)
 1 FAMS @F145@
-1 NOTE Husband of Ellen Liebman (married May 17, 1985); father of Jacob, Rebecca Rose, and Leah Davida Liebman Koch per Frank Family Tree book.
-0 @IP608@ INDI
+1 NOTE Husband of the late Ellen Liebman Koch (m. May 17, 1985) and father of Jacob, Rebecca Rose ('Bea'), and Leah Davida Liebman Koch. Graduate of Hampshire College and University of Chicago (J.D. cum laude & M.B.A., 1982). Former Vice Chairman 
+0 @I366@ INDI
 1 NAME Daniel Martin /Liebman/
 1 SEX M
 1 BIRT
 2 DATE 1958-12-26
 2 PLAC USA
+1 OCCU Owner, Staxx BBQ; Former Editor-in-Chief, The Blood-Horse & The State Journal
 1 FAMS @F146@
 1 FAMC @F47@
-1 NOTE Son of Ruth Kornreich & Herbert Liebman; married Elizabeth Stewart Tomlinson on August 7, 1982; father of Jennie, Joseph, David, and John Benjamin Liebman per Frank Family Tree book.
-0 @IP609@ INDI
+1 NOTE Son of Ruth (Kornreich) & Herbert Liebman (b. Dec 26, 1958). University of Kentucky journalism graduate (B.A., 1985; Outstanding Alumni Award, 2009); former Editor of Frankfort's State Journal and VP/Editor-in-Chief of The Blood-Horse. Owne
+0 @I367@ INDI
 1 NAME Elizabeth Stewart Tomlinson /Liebman/
 1 SEX F
 1 BIRT
 2 DATE 1959-03-12
 2 PLAC USA
+1 OCCU Instructional Coach / RTI Interventionist, Elkhorn Elementary (Franklin County Schools)
 1 FAMS @F146@
-1 NOTE Wife of Daniel Martin Liebman (married August 7, 1982); mother of Jennie Elizabeth, Joseph Edward, David Tomlinson, and John Benjamin Liebman per Frank Family Tree book.
-0 @IP610@ INDI
+1 NOTE Wife of Daniel Martin Liebman (married Aug 7, 1982) and mother of Jennie Elizabeth, Joseph Edward, David Tomlinson, and John Benjamin Liebman. Longtime educator in Frankfort, KY serving as Instructional Coach and RTI Interventionist at Elkh
+0 @I368@ INDI
 1 NAME Christine /Kornrich/
 1 SEX F
 1 BIRT
 2 DATE 1991
 2 PLAC USA
 1 FAMC @F141@
-1 NOTE Third cousin of Brett & Michelle Friedman; daughter of Dr. William Jon Kornrich (Frank Family Tree book, 6th Generation).
-0 @IP611@ INDI
+1 NOTE Third cousin of Brett & Michelle Friedman; daughter of Dr. William Jon Kornrich, MD & Daphne Baldwin Kornrich; older sister of Nicholas ('Nick') and Michael Kornrich. Recorded as 'Christine' in the Frank Family Tree book; public school/spor
+0 @I369@ INDI
 1 NAME Nick /Kornrich/
 1 SEX M
 1 BIRT
 2 DATE 1992
 2 PLAC USA
 1 FAMC @F141@
-1 NOTE Third cousin of Brett & Michelle Friedman; son of Dr. William Jon Kornrich (Frank Family Tree book, 6th Generation).
-0 @IP612@ INDI
+1 NOTE Third cousin of Brett & Michelle Friedman; son of Dr. William Jon Kornrich, MD & Daphne Baldwin Kornrich; brother of Christina and Michael Kornrich (Miller Place, NY; Frank Family Tree book, 6th Generation).
+0 @I370@ INDI
 1 NAME Michael /Kornrich/
 1 SEX M
 1 BIRT
 2 DATE 1995
 2 PLAC USA
+1 OCCU Actor / Performer
 1 FAMC @F141@
-1 NOTE Third cousin of Brett & Michelle Friedman (born 1995, same year as Brett!); son of Dr. William Jon Kornrich (Frank Family Tree book, 6th Generation).
-0 @IP613@ INDI
+1 NOTE Third cousin of Brett & Michelle Friedman; son of Dr. William Jon Kornrich, MD & Daphne Baldwin Kornrich; younger brother of Christina and Nicholas Kornrich. Listed as a nonunion actor/performer from Miller Place, NY on Backstage.
+0 @I371@ INDI
 1 NAME Joshua /Kornrich/
 1 SEX M
 1 BIRT
 2 DATE 1992
 2 PLAC USA
+1 OCCU Executive Producer, Havas New York
 1 FAMC @F142@
-1 NOTE Third cousin of Brett & Michelle Friedman; son of Evan Kennedy Kornrich (Frank Family Tree book, 6th Generation).
-0 @IP614@ INDI
+1 NOTE Third cousin of Brett & Michelle Friedman; son of Evan Kennedy Kornrich & Lori Kornrich; brother of Michelle Joy Kornrich (raised in Ardsley, NY; Ardsley HS Class of 2010). Executive Producer at Havas New York (previously Senior Producer at
+0 @I372@ INDI
 1 NAME Michelle /Kornrich/
 1 SEX F
 1 BIRT
 2 DATE 1995
 2 PLAC USA
+1 OCCU 1st Grade Elementary Teacher, Nassau Elementary (Spackenkill UFSD)
 1 FAMC @F142@
-1 NOTE Third cousin of Brett & Michelle Friedman (born 1995); daughter of Evan Kennedy Kornrich (Frank Family Tree book, 6th Generation).
-0 @IP615@ INDI
+1 NOTE Third cousin of Brett & Michelle Friedman; daughter of Evan Kennedy Kornrich & Lori Kornrich; sister of Joshua Kornrich (raised in Ardsley, NY). Graduated from the University of Delaware in Education (Class of 2017, Dean's List). Serves as 
+0 @I373@ INDI
 1 NAME Allison /Kornrich/
 1 SEX F
 1 BIRT
 2 DATE 1995
 2 PLAC USA
 1 FAMC @F143@
-1 NOTE Third cousin of Brett & Michelle Friedman (born 1995); daughter of Dr. Jason Marc Kornrich (Frank Family Tree book, 6th Generation).
-0 @IP616@ INDI
+1 NOTE Third cousin of Brett & Michelle Friedman; daughter of Dr. Jason Marc Kornrich, Ph.D. & Denise Kornrich (Great Neck, NY). Graduated as Valedictorian of William A. Shine Great Neck South High School (Class of 2014) and was named a National M
+0 @I374@ INDI
 1 NAME Jacob Liebman /Koch/
 1 SEX M
 1 BIRT
 2 DATE 1987-08-17
 2 PLAC USA
+1 OCCU Urban Planner (Sustainability Team), Bloomberg Associates; Critic, Yale School of Architecture
 1 FAMC @F145@
-1 NOTE Third cousin of Brett & Michelle Friedman; son of Ellen Liebman & Steve Koch (Frank Family Tree book, 6th Generation).
-0 @IP617@ INDI
+1 NOTE Third cousin of Brett & Michelle Friedman; eldest child of Steve Koch & the late Ellen Liebman Koch (b. Aug 17, 1987). Yale University B.A. (Political Science, 2010) and Harvard Graduate School of Design Master in Urban Planning (2015). Sus
+0 @I375@ INDI
 1 NAME Rebecca Rose Liebman /Koch/
 1 SEX F
 1 BIRT
 2 DATE 1989-11-23
 2 PLAC USA
+1 OCCU Co-Founder & Co-Owner, The Ripped Bodice; Author (Mad and Bad)
 1 FAMC @F145@
-1 NOTE Third cousin of Brett & Michelle Friedman; daughter of Ellen Liebman & Steve Koch (Frank Family Tree book, 6th Generation).
-0 @IP618@ INDI
+1 NOTE Third cousin of Brett & Michelle Friedman; daughter of Steve Koch & the late Ellen Liebman Koch (b. Nov 23, 1989; known professionally as Bea Koch). Yale B.A. with distinction (Renaissance Studies, 2012) and NYU Steinhardt M.A. (Costume His
+0 @I376@ INDI
 1 NAME Leah Davida Liebman /Koch/
 1 SEX F
 1 BIRT
 2 DATE 1992-06-26
 2 PLAC USA
+1 OCCU Co-Founder & Co-Owner, The Ripped Bodice; TV Development Partner (Sony Pictures TV)
 1 FAMC @F145@
-1 NOTE Third cousin of Brett & Michelle Friedman; daughter of Ellen Liebman & Steve Koch (Frank Family Tree book, 6th Generation).
-0 @IP619@ INDI
+1 NOTE Third cousin of Brett & Michelle Friedman; daughter of Steve Koch & the late Ellen Liebman Koch (b. Jun 26, 1992). USC B.A. cum laude (Visual & Performing Arts Studies). Co-founded and co-owns The Ripped Bodice (Los Angeles & Brooklyn, NY) 
+0 @I377@ INDI
 1 NAME Jennie Elizabeth /Liebman/
 1 SEX F
 1 BIRT
 2 DATE 1986-06-11
 2 PLAC USA
+1 OCCU Customer Service Associate, Fidelity Brokerage Services LLC (FINRA CRD #5640403)
 1 FAMC @F146@
-1 NOTE Third cousin of Brett & Michelle Friedman; daughter of Daniel Martin & Elizabeth Stewart Tomlinson Liebman (Frank Family Tree book, 6th Generation).
-0 @IP620@ INDI
+1 NOTE Third cousin of Brett & Michelle Friedman; eldest child of Daniel Martin & Elizabeth Stewart Tomlinson Liebman (b. Jun 11, 1986; married name Heiert). FINRA-registered representative at Fidelity Brokerage Services LLC (Covington, KY, since 
+0 @I378@ INDI
 1 NAME Joseph Edward /Liebman/
 1 SEX M
 1 BIRT
 2 DATE 1988-02-09
 2 PLAC USA
+1 OCCU Restaurant Manager / Operator, Staxx BBQ
 1 FAMC @F146@
-1 NOTE Third cousin of Brett & Michelle Friedman; son of Daniel Martin & Elizabeth Stewart Tomlinson Liebman (spelled 'Jospeh' in Frank Family Tree book, 6th Generation).
-0 @IP621@ INDI
+1 NOTE Third cousin of Brett & Michelle Friedman; son of Daniel Martin & Elizabeth Stewart Tomlinson Liebman (b. Feb 9, 1988). Married Adrienne Liebman; documented alongside father Dan Liebman managing Staxx BBQ in Frankfort, KY (Thoroughbred Dail
+0 @I379@ INDI
 1 NAME David Tomlinson /Liebman/
 1 SEX M
 1 BIRT
 2 DATE 1990-04-05
 2 PLAC USA
 1 FAMC @F146@
-1 NOTE Third cousin of Brett & Michelle Friedman; son of Daniel Martin & Elizabeth Stewart Tomlinson Liebman (Frank Family Tree book, 6th Generation).
-0 @IP622@ INDI
+1 NOTE Third cousin of Brett & Michelle Friedman; son of Daniel Martin & Elizabeth Stewart Tomlinson Liebman (b. Apr 5, 1990). Western Hills High School (Frankfort, KY); married Samantha ('Sammie') Rowe; resides in Ludlow, KY (confirmed via matern
+0 @I380@ INDI
 1 NAME John Benjamin /Liebman/
 1 SEX M
 1 BIRT
 2 DATE 1993-04-08
 2 PLAC USA
+1 OCCU National Account Manager, Constellation Brands
 1 FAMC @F146@
-1 NOTE Third cousin of Brett & Michelle Friedman; son of Daniel Martin & Elizabeth Stewart Tomlinson Liebman (Frank Family Tree book, 6th Generation).
-0 @IP630@ INDI
+1 NOTE Third cousin of Brett & Michelle Friedman; youngest son of Daniel Martin & Elizabeth Stewart Tomlinson Liebman (b. Apr 8, 1993; known as Ben Liebman). Western Hills High School Class of 2011 (Frankfort, KY). Works as a National Account Mana
+0 @I381@ INDI
 1 NAME Leo M. /Werner/
 1 SEX M
 1 BIRT
@@ -3561,7 +3594,7 @@
 2 PLAC New York, USA
 1 FAMC @F25@
 1 NOTE Youngest brother of Frieda (Werner) Kornreich; son of Solomon Werner & Regina Ames (Michelle's Ancestry GEDCOM F2).
-0 @IP631@ INDI
+0 @I382@ INDI
 1 NAME Claire /Werner/
 1 SEX F
 1 BIRT
@@ -3571,7 +3604,7 @@
 2 DATE Deceased
 1 FAMS @F40@
 1 NOTE Wife of David Werner (Frieda Werner's brother); mother of Steven (1944) and Lucy Werner (1947) per Michelle's GEDCOM F40.
-0 @IP632@ INDI
+0 @I383@ INDI
 1 NAME Steven /Werner/
 1 SEX M
 1 BIRT
@@ -3579,7 +3612,7 @@
 2 PLAC USA
 1 FAMC @F40@
 1 NOTE First cousin of Estelle (Kornreich) Friedman; son of David & Claire Werner (Michelle's GEDCOM F40).
-0 @IP633@ INDI
+0 @I384@ INDI
 1 NAME Lucy /Werner/
 1 SEX F
 1 BIRT
@@ -3587,7 +3620,7 @@
 2 PLAC USA
 1 FAMC @F40@
 1 NOTE First cousin of Estelle (Kornreich) Friedman; daughter of David & Claire Werner (Michelle's GEDCOM F40).
-0 @IP634@ INDI
+0 @I385@ INDI
 1 NAME Rose /Werner/
 1 SEX F
 1 BIRT
@@ -3597,7 +3630,7 @@
 2 PLAC USA
 1 FAMS @F41@
 1 NOTE Wife of Joseph Werner (Frieda Werner's brother); mother of Jerry Werner (b. Sep 5, 1936) per Michelle's GEDCOM F34.
-0 @IP635@ INDI
+0 @I386@ INDI
 1 NAME Jerry /Werner/
 1 SEX M
 1 BIRT
@@ -3605,7 +3638,7 @@
 2 PLAC USA
 1 FAMC @F41@
 1 NOTE First cousin of Estelle (Kornreich) Friedman; son of Joseph Werner & Rose Moscowitz (Michelle's GEDCOM F34).
-0 @IP636@ INDI
+0 @I387@ INDI
 1 NAME Rose /Ames/
 1 SEX F
 1 BIRT
@@ -3614,7 +3647,7 @@
 2 DATE Deceased
 1 FAMC @F35@
 1 NOTE Sister of Regina (Ames) Werner; daughter of David & Esther Ames (Michelle's GEDCOM F27).
-0 @IP637@ INDI
+0 @I388@ INDI
 1 NAME Channa /Ames/
 1 SEX F
 1 BIRT
@@ -3623,7 +3656,7 @@
 2 DATE Deceased
 1 FAMC @F35@
 1 NOTE Sister of Regina (Ames) Werner; daughter of David & Esther Ames (Michelle's GEDCOM F27).
-0 @IP640@ INDI
+0 @I389@ INDI
 1 NAME Lillia /Bloom/
 1 SEX F
 1 BIRT
@@ -3634,7 +3667,7 @@
 2 PLAC USA
 1 FAMC @F26@
 1 NOTE Older sister of Meyer Bloom; daughter of Louis Bloom & Anna Broder (Michelle's GEDCOM F54).
-0 @IP641@ INDI
+0 @I390@ INDI
 1 NAME Morris /Bloom/
 1 SEX M
 1 BIRT
@@ -3644,7 +3677,7 @@
 2 DATE Deceased
 1 FAMC @F26@
 1 NOTE Brother of Meyer Bloom; son of Louis Bloom & Anna Broder (Michelle's GEDCOM F54).
-0 @IP642@ INDI
+0 @I391@ INDI
 1 NAME Esther /Bloom/
 1 SEX F
 1 BIRT
@@ -3655,7 +3688,7 @@
 2 PLAC USA
 1 FAMC @F26@
 1 NOTE Younger sister of Meyer Bloom; daughter of Louis Bloom & Anna Broder (Michelle's GEDCOM F54).
-0 @IP643@ INDI
+0 @I392@ INDI
 1 NAME Tess /Molin/
 1 SEX F
 1 BIRT
@@ -3666,7 +3699,7 @@
 1 FAMS @F147@
 1 FAMC @F28@
 1 NOTE Sister of Gussie (Schechter) Bloom; daughter of Isaac & Anna Schechter; married Albert Molin; mother of Susan (1937–2016) & Morton Molin (Michelle's GEDCOM F1, F59).
-0 @IP644@ INDI
+0 @I393@ INDI
 1 NAME Albert /Molin/
 1 SEX M
 1 BIRT
@@ -3675,7 +3708,7 @@
 2 DATE Deceased
 1 FAMS @F147@
 1 NOTE Husband of Tess (Schechter) Molin; father of Susan & Morton Molin (Michelle's GEDCOM F1).
-0 @IP645@ INDI
+0 @I394@ INDI
 1 NAME Susan /Molin/
 1 SEX F
 1 BIRT
@@ -3688,7 +3721,7 @@
 1 FAMS @F149@
 1 FAMC @F147@
 1 NOTE First cousin of David & Sid Bloom; daughter of Albert & Tess (Schechter) Molin; married Donald Severson and David Devine (Michelle's GEDCOM F1, F14, F49).
-0 @IP646@ INDI
+0 @I395@ INDI
 1 NAME Donald /Severson/
 1 SEX M
 1 BIRT
@@ -3698,14 +3731,14 @@
 2 PLAC USA
 1 FAMS @F148@
 1 NOTE Husband of Susan Molin (Michelle's GEDCOM F14).
-0 @IP647@ INDI
+0 @I396@ INDI
 1 NAME David /Devine/
 1 SEX M
 1 BIRT
 2 PLAC USA
 1 FAMS @F149@
 1 NOTE Husband of Susan Molin (Michelle's GEDCOM F49).
-0 @IP648@ INDI
+0 @I397@ INDI
 1 NAME Morton /Molin/
 1 SEX M
 1 BIRT
@@ -3713,7 +3746,7 @@
 2 PLAC New York, USA
 1 FAMC @F147@
 1 NOTE First cousin of David & Sid Bloom; son of Albert & Tess (Schechter) Molin (Michelle's GEDCOM F1).
-0 @IP649@ INDI
+0 @I398@ INDI
 1 NAME Grace /Schechter/
 1 SEX F
 1 BIRT
@@ -3723,21 +3756,21 @@
 2 DATE Deceased
 1 FAMC @F28@
 1 NOTE Sister of Gussie (Schechter) Bloom; daughter of Isaac & Anna Schechter (Michelle's GEDCOM F60).
-0 @IP650@ INDI
+0 @I399@ INDI
 1 NAME Alfred /Jefferson/
 1 SEX M
 1 BIRT
 2 PLAC USA
 1 FAMS @F150@
 1 NOTE Father of Matthew A. Jefferson; paternal grandfather of Jordan & Noah Bloom-Jefferson (Michelle's GEDCOM F9).
-0 @IP651@ INDI
+0 @I400@ INDI
 1 NAME Patricia Ann /Jefferson/
 1 SEX F
 1 BIRT
 2 PLAC USA
 1 FAMS @F150@
 1 NOTE Mother of Matthew A. Jefferson; paternal grandmother of Jordan & Noah Bloom-Jefferson (Michelle's GEDCOM F9).
-0 @IP660@ INDI
+0 @I401@ INDI
 1 NAME William Bernard /Grover/
 1 SEX M
 1 BIRT
@@ -3749,7 +3782,7 @@
 1 FAMS @F151@
 1 FAMC @F36@
 1 NOTE Older brother of Irving Grover (1885–1950); son of Abraham B. Grover & Rachel Wilson; married Anna (Michelle's GEDCOM F3, F57).
-0 @IP661@ INDI
+0 @I402@ INDI
 1 NAME Anna /Grover/
 1 SEX F
 1 BIRT
@@ -3758,7 +3791,7 @@
 2 DATE Deceased
 1 FAMS @F151@
 1 NOTE Wife of William Bernard Grover (Irving Grover's older brother) per Michelle's GEDCOM F57.
-0 @IP662@ INDI
+0 @I403@ INDI
 1 NAME Harriet /Grover/
 1 SEX F
 1 BIRT
@@ -3768,14 +3801,14 @@
 2 DATE Deceased
 1 FAMC @F34@
 1 NOTE Sister of Arthur 'Buddy' Grover, Ruth Marion Grover (1909) & Leonard Grover (1919) — completing all 4 children of Irving & Minnie (Cohen) Grover corroborated by Minnie's 1950 Census Sample Line 38!
-0 @IP663@ INDI
+0 @I404@ INDI
 1 NAME Alice /Schwartz/
 1 SEX F
 1 BIRT
 2 PLAC USA
 1 FAMS @F43@
 1 NOTE Wife of WWII veteran Milton Schwartz (Ruth Schwartz Grover's brother) per Michelle's GEDCOM F35.
-0 @IP664@ INDI
+0 @I405@ INDI
 1 NAME Bernard /Schwartz/
 1 SEX M
 1 BIRT
@@ -3783,7 +3816,7 @@
 2 PLAC New York, USA
 1 FAMC @F27@
 1 NOTE Youngest brother of Ruth (Schwartz) Grover, Lillian (Schwartz) Spitzer & Milton Schwartz; son of Henry Schwartz & Jeanette Glaser (Michelle's GEDCOM F47).
-0 @IP665@ INDI
+0 @I406@ INDI
 1 NAME Jay Barry /Spitzer/
 1 SEX M
 1 BIRT
@@ -3794,7 +3827,7 @@
 2 PLAC USA
 1 FAMC @F44@
 1 NOTE First cousin of Carole (Grover) Bloom & Joan (Grover) Jones; son of Morris 'Murray' Spitzer & Lillian R. Schwartz (Michelle's GEDCOM F18).
-0 @IP666@ INDI
+0 @I407@ INDI
 1 NAME Carol A. /Spitzer/
 1 SEX F
 1 BIRT
@@ -3802,7 +3835,7 @@
 2 PLAC New York, USA
 1 FAMC @F44@
 1 NOTE First cousin of Carole (Grover) Bloom & Joan (Grover) Jones; daughter of Morris 'Murray' Spitzer & Lillian R. Schwartz (Michelle's GEDCOM F18).
-0 @IP667@ INDI
+0 @I408@ INDI
 1 NAME Joe /Spitzer/
 1 SEX M
 1 BIRT
@@ -3813,7 +3846,7 @@
 2 PLAC New York, USA
 1 FAMS @F152@
 1 NOTE Father of Morris 'Murray' Spitzer and 5 siblings (Sophie, Ethel, Max, Sady Posner, Eva Weintraub); husband of Rose Lerner (Michelle's GEDCOM F38).
-0 @IP668@ INDI
+0 @I409@ INDI
 1 NAME Rose /Spitzer/
 1 SEX F
 1 BIRT
@@ -3824,7 +3857,7 @@
 2 PLAC New York, USA
 1 FAMS @F152@
 1 NOTE Mother of Morris 'Murray' Spitzer and 5 siblings; wife of Joe Spitzer (Michelle's GEDCOM F38).
-0 @IP669@ INDI
+0 @I410@ INDI
 1 NAME Sophie /Spitzer/
 1 SEX F
 1 BIRT
@@ -3835,7 +3868,7 @@
 2 PLAC USA
 1 FAMC @F152@
 1 NOTE Eldest sister of Murray Spitzer (lived nearly 100 years, 1908–2008!); daughter of Joe Spitzer & Rose Lerner (Michelle's GEDCOM F38).
-0 @IP670@ INDI
+0 @I411@ INDI
 1 NAME Ethel /Spitzer/
 1 SEX F
 1 BIRT
@@ -3846,7 +3879,7 @@
 2 PLAC USA
 1 FAMC @F152@
 1 NOTE Sister of Murray Spitzer; daughter of Joe Spitzer & Rose Lerner (Michelle's GEDCOM F38).
-0 @IP671@ INDI
+0 @I412@ INDI
 1 NAME Max /Spitzer/
 1 SEX M
 1 BIRT
@@ -3857,7 +3890,7 @@
 2 PLAC USA
 1 FAMC @F152@
 1 NOTE Brother of Murray Spitzer; son of Joe Spitzer & Rose Lerner (Michelle's GEDCOM F38).
-0 @IP672@ INDI
+0 @I413@ INDI
 1 NAME Sady /Posner/
 1 SEX F
 1 BIRT
@@ -3868,7 +3901,7 @@
 2 PLAC USA
 1 FAMC @F152@
 1 NOTE Sister of Murray Spitzer; daughter of Joe Spitzer & Rose Lerner (Michelle's GEDCOM F38).
-0 @IP673@ INDI
+0 @I414@ INDI
 1 NAME Eva /Weintraub/
 1 SEX F
 1 BIRT
@@ -3879,7 +3912,7 @@
 2 PLAC USA
 1 FAMC @F152@
 1 NOTE Youngest sister of Murray Spitzer; daughter of Joe Spitzer & Rose Lerner (Michelle's GEDCOM F38).
-0 @IP674@ INDI
+0 @I415@ INDI
 1 NAME Hyman /Schwartz/
 1 SEX M
 1 BIRT
@@ -3889,7 +3922,7 @@
 2 DATE Deceased
 1 FAMC @F38@
 1 NOTE Brother of Henry Schwartz; son of Benjamin ('Bennie') & Jennie Schwartz (Michelle's GEDCOM F8/F12).
-0 @IP675@ INDI
+0 @I416@ INDI
 1 NAME David /Schwartz/
 1 SEX M
 1 BIRT
@@ -3899,7 +3932,7 @@
 2 DATE Deceased
 1 FAMC @F38@
 1 NOTE Brother of Henry Schwartz; son of Benjamin ('Bennie') & Jennie Schwartz (Michelle's GEDCOM F8/F12).
-0 @IP676@ INDI
+0 @I417@ INDI
 1 NAME Morris /Schwartz/
 1 SEX M
 1 BIRT
@@ -3909,7 +3942,7 @@
 2 DATE Deceased
 1 FAMC @F38@
 1 NOTE Brother of Henry Schwartz; son of Benjamin ('Bennie') & Jennie Schwartz (Michelle's GEDCOM F8/F12).
-0 @IP677@ INDI
+0 @I418@ INDI
 1 NAME Eva /Schwartz/
 1 SEX F
 1 BIRT
@@ -3919,7 +3952,7 @@
 2 DATE Deceased
 1 FAMC @F38@
 1 NOTE Sister of Henry Schwartz; daughter of Benjamin ('Bennie') & Jennie Schwartz (Michelle's GEDCOM F8/F12).
-0 @IP678@ INDI
+0 @I419@ INDI
 1 NAME Pauline /Glaser/
 1 SEX F
 1 BIRT
@@ -3929,7 +3962,7 @@
 2 DATE Deceased
 1 FAMC @F31@
 1 NOTE Older sister of Jeanette (Glaser) Schwartz; daughter of Louis Glaser & Fannie Epstein (Michelle's GEDCOM F25/F66).
-0 @IP679@ INDI
+0 @I420@ INDI
 1 NAME Mollie /Glaser/
 1 SEX F
 1 BIRT
@@ -3940,7 +3973,7 @@
 2 PLAC USA
 1 FAMC @F31@
 1 NOTE Younger sister of Jeanette (Glaser) Schwartz; daughter of Louis Glaser & Fannie Epstein (Michelle's GEDCOM F25/F26).
-0 @IP680@ INDI
+0 @I421@ INDI
 1 NAME Rubin /Epstein/
 1 SEX M
 1 BIRT
@@ -3951,7 +3984,7 @@
 2 PLAC New York, USA
 1 FAMC @F39@
 1 NOTE Brother of Fannie (Epstein) Glaser; son of Wolfe & Goldie Epstein (Michelle's GEDCOM F44).
-0 @IP681@ INDI
+0 @I422@ INDI
 1 NAME Lester /Weisman/
 1 SEX M
 1 BIRT
@@ -3962,730 +3995,730 @@
 1 FAMS @F153@
 1 NOTE Second husband of Ruth Resnick Friedman (widow of Morty Friedman) per Michelle's GEDCOM F43.
 0 @F1@ FAM
-1 WIFE @IP055@
-1 CHIL @IP065@
+1 WIFE @I69@
+1 CHIL @I77@
 0 @F2@ FAM
-1 WIFE @IP058@
-1 CHIL @IP064@
+1 WIFE @I71@
+1 CHIL @I76@
 0 @F3@ FAM
-1 WIFE @IP061@
-1 CHIL @IP063@
+1 WIFE @I73@
+1 CHIL @I75@
 0 @F4@ FAM
-1 WIFE @IP080@
-1 CHIL @IP078@
+1 WIFE @I51@
+1 CHIL @I45@
 0 @F5@ FAM
-1 WIFE @IP124@
-1 CHIL @IP125@
-1 CHIL @IP126@
-1 CHIL @IP127@
+1 WIFE @I100@
+1 CHIL @I101@
+1 CHIL @I102@
+1 CHIL @I103@
 0 @F6@ FAM
-1 WIFE @IP127@
-1 CHIL @IP128@
-1 CHIL @IP129@
+1 WIFE @I103@
+1 CHIL @I104@
+1 CHIL @I105@
 0 @F7@ FAM
-1 WIFE @IP149@
-1 CHIL @IP150@
-1 CHIL @IP151@
+1 WIFE @I124@
+1 CHIL @I125@
+1 CHIL @I126@
 0 @F8@ FAM
-1 WIFE @IP304@
-1 CHIL @IP305@
+1 WIFE @I166@
+1 CHIL @I167@
 0 @F9@ FAM
-1 WIFE @IP315@
-1 CHIL @IP316@
+1 WIFE @I174@
+1 CHIL @I175@
 0 @F10@ FAM
-1 WIFE @IP317@
-1 CHIL @IP318@
+1 WIFE @I176@
+1 CHIL @I177@
 0 @F11@ FAM
-1 WIFE @IP423@
-1 CHIL @IP406@
+1 WIFE @I212@
+1 CHIL @I195@
 0 @F12@ FAM
-1 HUSB @IP001@
-1 WIFE @IP101@
-1 CHIL @IP000@
+1 HUSB @I2@
+1 WIFE @I79@
+1 CHIL @I1@
 0 @F13@ FAM
-1 HUSB @IP003@
-1 WIFE @IP004@
-1 CHIL @IP001@
-1 CHIL @IP002@
+1 HUSB @I4@
+1 WIFE @I5@
+1 CHIL @I2@
+1 CHIL @I3@
 0 @F14@ FAM
-1 HUSB @IP005@
-1 WIFE @IP339@
-1 CHIL @IP310@
-1 CHIL @IP315@
-1 CHIL @IP317@
+1 HUSB @I6@
+1 WIFE @I343@
+1 CHIL @I169@
+1 CHIL @I174@
+1 CHIL @I176@
 0 @F15@ FAM
-1 HUSB @IP010@
-1 WIFE @IP011@
-1 CHIL @IP003@
-1 CHIL @IP005@
-1 CHIL @IP006@
+1 HUSB @I9@
+1 WIFE @I12@
+1 CHIL @I4@
+1 CHIL @I6@
+1 CHIL @I7@
 0 @F16@ FAM
-1 HUSB @IP012@
-1 WIFE @IP013@
-1 CHIL @IP004@
-1 CHIL @IP007@
+1 HUSB @I14@
+1 WIFE @I16@
+1 CHIL @I5@
+1 CHIL @I8@
 0 @F17@ FAM
-1 HUSB @IP014@
-1 WIFE @IP019@
-1 CHIL @IP301@
-1 CHIL @IP302@
+1 HUSB @I10@
+1 WIFE @I11@
+1 CHIL @I163@
+1 CHIL @I164@
 0 @F18@ FAM
-1 HUSB @IP016@
-1 WIFE @IP323@
+1 HUSB @I15@
+1 WIFE @I181@
 0 @F19@ FAM
-1 HUSB @IP018@
-1 WIFE @IP017@
-1 CHIL @IP330@
-1 CHIL @IP335@
+1 HUSB @I18@
+1 WIFE @I17@
+1 CHIL @I182@
+1 CHIL @I187@
 0 @F20@ FAM
-1 HUSB @IP020@
-1 WIFE @IP021@
-1 CHIL @IP011@
-1 CHIL @IP015@
+1 HUSB @I21@
+1 WIFE @I22@
+1 CHIL @I12@
+1 CHIL @I13@
 0 @F21@ FAM
-1 HUSB @IP022@
-1 WIFE @IP023@
-1 CHIL @IP012@
-1 CHIL @IP016@
+1 HUSB @I23@
+1 WIFE @I24@
+1 CHIL @I14@
+1 CHIL @I15@
 0 @F22@ FAM
-1 HUSB @IP024@
-1 WIFE @IP025@
-1 CHIL @IP013@
-1 CHIL @IP017@
+1 HUSB @I25@
+1 WIFE @I26@
+1 CHIL @I16@
+1 CHIL @I17@
 0 @F23@ FAM
-1 HUSB @IP028@
-1 WIFE @IP029@
-1 CHIL @IP010@
-1 CHIL @IP014@
+1 HUSB @I19@
+1 WIFE @I20@
+1 CHIL @I9@
+1 CHIL @I10@
 0 @F24@ FAM
-1 HUSB @IP030@
-1 WIFE @IP031@
-1 CHIL @IP020@
-1 CHIL @IP087@
-1 CHIL @IP095@
-1 CHIL @IP096@
-1 CHIL @IP097@
-1 CHIL @IP098@
-1 CHIL @IP099@
+1 HUSB @I27@
+1 WIFE @I28@
+1 CHIL @I21@
+1 CHIL @I61@
+1 CHIL @I344@
+1 CHIL @I345@
+1 CHIL @I346@
+1 CHIL @I347@
+1 CHIL @I348@
 0 @F25@ FAM
-1 HUSB @IP032@
-1 WIFE @IP033@
-1 CHIL @IP021@
-1 CHIL @IP085@
-1 CHIL @IP086@
-1 CHIL @IP630@
+1 HUSB @I29@
+1 WIFE @I30@
+1 CHIL @I22@
+1 CHIL @I59@
+1 CHIL @I60@
+1 CHIL @I381@
 0 @F26@ FAM
-1 HUSB @IP034@
-1 WIFE @IP035@
-1 CHIL @IP022@
-1 CHIL @IP089@
-1 CHIL @IP640@
-1 CHIL @IP641@
-1 CHIL @IP642@
+1 HUSB @I31@
+1 WIFE @I32@
+1 CHIL @I23@
+1 CHIL @I63@
+1 CHIL @I389@
+1 CHIL @I390@
+1 CHIL @I391@
 0 @F27@ FAM
-1 HUSB @IP036@
-1 WIFE @IP037@
-1 CHIL @IP025@
-1 CHIL @IP092@
-1 CHIL @IP093@
-1 CHIL @IP664@
+1 HUSB @I37@
+1 WIFE @I38@
+1 CHIL @I26@
+1 CHIL @I66@
+1 CHIL @I67@
+1 CHIL @I405@
 0 @F28@ FAM
-1 HUSB @IP038@
-1 WIFE @IP039@
-1 CHIL @IP023@
-1 CHIL @IP088@
-1 CHIL @IP643@
-1 CHIL @IP649@
+1 HUSB @I33@
+1 WIFE @I34@
+1 CHIL @I24@
+1 CHIL @I62@
+1 CHIL @I392@
+1 CHIL @I398@
 0 @F29@ FAM
-1 HUSB @IP040@
-1 WIFE @IP041@
-1 CHIL @IP031@
-1 CHIL @IP050@
-1 CHIL @IP052@
-1 CHIL @IP072@
+1 HUSB @I49@
+1 WIFE @I50@
+1 CHIL @I28@
+1 CHIL @I55@
+1 CHIL @I57@
+1 CHIL @I39@
 0 @F30@ FAM
-1 HUSB @IP042@
-1 CHIL @IP051@
+1 HUSB @I54@
+1 CHIL @I56@
 0 @F31@ FAM
-1 HUSB @IP044@
-1 WIFE @IP045@
-1 CHIL @IP037@
-1 CHIL @IP678@
-1 CHIL @IP679@
+1 HUSB @I47@
+1 WIFE @I48@
+1 CHIL @I38@
+1 CHIL @I419@
+1 CHIL @I420@
 0 @F32@ FAM
-1 HUSB @IP051@
-1 WIFE @IP050@
-1 CHIL @IP054@
-1 CHIL @IP055@
-1 CHIL @IP056@
-1 CHIL @IP058@
-1 CHIL @IP059@
-1 CHIL @IP061@
-1 CHIL @IP062@
+1 HUSB @I56@
+1 WIFE @I55@
+1 CHIL @I68@
+1 CHIL @I69@
+1 CHIL @I70@
+1 CHIL @I71@
+1 CHIL @I72@
+1 CHIL @I73@
+1 CHIL @I74@
 0 @F33@ FAM
-1 HUSB @IP052@
-1 WIFE @IP053@
+1 HUSB @I57@
+1 WIFE @I58@
 0 @F34@ FAM
-1 HUSB @IP070@
-1 WIFE @IP071@
-1 CHIL @IP024@
-1 CHIL @IP090@
-1 CHIL @IP091@
-1 CHIL @IP662@
+1 HUSB @I35@
+1 WIFE @I36@
+1 CHIL @I25@
+1 CHIL @I64@
+1 CHIL @I65@
+1 CHIL @I403@
 0 @F35@ FAM
-1 HUSB @IP072@
-1 WIFE @IP073@
-1 CHIL @IP033@
-1 CHIL @IP636@
-1 CHIL @IP637@
+1 HUSB @I39@
+1 WIFE @I40@
+1 CHIL @I30@
+1 CHIL @I387@
+1 CHIL @I388@
 0 @F36@ FAM
-1 HUSB @IP074@
-1 WIFE @IP075@
-1 CHIL @IP070@
-1 CHIL @IP660@
+1 HUSB @I41@
+1 WIFE @I42@
+1 CHIL @I35@
+1 CHIL @I401@
 0 @F37@ FAM
-1 HUSB @IP076@
-1 WIFE @IP077@
-1 CHIL @IP071@
+1 HUSB @I43@
+1 WIFE @I44@
+1 CHIL @I36@
 0 @F38@ FAM
-1 HUSB @IP078@
-1 WIFE @IP079@
-1 CHIL @IP036@
-1 CHIL @IP674@
-1 CHIL @IP675@
-1 CHIL @IP676@
-1 CHIL @IP677@
+1 HUSB @I45@
+1 WIFE @I46@
+1 CHIL @I37@
+1 CHIL @I415@
+1 CHIL @I416@
+1 CHIL @I417@
+1 CHIL @I418@
 0 @F39@ FAM
-1 HUSB @IP081@
-1 WIFE @IP082@
-1 CHIL @IP045@
-1 CHIL @IP680@
+1 HUSB @I52@
+1 WIFE @I53@
+1 CHIL @I48@
+1 CHIL @I421@
 0 @F40@ FAM
-1 HUSB @IP085@
-1 WIFE @IP631@
-1 CHIL @IP632@
-1 CHIL @IP633@
+1 HUSB @I59@
+1 WIFE @I382@
+1 CHIL @I383@
+1 CHIL @I384@
 0 @F41@ FAM
-1 HUSB @IP086@
-1 WIFE @IP634@
-1 CHIL @IP635@
+1 HUSB @I60@
+1 WIFE @I385@
+1 CHIL @I386@
 0 @F42@ FAM
-1 HUSB @IP087@
-1 WIFE @IP099B@
-1 CHIL @IP099C@
-1 CHIL @IP099D@
+1 HUSB @I61@
+1 WIFE @I349@
+1 CHIL @I350@
+1 CHIL @I351@
 0 @F43@ FAM
-1 HUSB @IP093@
-1 WIFE @IP663@
+1 HUSB @I67@
+1 WIFE @I404@
 0 @F44@ FAM
-1 HUSB @IP094@
-1 WIFE @IP092@
-1 CHIL @IP665@
-1 CHIL @IP666@
+1 HUSB @I339@
+1 WIFE @I66@
+1 CHIL @I406@
+1 CHIL @I407@
 0 @F45@ FAM
-1 HUSB @IP099@
-1 WIFE @IP099E@
-1 CHIL @IP099I@
-1 CHIL @IP099J@
+1 HUSB @I348@
+1 WIFE @I352@
+1 CHIL @I356@
+1 CHIL @I357@
 0 @F46@ FAM
-1 HUSB @IP099C@
-1 WIFE @IP099F@
-1 CHIL @IP601@
-1 CHIL @IP602@
-1 CHIL @IP603@
+1 HUSB @I350@
+1 WIFE @I353@
+1 CHIL @I359@
+1 CHIL @I360@
+1 CHIL @I361@
 0 @F47@ FAM
-1 HUSB @IP099G@
-1 WIFE @IP099D@
-1 CHIL @IP604@
-1 CHIL @IP606@
-1 CHIL @IP608@
+1 HUSB @I354@
+1 WIFE @I351@
+1 CHIL @I362@
+1 CHIL @I364@
+1 CHIL @I366@
 0 @F48@ FAM
-1 HUSB @IP099H@
-1 WIFE @IP099D@
+1 HUSB @I355@
+1 WIFE @I351@
 0 @F49@ FAM
-1 HUSB @IP099K@
-1 WIFE @IP099J@
+1 HUSB @I358@
+1 WIFE @I357@
 0 @F50@ FAM
-1 HUSB @IP102@
-1 WIFE @IP103@
-1 CHIL @IP101@
-1 CHIL @IP153@
+1 HUSB @I80@
+1 WIFE @I81@
+1 CHIL @I79@
+1 CHIL @I340@
 0 @F51@ FAM
-1 HUSB @IP104@
-1 WIFE @IP105@
-1 CHIL @IP103@
+1 HUSB @I82@
+1 WIFE @I83@
+1 CHIL @I81@
 0 @F52@ FAM
-1 HUSB @IP106@
-1 WIFE @IP107@
-1 CHIL @IP104@
-1 CHIL @IP110@
-1 CHIL @IP111@
-1 CHIL @IP124@
+1 HUSB @I84@
+1 WIFE @I85@
+1 CHIL @I82@
+1 CHIL @I86@
+1 CHIL @I87@
+1 CHIL @I100@
 0 @F53@ FAM
-1 HUSB @IP112@
-1 WIFE @IP111@
-1 CHIL @IP113@
-1 CHIL @IP114@
+1 HUSB @I88@
+1 WIFE @I87@
+1 CHIL @I89@
+1 CHIL @I90@
 0 @F54@ FAM
-1 HUSB @IP115@
-1 WIFE @IP114@
-1 CHIL @IP116@
-1 CHIL @IP120@
+1 HUSB @I91@
+1 WIFE @I90@
+1 CHIL @I92@
+1 CHIL @I96@
 0 @F55@ FAM
-1 HUSB @IP116@
-1 WIFE @IP117@
-1 CHIL @IP118@
-1 CHIL @IP119@
+1 HUSB @I92@
+1 WIFE @I93@
+1 CHIL @I94@
+1 CHIL @I95@
 0 @F56@ FAM
-1 HUSB @IP120@
-1 WIFE @IP121@
-1 CHIL @IP122@
-1 CHIL @IP123@
+1 HUSB @I96@
+1 WIFE @I97@
+1 CHIL @I98@
+1 CHIL @I99@
 0 @F57@ FAM
-1 HUSB @IP130@
-1 WIFE @IP131@
-1 CHIL @IP102@
+1 HUSB @I106@
+1 WIFE @I107@
+1 CHIL @I80@
 0 @F58@ FAM
-1 HUSB @IP132@
-1 CHIL @IP130@
+1 HUSB @I108@
+1 CHIL @I106@
 0 @F59@ FAM
-1 HUSB @IP133@
-1 CHIL @IP132@
+1 HUSB @I109@
+1 CHIL @I108@
 0 @F60@ FAM
-1 HUSB @IP134@
-1 WIFE @IP131@
-1 CHIL @IP135@
+1 HUSB @I110@
+1 WIFE @I107@
+1 CHIL @I111@
 0 @F61@ FAM
-1 HUSB @IP135@
-1 WIFE @IP154@
-1 CHIL @IP136@
-1 CHIL @IP137@
-1 CHIL @IP138@
+1 HUSB @I111@
+1 WIFE @I341@
+1 CHIL @I112@
+1 CHIL @I113@
+1 CHIL @I114@
 0 @F62@ FAM
-1 HUSB @IP140@
-1 WIFE @IP141@
-1 CHIL @IP105@
-1 CHIL @IP142@
-1 CHIL @IP145@
-1 CHIL @IP146@
+1 HUSB @I115@
+1 WIFE @I116@
+1 CHIL @I83@
+1 CHIL @I117@
+1 CHIL @I120@
+1 CHIL @I121@
 0 @F63@ FAM
-1 HUSB @IP142@
-1 WIFE @IP143@
-1 CHIL @IP144@
+1 HUSB @I117@
+1 WIFE @I118@
+1 CHIL @I119@
 0 @F64@ FAM
-1 HUSB @IP147@
-1 WIFE @IP146@
-1 CHIL @IP148@
-1 CHIL @IP149@
+1 HUSB @I122@
+1 WIFE @I121@
+1 CHIL @I123@
+1 CHIL @I124@
 0 @F65@ FAM
-1 HUSB @IP152@
-1 WIFE @IP151@
+1 HUSB @I127@
+1 WIFE @I126@
 0 @F66@ FAM
-1 HUSB @IP201@
-1 WIFE @IP002@
-1 CHIL @IP200A@
-1 CHIL @IP200B@
-1 CHIL @IP200C@
+1 HUSB @I131@
+1 WIFE @I3@
+1 CHIL @I128@
+1 CHIL @I129@
+1 CHIL @I130@
 0 @F67@ FAM
-1 HUSB @IP204@
-1 WIFE @IP205@
-1 CHIL @IP201@
-1 CHIL @IP202@
-1 CHIL @IP203@
+1 HUSB @I134@
+1 WIFE @I135@
+1 CHIL @I131@
+1 CHIL @I132@
+1 CHIL @I133@
 0 @F68@ FAM
-1 HUSB @IP206@
-1 WIFE @IP207@
-1 CHIL @IP204@
-1 CHIL @IP525@
+1 HUSB @I136@
+1 WIFE @I137@
+1 CHIL @I134@
+1 CHIL @I314@
 0 @F69@ FAM
-1 HUSB @IP208@
-1 WIFE @IP209@
-1 CHIL @IP205@
-1 CHIL @IP225@
-1 CHIL @IP227@
-1 CHIL @IP229@
-1 CHIL @IP520@
-1 CHIL @IP521@
-1 CHIL @IP523@
-1 CHIL @IP526@
-1 CHIL @IP527@
-1 CHIL @IP530@
-1 CHIL @IP531@
+1 HUSB @I138@
+1 WIFE @I139@
+1 CHIL @I135@
+1 CHIL @I155@
+1 CHIL @I157@
+1 CHIL @I159@
+1 CHIL @I309@
+1 CHIL @I310@
+1 CHIL @I312@
+1 CHIL @I315@
+1 CHIL @I316@
+1 CHIL @I319@
+1 CHIL @I320@
 0 @F70@ FAM
-1 HUSB @IP210@
-1 WIFE @IP211@
-1 CHIL @IP207@
-1 CHIL @IP537@
-1 CHIL @IP539@
+1 HUSB @I140@
+1 WIFE @I141@
+1 CHIL @I137@
+1 CHIL @I326@
+1 CHIL @I328@
 0 @F71@ FAM
-1 HUSB @IP212@
-1 WIFE @IP213@
-1 CHIL @IP208@
+1 HUSB @I142@
+1 WIFE @I143@
+1 CHIL @I138@
 0 @F72@ FAM
-1 HUSB @IP214@
-1 WIFE @IP215@
-1 CHIL @IP209@
-1 CHIL @IP230@
-1 CHIL @IP231@
-1 CHIL @IP232@
+1 HUSB @I144@
+1 WIFE @I145@
+1 CHIL @I139@
+1 CHIL @I160@
+1 CHIL @I161@
+1 CHIL @I162@
 0 @F73@ FAM
-1 HUSB @IP216@
-1 WIFE @IP217@
-1 CHIL @IP210@
+1 HUSB @I146@
+1 WIFE @I147@
+1 CHIL @I140@
 0 @F74@ FAM
-1 HUSB @IP218@
-1 WIFE @IP219@
-1 CHIL @IP216@
+1 HUSB @I148@
+1 WIFE @I149@
+1 CHIL @I146@
 0 @F75@ FAM
-1 HUSB @IP220@
-1 WIFE @IP221@
-1 CHIL @IP217@
+1 HUSB @I150@
+1 WIFE @I151@
+1 CHIL @I147@
 0 @F76@ FAM
-1 HUSB @IP222@
-1 WIFE @IP203@
-1 CHIL @IP223@
-1 CHIL @IP224@
+1 HUSB @I152@
+1 WIFE @I133@
+1 CHIL @I153@
+1 CHIL @I154@
 0 @F77@ FAM
-1 HUSB @IP226@
-1 WIFE @IP225@
-1 CHIL @IP508@
-1 CHIL @IP513@
+1 HUSB @I156@
+1 WIFE @I155@
+1 CHIL @I297@
+1 CHIL @I302@
 0 @F78@ FAM
-1 HUSB @IP228@
-1 WIFE @IP227@
-1 CHIL @IP498@
-1 CHIL @IP504@
-1 CHIL @IP510@
-1 CHIL @IP511@
+1 HUSB @I158@
+1 WIFE @I157@
+1 CHIL @I287@
+1 CHIL @I293@
+1 CHIL @I299@
+1 CHIL @I300@
 0 @F79@ FAM
-1 HUSB @IP302@
-1 WIFE @IP303@
-1 CHIL @IP304@
-1 CHIL @IP306@
+1 HUSB @I164@
+1 WIFE @I165@
+1 CHIL @I166@
+1 CHIL @I168@
 0 @F80@ FAM
-1 HUSB @IP320@
-1 WIFE @IP007@
-1 CHIL @IP321@
-1 CHIL @IP322@
+1 HUSB @I178@
+1 WIFE @I8@
+1 CHIL @I179@
+1 CHIL @I180@
 0 @F81@ FAM
-1 HUSB @IP331@
-1 WIFE @IP330@
-1 CHIL @IP332@
-1 CHIL @IP333@
-1 CHIL @IP334@
+1 HUSB @I183@
+1 WIFE @I182@
+1 CHIL @I184@
+1 CHIL @I185@
+1 CHIL @I186@
 0 @F82@ FAM
-1 HUSB @IP335@
-1 WIFE @IP336@
-1 CHIL @IP337@
+1 HUSB @I187@
+1 WIFE @I188@
+1 CHIL @I189@
 0 @F83@ FAM
-1 HUSB @IP338@
-1 WIFE @IP310@
-1 CHIL @IP311@
-1 CHIL @IP312@
-1 CHIL @IP313@
-1 CHIL @IP314@
+1 HUSB @I342@
+1 WIFE @I169@
+1 CHIL @I170@
+1 CHIL @I171@
+1 CHIL @I172@
+1 CHIL @I173@
 0 @F84@ FAM
-1 HUSB @IP402@
-1 WIFE @IP401@
-1 CHIL @IP206@
-1 CHIL @IP536@
-1 CHIL @IP538@
-1 CHIL @IP540@
+1 HUSB @I191@
+1 WIFE @I190@
+1 CHIL @I136@
+1 CHIL @I325@
+1 CHIL @I327@
+1 CHIL @I329@
 0 @F85@ FAM
-1 HUSB @IP403@
-1 WIFE @IP404@
-1 CHIL @IP214@
+1 HUSB @I192@
+1 WIFE @I193@
+1 CHIL @I144@
 0 @F86@ FAM
-1 HUSB @IP405@
-1 WIFE @IP411@
-1 CHIL @IP211@
-1 CHIL @IP542@
-1 CHIL @IP545@
-1 CHIL @IP547@
-1 CHIL @IP548@
-1 CHIL @IP549@
+1 HUSB @I194@
+1 WIFE @I200@
+1 CHIL @I141@
+1 CHIL @I331@
+1 CHIL @I334@
+1 CHIL @I336@
+1 CHIL @I337@
+1 CHIL @I338@
 0 @F87@ FAM
-1 HUSB @IP406@
-1 WIFE @IP407@
-1 CHIL @IP402@
-1 CHIL @IP543@
-1 CHIL @IP544@
-1 CHIL @IP546@
+1 HUSB @I195@
+1 WIFE @I196@
+1 CHIL @I191@
+1 CHIL @I332@
+1 CHIL @I333@
+1 CHIL @I335@
 0 @F88@ FAM
-1 HUSB @IP410@
-1 WIFE @IP412@
-1 CHIL @IP213@
+1 HUSB @I199@
+1 WIFE @I201@
+1 CHIL @I143@
 0 @F89@ FAM
-1 HUSB @IP413@
-1 WIFE @IP408@
-1 CHIL @IP401@
+1 HUSB @I202@
+1 WIFE @I197@
+1 CHIL @I190@
 0 @F90@ FAM
-1 HUSB @IP414@
-1 WIFE @IP409@
-1 CHIL @IP212@
+1 HUSB @I203@
+1 WIFE @I198@
+1 CHIL @I142@
 0 @F91@ FAM
-1 HUSB @IP415@
-1 WIFE @IP416@
-1 CHIL @IP403@
+1 HUSB @I204@
+1 WIFE @I205@
+1 CHIL @I192@
 0 @F92@ FAM
-1 HUSB @IP418@
-1 WIFE @IP426@
-1 CHIL @IP414@
+1 HUSB @I207@
+1 WIFE @I215@
+1 CHIL @I203@
 0 @F93@ FAM
-1 HUSB @IP419@
-1 WIFE @IP422@
-1 CHIL @IP409@
+1 HUSB @I208@
+1 WIFE @I211@
+1 CHIL @I198@
 0 @F94@ FAM
-1 HUSB @IP420@
-1 WIFE @IP431@
-1 CHIL @IP407@
+1 HUSB @I209@
+1 WIFE @I220@
+1 CHIL @I196@
 0 @F95@ FAM
-1 HUSB @IP424@
-1 WIFE @IP430@
-1 CHIL @IP413@
+1 HUSB @I213@
+1 WIFE @I219@
+1 CHIL @I202@
 0 @F96@ FAM
-1 HUSB @IP425@
-1 WIFE @IP427@
-1 CHIL @IP411@
+1 HUSB @I214@
+1 WIFE @I216@
+1 CHIL @I200@
 0 @F97@ FAM
-1 HUSB @IP428@
-1 WIFE @IP417@
-1 CHIL @IP408@
+1 HUSB @I217@
+1 WIFE @I206@
+1 CHIL @I197@
 0 @F98@ FAM
-1 HUSB @IP429@
-1 WIFE @IP421@
-1 CHIL @IP405@
+1 HUSB @I218@
+1 WIFE @I210@
+1 CHIL @I194@
 0 @F99@ FAM
-1 HUSB @IP432@
-1 WIFE @IP433@
-1 CHIL @IP412@
+1 HUSB @I221@
+1 WIFE @I222@
+1 CHIL @I201@
 0 @F100@ FAM
-1 HUSB @IP434@
-1 WIFE @IP435@
-1 CHIL @IP410@
+1 HUSB @I223@
+1 WIFE @I224@
+1 CHIL @I199@
 0 @F101@ FAM
-1 HUSB @IP436@
-1 WIFE @IP437@
-1 CHIL @IP218@
+1 HUSB @I225@
+1 WIFE @I226@
+1 CHIL @I148@
 0 @F102@ FAM
-1 HUSB @IP438@
-1 WIFE @IP439@
-1 CHIL @IP220@
+1 HUSB @I227@
+1 WIFE @I228@
+1 CHIL @I150@
 0 @F103@ FAM
-1 HUSB @IP440@
-1 WIFE @IP441@
-1 CHIL @IP415@
+1 HUSB @I229@
+1 WIFE @I230@
+1 CHIL @I204@
 0 @F104@ FAM
-1 HUSB @IP443@
-1 WIFE @IP444@
-1 CHIL @IP429@
+1 HUSB @I232@
+1 WIFE @I233@
+1 CHIL @I218@
 0 @F105@ FAM
-1 HUSB @IP445@
-1 WIFE @IP458@
-1 CHIL @IP431@
+1 HUSB @I234@
+1 WIFE @I247@
+1 CHIL @I220@
 0 @F106@ FAM
-1 HUSB @IP446@
-1 WIFE @IP450@
-1 CHIL @IP418@
+1 HUSB @I235@
+1 WIFE @I239@
+1 CHIL @I207@
 0 @F107@ FAM
-1 HUSB @IP447@
-1 WIFE @IP454@
-1 CHIL @IP430@
+1 HUSB @I236@
+1 WIFE @I243@
+1 CHIL @I219@
 0 @F108@ FAM
-1 HUSB @IP448@
-1 WIFE @IP449@
-1 CHIL @IP425@
+1 HUSB @I237@
+1 WIFE @I238@
+1 CHIL @I214@
 0 @F109@ FAM
-1 HUSB @IP451@
-1 WIFE @IP453@
-1 CHIL @IP421@
+1 HUSB @I240@
+1 WIFE @I242@
+1 CHIL @I210@
 0 @F110@ FAM
-1 HUSB @IP452@
-1 WIFE @IP457@
-1 CHIL @IP427@
+1 HUSB @I241@
+1 WIFE @I246@
+1 CHIL @I216@
 0 @F111@ FAM
-1 HUSB @IP455@
-1 WIFE @IP459@
-1 CHIL @IP426@
+1 HUSB @I244@
+1 WIFE @I248@
+1 CHIL @I215@
 0 @F112@ FAM
-1 HUSB @IP456@
-1 WIFE @IP442@
-1 CHIL @IP423@
+1 HUSB @I245@
+1 WIFE @I231@
+1 CHIL @I212@
 0 @F113@ FAM
-1 HUSB @IP460@
-1 WIFE @IP461@
-1 CHIL @IP420@
+1 HUSB @I249@
+1 WIFE @I250@
+1 CHIL @I209@
 0 @F114@ FAM
-1 HUSB @IP462@
-1 WIFE @IP463@
-1 CHIL @IP434@
+1 HUSB @I251@
+1 WIFE @I252@
+1 CHIL @I223@
 0 @F115@ FAM
-1 HUSB @IP464@
-1 WIFE @IP465@
-1 CHIL @IP456@
+1 HUSB @I253@
+1 WIFE @I254@
+1 CHIL @I245@
 0 @F116@ FAM
-1 HUSB @IP466@
-1 WIFE @IP472@
-1 CHIL @IP446@
+1 HUSB @I255@
+1 WIFE @I261@
+1 CHIL @I235@
 0 @F117@ FAM
-1 HUSB @IP469@
-1 CHIL @IP447@
+1 HUSB @I258@
+1 CHIL @I236@
 0 @F118@ FAM
-1 HUSB @IP470@
-1 WIFE @IP468@
-1 CHIL @IP449@
+1 HUSB @I259@
+1 WIFE @I257@
+1 CHIL @I238@
 0 @F119@ FAM
-1 HUSB @IP471@
-1 WIFE @IP467@
-1 CHIL @IP448@
+1 HUSB @I260@
+1 WIFE @I256@
+1 CHIL @I237@
 0 @F120@ FAM
-1 HUSB @IP473@
-1 WIFE @IP474@
-1 CHIL @IP462@
+1 HUSB @I262@
+1 WIFE @I263@
+1 CHIL @I251@
 0 @F121@ FAM
-1 HUSB @IP475@
-1 WIFE @IP476@
-1 CHIL @IP455@
+1 HUSB @I264@
+1 WIFE @I265@
+1 CHIL @I244@
 0 @F122@ FAM
-1 HUSB @IP477@
-1 WIFE @IP478@
-1 CHIL @IP464@
+1 HUSB @I266@
+1 WIFE @I267@
+1 CHIL @I253@
 0 @F123@ FAM
-1 HUSB @IP480@
-1 WIFE @IP482@
-1 CHIL @IP471@
+1 HUSB @I269@
+1 WIFE @I271@
+1 CHIL @I260@
 0 @F124@ FAM
-1 HUSB @IP481@
-1 WIFE @IP479@
-1 CHIL @IP472@
+1 HUSB @I270@
+1 WIFE @I268@
+1 CHIL @I261@
 0 @F125@ FAM
-1 HUSB @IP483@
-1 WIFE @IP484@
-1 CHIL @IP477@
+1 HUSB @I272@
+1 WIFE @I273@
+1 CHIL @I266@
 0 @F126@ FAM
-1 HUSB @IP486@
-1 WIFE @IP485@
-1 CHIL @IP480@
+1 HUSB @I275@
+1 WIFE @I274@
+1 CHIL @I269@
 0 @F127@ FAM
-1 HUSB @IP487@
-1 CHIL @IP483@
+1 HUSB @I276@
+1 CHIL @I272@
 0 @F128@ FAM
-1 HUSB @IP488@
-1 CHIL @IP484@
+1 HUSB @I277@
+1 CHIL @I273@
 0 @F129@ FAM
-1 HUSB @IP490@
-1 WIFE @IP489@
-1 CHIL @IP486@
+1 HUSB @I279@
+1 WIFE @I278@
+1 CHIL @I275@
 0 @F130@ FAM
-1 HUSB @IP491@
-1 WIFE @IP492@
-1 CHIL @IP489@
+1 HUSB @I280@
+1 WIFE @I281@
+1 CHIL @I278@
 0 @F131@ FAM
-1 HUSB @IP520@
-1 WIFE @IP528@
-1 CHIL @IP502@
-1 CHIL @IP503@
-1 CHIL @IP507@
+1 HUSB @I309@
+1 WIFE @I317@
+1 CHIL @I291@
+1 CHIL @I292@
+1 CHIL @I296@
 0 @F132@ FAM
-1 HUSB @IP522@
-1 WIFE @IP521@
-1 CHIL @IP497@
-1 CHIL @IP512@
-1 CHIL @IP514@
-1 CHIL @IP516@
+1 HUSB @I311@
+1 WIFE @I310@
+1 CHIL @I286@
+1 CHIL @I301@
+1 CHIL @I303@
+1 CHIL @I305@
 0 @F133@ FAM
-1 HUSB @IP523@
-1 WIFE @IP519@
+1 HUSB @I312@
+1 WIFE @I308@
 0 @F134@ FAM
-1 HUSB @IP523@
-1 WIFE @IP524@
+1 HUSB @I312@
+1 WIFE @I313@
 0 @F135@ FAM
-1 HUSB @IP525@
-1 WIFE @IP534@
-1 CHIL @IP495@
-1 CHIL @IP496@
+1 HUSB @I314@
+1 WIFE @I323@
+1 CHIL @I284@
+1 CHIL @I285@
 0 @F136@ FAM
-1 HUSB @IP529@
-1 WIFE @IP526@
-1 CHIL @IP493@
-1 CHIL @IP494@
-1 CHIL @IP505@
-1 CHIL @IP517@
+1 HUSB @I318@
+1 WIFE @I315@
+1 CHIL @I282@
+1 CHIL @I283@
+1 CHIL @I294@
+1 CHIL @I306@
 0 @F137@ FAM
-1 HUSB @IP530@
-1 WIFE @IP532@
-1 CHIL @IP501@
-1 CHIL @IP515@
+1 HUSB @I319@
+1 WIFE @I321@
+1 CHIL @I290@
+1 CHIL @I304@
 0 @F138@ FAM
-1 HUSB @IP531@
-1 WIFE @IP533@
-1 CHIL @IP500@
-1 CHIL @IP506@
+1 HUSB @I320@
+1 WIFE @I322@
+1 CHIL @I289@
+1 CHIL @I295@
 0 @F139@ FAM
-1 HUSB @IP535@
-1 WIFE @IP527@
-1 CHIL @IP499@
-1 CHIL @IP509@
-1 CHIL @IP518@
+1 HUSB @I324@
+1 WIFE @I316@
+1 CHIL @I288@
+1 CHIL @I298@
+1 CHIL @I307@
 0 @F140@ FAM
-1 HUSB @IP540@
-1 WIFE @IP541@
+1 HUSB @I329@
+1 WIFE @I330@
 0 @F141@ FAM
-1 HUSB @IP601@
-1 CHIL @IP610@
-1 CHIL @IP611@
-1 CHIL @IP612@
+1 HUSB @I359@
+1 CHIL @I368@
+1 CHIL @I369@
+1 CHIL @I370@
 0 @F142@ FAM
-1 HUSB @IP602@
-1 CHIL @IP613@
-1 CHIL @IP614@
+1 HUSB @I360@
+1 CHIL @I371@
+1 CHIL @I372@
 0 @F143@ FAM
-1 HUSB @IP603@
-1 CHIL @IP615@
+1 HUSB @I361@
+1 CHIL @I373@
 0 @F144@ FAM
-1 HUSB @IP604@
-1 WIFE @IP605@
+1 HUSB @I362@
+1 WIFE @I363@
 0 @F145@ FAM
-1 HUSB @IP607@
-1 WIFE @IP606@
-1 CHIL @IP616@
-1 CHIL @IP617@
-1 CHIL @IP618@
+1 HUSB @I365@
+1 WIFE @I364@
+1 CHIL @I374@
+1 CHIL @I375@
+1 CHIL @I376@
 0 @F146@ FAM
-1 HUSB @IP608@
-1 WIFE @IP609@
-1 CHIL @IP619@
-1 CHIL @IP620@
-1 CHIL @IP621@
-1 CHIL @IP622@
+1 HUSB @I366@
+1 WIFE @I367@
+1 CHIL @I377@
+1 CHIL @I378@
+1 CHIL @I379@
+1 CHIL @I380@
 0 @F147@ FAM
-1 HUSB @IP644@
-1 WIFE @IP643@
-1 CHIL @IP645@
-1 CHIL @IP648@
+1 HUSB @I393@
+1 WIFE @I392@
+1 CHIL @I394@
+1 CHIL @I397@
 0 @F148@ FAM
-1 HUSB @IP646@
-1 WIFE @IP645@
+1 HUSB @I395@
+1 WIFE @I394@
 0 @F149@ FAM
-1 HUSB @IP647@
-1 WIFE @IP645@
+1 HUSB @I396@
+1 WIFE @I394@
 0 @F150@ FAM
-1 HUSB @IP650@
-1 WIFE @IP651@
-1 CHIL @IP320@
+1 HUSB @I399@
+1 WIFE @I400@
+1 CHIL @I178@
 0 @F151@ FAM
-1 HUSB @IP660@
-1 WIFE @IP661@
+1 HUSB @I401@
+1 WIFE @I402@
 0 @F152@ FAM
-1 HUSB @IP667@
-1 WIFE @IP668@
-1 CHIL @IP094@
-1 CHIL @IP669@
-1 CHIL @IP670@
-1 CHIL @IP671@
-1 CHIL @IP672@
-1 CHIL @IP673@
+1 HUSB @I408@
+1 WIFE @I409@
+1 CHIL @I339@
+1 CHIL @I410@
+1 CHIL @I411@
+1 CHIL @I412@
+1 CHIL @I413@
+1 CHIL @I414@
 0 @F153@ FAM
-1 HUSB @IP681@
-1 WIFE @IP019@
+1 HUSB @I422@
+1 WIFE @I11@
 0 TRLR
