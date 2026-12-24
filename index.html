@@ -1909,7 +1909,7 @@
     document.getElementById("person-modal").addEventListener("click", e => { if (e.target.id === "person-modal") e.target.classList.add("hidden"); });
 
     // Load data/ancestry.json and boot!
-    Promise.all(["data/ancestry.json","data/history.json?v=20261224","data/registers.json?v=11","data/evidence.json?v=12"].map(u=>fetch(u).then(r=>{if(!r.ok)throw new Error("HTTP "+r.status);return r.json()})))
+    Promise.all(["data/ancestry.json","data/history.json?v=20261224","data/registers.json?v=11","data/evidence.json?v=12.1"].map(u=>fetch(u).then(r=>{if(!r.ok)throw new Error("HTTP "+r.status);return r.json()})))
       .then(([archive,hist,registers,proof])=>{
           // Add historical source pages without changing the original family files.
           hist.images.push(...registers.images);
