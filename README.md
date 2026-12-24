@@ -1,8 +1,7 @@
-# Historical records
+# Family archive reader
 
-[Read the research notes and search the 31 source entries](https://bgf419.github.io/friedman-belfer-lawrence-419/connections.html)
+[Open the reader](https://bgf419.github.io/friedman-belfer-lawrence-419/)
 
-* [Dvinsk and Daugavpils](https://bgf419.github.io/friedman-belfer-lawrence-419/connections.html#dvinsk) · Compare the Latvian census and passport index with two 1942 evacuation cards.
-* [Lenox Avenue](https://bgf419.github.io/friedman-belfer-lawrence-419/connections.html#lenox) · Follow one Manhattan household across the 1920 census, a marriage certificate and later directories.
+Choose your copy of Family-Archive.html and enter the passphrase supplied separately by the family. The reader opens the file on your device. If you use a shared computer, leave the remember option off and lock the reader when finished.
 
-The notes distinguish records, alternate readings and leads for further research. An archive catalogue identifies a collection and cannot establish kinship on its own.
+This version of the website contains the reader only.
