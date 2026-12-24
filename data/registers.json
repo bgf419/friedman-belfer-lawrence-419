@@ -1,0 +1,465 @@
+{
+ "meta": {
+  "generated_at": "2026-12-24",
+  "edition": "V11 · Marriage ledgers and Galician village registers",
+  "total_people": 507,
+  "total_records": 536,
+  "counts_by_tier": {
+   "Indexed record": 38,
+   "Probable / Contextual": 23,
+   "Research guide": 26,
+   "Extended Clan": 95,
+   "Direct Verified": 61,
+   "Community Archive / Lead": 293
+  },
+  "counts_by_branch": {
+   "kornreich": 387,
+   "grover": 73,
+   "bloom": 34,
+   "friedman": 16,
+   "belfer": 11,
+   "lawrence": 15
+  }
+ },
+ "citations": [
+  {
+   "id": "R516",
+   "branch": "friedman",
+   "tier": "Indexed record",
+   "archive": "NYC City Clerk · Manhattan groom index · 3973 · leaf 509",
+   "type": "Index scan",
+   "date": "25 Feb 1955",
+   "person": "Murray P. Friedman · groom index",
+   "place": "Manhattan",
+   "summary": "Look in the left column near the bottom. Murray P. Friedman and Estelle Kornreich share Manhattan license 3973, volume 6, dated 25 February 1955. The Frank family book places their wedding on 6 March, nine days later. The index gives no parents.",
+   "citation": "NYC City Clerk · Manhattan groom index · 3973 · leaf 509",
+   "url": "https://archive.org/details/NYC_Marriage_Index_Manhattan_1955/page/n509/mode/1up",
+   "profiles": [
+    "P010",
+    "P011"
+   ],
+   "key": "img21"
+  },
+  {
+   "id": "R517",
+   "branch": "kornreich",
+   "tier": "Indexed record",
+   "archive": "NYC City Clerk · Manhattan bride index · 3973 · leaf 773",
+   "type": "Index scan",
+   "date": "25 Feb 1955",
+   "person": "Estelle Kornreich · bride index",
+   "place": "Manhattan",
+   "summary": "Look in the right column near the middle. Murray P. Friedman and Estelle Kornreich share Manhattan license 3973, volume 6, dated 25 February 1955. The Frank family book places their wedding on 6 March, nine days later. The index gives no parents.",
+   "citation": "NYC City Clerk · Manhattan bride index · 3973 · leaf 773",
+   "url": "https://archive.org/details/NYC_Marriage_Index_Manhattan_1955/page/n773/mode/1up",
+   "profiles": [
+    "P010",
+    "P011"
+   ],
+   "key": "img22"
+  },
+  {
+   "id": "R518",
+   "branch": "bloom",
+   "tier": "Indexed record",
+   "archive": "NYC City Clerk · Brooklyn groom index · 12938 · leaf 146",
+   "type": "Index scan",
+   "date": "10 Oct 1963",
+   "person": "David Bloom · groom index",
+   "place": "Brooklyn",
+   "summary": "Look in the fourth entry in the left column. David Bloom and Carole Grover share Brooklyn license 12938, dated 10 October 1963. The two entries and the paired index agree on the number. Check the marriage return for the ceremony date.",
+   "citation": "NYC City Clerk · Brooklyn groom index · 12938 · leaf 146",
+   "url": "https://archive.org/details/NYC_Marriage_Index_Brooklyn_1963/page/n146/mode/1up",
+   "profiles": [
+    "P012",
+    "P013"
+   ],
+   "key": "img23"
+  },
+  {
+   "id": "R519",
+   "branch": "grover",
+   "tier": "Indexed record",
+   "archive": "NYC City Clerk · Brooklyn bride index · 12938 · leaf 397",
+   "type": "Index scan",
+   "date": "10 Oct 1963",
+   "person": "Carole Grover · bride index",
+   "place": "Brooklyn",
+   "summary": "Look in the right column in the upper third. David Bloom and Carole Grover share Brooklyn license 12938, dated 10 October 1963. The two entries and the paired index agree on the number. Check the marriage return for the ceremony date.",
+   "citation": "NYC City Clerk · Brooklyn bride index · 12938 · leaf 397",
+   "url": "https://archive.org/details/NYC_Marriage_Index_Brooklyn_1963/page/n397/mode/1up",
+   "profiles": [
+    "P012",
+    "P013"
+   ],
+   "key": "img24"
+  },
+  {
+   "id": "R520",
+   "branch": "friedman",
+   "tier": "Indexed record",
+   "archive": "Reclaim The Records · Manhattan paired index · 3973",
+   "type": "Marriage license index",
+   "date": "1955",
+   "person": "Murray Friedman and Estelle Kornreich",
+   "place": "Manhattan",
+   "summary": "The Manhattan CSV in the 1950–1995 City Clerk index pairs both spouses under license 3973 on line 187,781, counting the header. This is another rendering of the license index, so count the pair only once.",
+   "citation": "Reclaim The Records · Manhattan paired index · 3973",
+   "url": "https://archive.org/details/nycmarriageindex_1950-1995_data_csv",
+   "profiles": [
+    "P010",
+    "P011"
+   ],
+   "key": "pair3973"
+  },
+  {
+   "id": "R521",
+   "branch": "bloom",
+   "tier": "Indexed record",
+   "archive": "Reclaim The Records · Brooklyn paired index · 12938",
+   "type": "Marriage license index",
+   "date": "1963",
+   "person": "David Bloom and Carole Grover",
+   "place": "Brooklyn",
+   "summary": "The Brooklyn CSV in the 1950–1995 City Clerk index pairs both spouses under license 12938 on line 58,440, counting the header. This is another rendering of the license index, so count the pair only once.",
+   "citation": "Reclaim The Records · Brooklyn paired index · 12938",
+   "url": "https://archive.org/details/nycmarriageindex_1950-1995_data_csv",
+   "profiles": [
+    "P012",
+    "P013"
+   ],
+   "key": "pair12938"
+  },
+  {
+   "id": "R522",
+   "branch": "friedman",
+   "tier": "Research guide",
+   "archive": "NYC City Clerk · historic marriage records",
+   "type": "Record request",
+   "date": "1950–1995",
+   "person": "Murray and Estelle · David and Carole",
+   "place": "New York City",
+   "summary": "Records over 50 years old are public. Use the Manhattan Record Room for an appointment for either license. Ask for the extended certificate and whether it preserves each mother’s original surname.",
+   "citation": "NYC City Clerk · historic marriage records",
+   "url": "https://portal.311.nyc.gov/article/?kanumber=KA-01030",
+   "profiles": [
+    "P010",
+    "P011",
+    "P012",
+    "P013"
+   ],
+   "key": "clerk"
+  },
+  {
+   "id": "R523",
+   "branch": "kornreich",
+   "tier": "Research guide",
+   "archive": "Lviv · 1965 place index · PDF p. 327",
+   "type": "Village inventory",
+   "date": "1785–88 and 1819–20",
+   "person": "Czaszyn · Sanok district",
+   "place": "Czaszyn",
+   "summary": "Josephine 19/15/113. Franciscan 20/15/284. The family associates David Ames and Esther with Czaszyn. Its register also covers Brzozowiec. Look for both villages in the same file. This reference establishes coverage only.",
+   "citation": "Lviv · 1965 place index · PDF p. 327",
+   "url": "https://ukrliteratura.com/uploads/posts/files/1/7/8/0/4/17804.pdf#page=327",
+   "profiles": [
+    "P072",
+    "P033"
+   ],
+   "key": "lv327"
+  },
+  {
+   "id": "R524",
+   "branch": "kornreich",
+   "tier": "Research guide",
+   "archive": "Lviv · 1965 place index · PDF p. 27",
+   "type": "Village inventory",
+   "date": "1785–88 and 1819–20",
+   "person": "Brzozowiec · Sanok district",
+   "place": "Brzozowiec",
+   "summary": "Josephine 19/15/113. Franciscan 20/15/284. The family identifies this as Solomon Werner’s village. Freida’s indexed birthplace reads Brzezowiec. Compare the district and house number on 41 A and 41b before equating the places. This reference establishes coverage only.",
+   "citation": "Lviv · 1965 place index · PDF p. 27",
+   "url": "https://ukrliteratura.com/uploads/posts/files/1/7/8/0/4/17804.pdf#page=27",
+   "profiles": [
+    "P021",
+    "P032",
+    "P033"
+   ],
+   "key": "lv27"
+  },
+  {
+   "id": "R525",
+   "branch": "kornreich",
+   "tier": "Research guide",
+   "archive": "Lviv · 1965 place index · PDF p. 335",
+   "type": "Village inventory",
+   "date": "1785–88 and 1819–20",
+   "person": "Szczawne · Sanok district",
+   "place": "Szczawne",
+   "summary": "Josephine 19/15/33. Franciscan 20/15/288. The 1928 banns index gives this as Leibe Kornreich’s birthplace. Start with the 1896 birth entry and a house number. This reference establishes coverage only.",
+   "citation": "Lviv · 1965 place index · PDF p. 335",
+   "url": "https://ukrliteratura.com/uploads/posts/files/1/7/8/0/4/17804.pdf#page=335",
+   "profiles": [
+    "P020",
+    "P030",
+    "P031"
+   ],
+   "key": "lv335"
+  },
+  {
+   "id": "R526",
+   "branch": "kornreich",
+   "tier": "Research guide",
+   "archive": "Lviv · 1965 place index · PDF p. 108",
+   "type": "Village inventory",
+   "date": "1785–88 and 1819–20",
+   "person": "Drohobyczka · Sanok district",
+   "place": "Drohobyczka",
+   "summary": "Josephine 19/15/277. Franciscan 20/15/110. The family places Lizer Ames’s death here in 1905. Search the death or burial entry first. His residence at death does not establish his birthplace. This reference establishes coverage only.",
+   "citation": "Lviv · 1965 place index · PDF p. 108",
+   "url": "https://ukrliteratura.com/uploads/posts/files/1/7/8/0/4/17804.pdf#page=108",
+   "profiles": [
+    "P040"
+   ],
+   "key": "lv108"
+  },
+  {
+   "id": "R527",
+   "branch": "kornreich",
+   "tier": "Research guide",
+   "archive": "Lviv · 1965 place index · PDF p. 166",
+   "type": "Village inventory",
+   "date": "1785–88 and 1819–20",
+   "person": "Kulaszne · Sanok district",
+   "place": "Kulaszne",
+   "summary": "Josephine 19/15/55. Franciscan 20/15/146. Compare nearby households only after matching the marriage district and vital records. This reference establishes coverage only.",
+   "citation": "Lviv · 1965 place index · PDF p. 166",
+   "url": "https://ukrliteratura.com/uploads/posts/files/1/7/8/0/4/17804.pdf#page=166",
+   "profiles": [],
+   "key": "lv166"
+  },
+  {
+   "id": "R528",
+   "branch": "kornreich",
+   "tier": "Research guide",
+   "archive": "Lviv · 1965 place index · PDF p. 46",
+   "type": "Village inventory",
+   "date": "1785–88 and 1819–20",
+   "person": "Bukowsko · Sanok district",
+   "place": "Bukowsko",
+   "summary": "Josephine 19/15/105. Franciscan 20/15/188. The marriage notices and birth indexes cover a wider district than this town. Confirm residence before ordering. This reference establishes coverage only.",
+   "citation": "Lviv · 1965 place index · PDF p. 46",
+   "url": "https://ukrliteratura.com/uploads/posts/files/1/7/8/0/4/17804.pdf#page=46",
+   "profiles": [],
+   "key": "lv46"
+  },
+  {
+   "id": "R529",
+   "branch": "kornreich",
+   "tier": "Research guide",
+   "archive": "Lviv · 1965 place index · PDF p. 178",
+   "type": "Village inventory",
+   "date": "1785–88 and 1819–20",
+   "person": "Lisko · Sanok district",
+   "place": "Lisko",
+   "summary": "Josephine 19/15/57. Franciscan 20/15/148. Also called Lesko. Verify whether the notice refers to the town or to the registration district. This reference establishes coverage only.",
+   "citation": "Lviv · 1965 place index · PDF p. 178",
+   "url": "https://ukrliteratura.com/uploads/posts/files/1/7/8/0/4/17804.pdf#page=178",
+   "profiles": [],
+   "key": "lv178"
+  },
+  {
+   "id": "R530",
+   "branch": "kornreich",
+   "tier": "Research guide",
+   "archive": "Lviv · 1965 place index · PDF p. 284",
+   "type": "Village inventory",
+   "date": "1819–20",
+   "person": "Smerek · Sanok district",
+   "place": "Smerek",
+   "summary": "Franciscan 20/15/254. The inventory gives only the later register here. Use this as a regional cross-check. This reference establishes coverage only.",
+   "citation": "Lviv · 1965 place index · PDF p. 284",
+   "url": "https://ukrliteratura.com/uploads/posts/files/1/7/8/0/4/17804.pdf#page=284",
+   "profiles": [],
+   "key": "lv284"
+  },
+  {
+   "id": "R531",
+   "branch": "kornreich",
+   "tier": "Probable / Contextual",
+   "archive": "Polish census · Lisko county · printed page 21, row 25 · columns 4 and 11",
+   "type": "Local census",
+   "date": "30 Sep 1921",
+   "person": "Brzezowiec · Czaszyn",
+   "place": "Czaszyn, Lisko",
+   "summary": "Under Czaszyn, the census spells the hamlet Brzezowiec, just as in Freida Werner’s birth index. It reports 6 of 232 people there, and 11 of 895 in Czaszyn village, under the Jewish religious category. The total for the municipality is 17 of 1,127. Neither personal names nor family relationships appear on this page.",
+   "citation": "Polish census · Lisko county · printed page 21, row 25 · columns 4 and 11",
+   "url": "https://lamoth.libraryhost.com/?id=8248&p=digitallibrary%2Fgetfile#page=37",
+   "profiles": [
+    "P021",
+    "P032",
+    "P033"
+   ],
+   "key": "lisko1921"
+  },
+  {
+   "id": "R532",
+   "branch": "kornreich",
+   "tier": "Research guide",
+   "archive": "State Archives in Rzeszów · 59/1313/0/-/2163",
+   "type": "Land record guide",
+   "date": "1854",
+   "person": "Czaszyn · Polish archive catalogue",
+   "place": "Czaszyn",
+   "summary": "The archive lists the land record without online scans. Compare the numbered plots with the Przemyśl map and names from the village registers. No family name is established by the catalogue.",
+   "citation": "State Archives in Rzeszów · 59/1313/0/-/2163",
+   "url": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/19922505",
+   "profiles": [
+    "P033",
+    "P072"
+   ],
+   "key": "sanok2163"
+  },
+  {
+   "id": "R533",
+   "branch": "kornreich",
+   "tier": "Research guide",
+   "archive": "State Archives in Rzeszów · 59/1313/0/-/3215",
+   "type": "Land record guide",
+   "date": "1854",
+   "person": "Szczawne · Polish archive catalogue",
+   "place": "Szczawne",
+   "summary": "The archive lists the land record without online scans. Compare the numbered plots with the Przemyśl map and names from the village registers. No family name is established by the catalogue.",
+   "citation": "State Archives in Rzeszów · 59/1313/0/-/3215",
+   "url": "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/19923486",
+   "profiles": [
+    "P020"
+   ],
+   "key": "sanok3215"
+  },
+  {
+   "id": "R534",
+   "branch": "kornreich",
+   "tier": "Research guide",
+   "archive": "Gesher Galicia · Franciscan land survey",
+   "type": "Research method",
+   "date": "1819–20",
+   "person": "Franciscan survey · what to compare",
+   "place": "Galicia",
+   "summary": "Start with the later list of house numbers and named holders. Match those households to the midcentury map using parcel locations and neighbors. A holder of land need not represent every family in a dwelling.",
+   "citation": "Gesher Galicia · Franciscan land survey",
+   "url": "https://www.geshergalicia.org/the-franciscan-land-survey/",
+   "profiles": [],
+   "key": "franciscan"
+  },
+  {
+   "id": "R535",
+   "branch": "kornreich",
+   "tier": "Research guide",
+   "archive": "Gesher Galicia · Josephine land survey",
+   "type": "Research method",
+   "date": "1785–88",
+   "person": "Josephine survey · what to compare",
+   "place": "Galicia",
+   "summary": "Look for patronymics and trades as well as family names. The survey overlaps the transition to compulsory hereditary surnames for Jewish families in Galicia. A holder of land need not represent every family in a dwelling.",
+   "citation": "Gesher Galicia · Josephine land survey",
+   "url": "https://www.geshergalicia.org/the-josephine-land-survey/",
+   "profiles": [],
+   "key": "josephine"
+  },
+  {
+   "id": "R536",
+   "branch": "friedman",
+   "tier": "Direct Verified",
+   "archive": "NARA · 1940 census · New York County · ED 31-1174 · sheet 1B · lines 57–60",
+   "type": "Census scan",
+   "date": "April 1940",
+   "person": "Isadore and Beatrice Friedman with Morton and Murray",
+   "place": "New York, Manhattan",
+   "summary": "At 430 West 119th Street, household 31 lists Isadore, 48, born in Poland, Beatrice, 39, born in Russia, and two sons born in New York, Morton, 19, and Murray, 13. Isadore was a tailor. All four reported the same house in 1935. Morton’s age points to 1920–21, in conflict with the prior 1925 estimate. The schedule records relationships to the head and gives no birth surname for Beatrice.",
+   "citation": "NARA · 1940 census · New York County · ED 31-1174 · sheet 1B · lines 57–60",
+   "url": "https://catalog.archives.gov/id/133705819",
+   "profiles": [
+    "P010",
+    "P014",
+    "P028",
+    "P029"
+   ],
+   "key": "nara1940"
+  }
+ ],
+ "images": [
+  {
+   "id": "D21",
+   "src": "assets/docs/friedman-1955-3973-groom.jpg",
+   "w": 1680,
+   "h": 1148,
+   "branch": "friedman",
+   "year": "1955",
+   "title": "Murray P. Friedman · groom index",
+   "citation": "NYC City Clerk · Manhattan groom index · 3973 · leaf 509",
+   "caption": "Look in the left column near the bottom. Murray P. Friedman and Estelle Kornreich share Manhattan license 3973, volume 6, dated 25 February 1955. The Frank family book places their wedding on 6 March, nine days later. The index gives no parents.",
+   "url": "https://archive.org/details/NYC_Marriage_Index_Manhattan_1955/page/n509/mode/1up"
+  },
+  {
+   "id": "D22",
+   "src": "assets/docs/kornreich-1955-3973-bride.jpg",
+   "w": 1666,
+   "h": 1150,
+   "branch": "kornreich",
+   "year": "1955",
+   "title": "Estelle Kornreich · bride index",
+   "citation": "NYC City Clerk · Manhattan bride index · 3973 · leaf 773",
+   "caption": "Look in the right column near the middle. Murray P. Friedman and Estelle Kornreich share Manhattan license 3973, volume 6, dated 25 February 1955. The Frank family book places their wedding on 6 March, nine days later. The index gives no parents.",
+   "url": "https://archive.org/details/NYC_Marriage_Index_Manhattan_1955/page/n773/mode/1up"
+  },
+  {
+   "id": "D23",
+   "src": "assets/docs/bloom-1963-12938-groom.jpg",
+   "w": 1684,
+   "h": 1164,
+   "branch": "bloom",
+   "year": "1963",
+   "title": "David Bloom · groom index",
+   "citation": "NYC City Clerk · Brooklyn groom index · 12938 · leaf 146",
+   "caption": "Look in the fourth entry in the left column. David Bloom and Carole Grover share Brooklyn license 12938, dated 10 October 1963. The two entries and the paired index agree on the number. Check the marriage return for the ceremony date.",
+   "url": "https://archive.org/details/NYC_Marriage_Index_Brooklyn_1963/page/n146/mode/1up"
+  },
+  {
+   "id": "D24",
+   "src": "assets/docs/grover-1963-12938-bride.jpg",
+   "w": 1700,
+   "h": 1168,
+   "branch": "grover",
+   "year": "1963",
+   "title": "Carole Grover · bride index",
+   "citation": "NYC City Clerk · Brooklyn bride index · 12938 · leaf 397",
+   "caption": "Look in the right column in the upper third. David Bloom and Carole Grover share Brooklyn license 12938, dated 10 October 1963. The two entries and the paired index agree on the number. Check the marriage return for the ceremony date.",
+   "url": "https://archive.org/details/NYC_Marriage_Index_Brooklyn_1963/page/n397/mode/1up"
+  },
+  {
+   "id": "D25",
+   "src": "assets/docs/lisko-1921-czaszyn.jpg",
+   "w": 1469,
+   "h": 1901,
+   "branch": "kornreich",
+   "year": "1921",
+   "title": "Brzezowiec under Czaszyn · row 25",
+   "citation": "Polish census · Lisko county · printed page 21, row 25 · columns 4 and 11",
+   "caption": "Under Czaszyn, the census spells the hamlet Brzezowiec, just as in Freida Werner’s birth index. It reports 6 of 232 people there, and 11 of 895 in Czaszyn village, under the Jewish religious category. The total for the municipality is 17 of 1,127. Neither personal names nor family relationships appear on this page.",
+   "url": "https://lamoth.libraryhost.com/?id=8248&p=digitallibrary%2Fgetfile#page=37"
+  },
+  {
+   "id": "D26",
+   "src": "assets/docs/friedman-1940-31-1174.jpg",
+   "w": 7160,
+   "h": 5296,
+   "branch": "friedman",
+   "year": "1940",
+   "title": "The Friedman household · 430 West 119th Street",
+   "citation": "NARA · 1940 census · New York County · ED 31-1174 · sheet 1B · lines 57–60",
+   "caption": "At 430 West 119th Street, household 31 lists Isadore, 48, born in Poland, Beatrice, 39, born in Russia, and two sons born in New York, Morton, 19, and Murray, 13. Isadore was a tailor. All four reported the same house in 1935. Morton’s age points to 1920–21, in conflict with the prior 1925 estimate. The schedule records relationships to the head and gives no birth surname for Beatrice.",
+   "url": "https://catalog.archives.gov/medialz/census-1940/T627/NY/m-t0627-02652/m-t0627-02652-00183.jpg"
+  }
+ ]
+}

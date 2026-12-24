@@ -186,7 +186,7 @@
   <div id="loading-splash" class="fixed inset-0 z-50 flex flex-col items-center justify-center gap-3 bg-[var(--background)]">
     <div class="w-10 h-10 rounded-full border-2 border-[var(--border)] border-t-[var(--primary)] animate-spin"></div>
     <div class="font-display text-lg font-semibold text-[var(--foreground)]">Friedman · Belfer · Lawrence</div>
-    <div class="text-xs text-[var(--muted-foreground)]">Loading 507 relatives, 83 portraits &amp; 515 research records…</div>
+    <div class="text-xs text-[var(--muted-foreground)]">Loading 507 relatives, 83 portraits &amp; 536 research records…</div>
   </div>
 
   <!-- STICKY FULL-WIDTH APP SHELL HEADER -->
@@ -208,6 +208,7 @@
 
     <!-- Primary Navigation Tabs -->
     <nav class="flex items-center gap-1 overflow-x-auto no-scrollbar py-1" role="tablist" aria-label="Archive views">
+      <a class="fbl-more" href="registers.html">New records ↗</a>
       <a class="fbl-more" href="branches.html">Discoveries ↗</a>
       <a class="fbl-more" href="branches.html#cousins">Cousins ↗</a>
       <button class="tab-btn px-2.5 sm:px-3 py-1.5 rounded-lg text-xs font-semibold border border-transparent text-[var(--foreground)] hover:bg-[var(--accent)] whitespace-nowrap" data-tab="tree" data-active="true">
@@ -217,10 +218,10 @@
         Heritage Map <span class="opacity-75 font-mono text-[11px]" id="nav-cnt-places">(46)</span>
       </button>
       <button class="tab-btn px-2.5 sm:px-3 py-1.5 rounded-lg text-xs font-semibold border border-transparent text-[var(--foreground)] hover:bg-[var(--accent)] whitespace-nowrap" data-tab="docs" data-active="false">
-        Originals <span class="opacity-75 font-mono text-[11px]" id="nav-cnt-docs">(20)</span>
+        Originals <span class="opacity-75 font-mono text-[11px]" id="nav-cnt-docs">(26)</span>
       </button>
       <button class="tab-btn px-2.5 sm:px-3 py-1.5 rounded-lg text-xs font-semibold border border-transparent text-[var(--foreground)] hover:bg-[var(--accent)] whitespace-nowrap" data-tab="records" data-active="false">
-        Records <span class="opacity-75 font-mono text-[11px]" id="nav-cnt-recs">(515)</span>
+        Records <span class="opacity-75 font-mono text-[11px]" id="nav-cnt-recs">(536)</span>
       </button>
       <button class="tab-btn px-2.5 sm:px-3 py-1.5 rounded-lg text-xs font-semibold border border-transparent text-[var(--foreground)] hover:bg-[var(--accent)] whitespace-nowrap" data-tab="timeline" data-active="false">
         Timeline
@@ -247,7 +248,7 @@
             Historical families (.ged)
           </a>
           <button id="btn-export-csv" class="block w-full text-left px-3 py-2 rounded-lg hover:bg-[var(--accent)] text-[var(--foreground)] font-medium">
-            Download 515 Records (.csv)
+            Download 536 Records (.csv)
           </button>
           <div class="border-t border-[var(--card-border)] my-1"></div>
           <button id="btn-export-photos" class="block w-full text-left px-3 py-2 rounded-lg hover:bg-[var(--accent)] text-[var(--foreground)]">
@@ -445,7 +446,7 @@
     <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-4 sm:p-5 space-y-3" style="box-shadow: var(--shadow-sm);">
       <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2.5">
         <div class="flex flex-wrap items-center gap-2 flex-1 min-w-0">
-          <input id="rec-search" type="search" placeholder="Search 515 records (person, Barming, Matterdale, Kindertransport, Joutovsky, Eastern Pkwy)…"
+          <input id="rec-search" type="search" placeholder="Search 536 records (person, Barming, Matterdale, Kindertransport, Joutovsky, Eastern Pkwy)…"
             class="w-full sm:w-96 px-3.5 py-2 rounded-lg text-xs bg-[var(--content)] border border-[var(--border)] text-[var(--foreground)] placeholder:text-[var(--placeholder)] focus:outline-none focus:border-[var(--primary)]" />
           <select id="rec-archive-select" class="px-3 py-2 rounded-lg text-xs bg-[var(--content)] border border-[var(--border)] text-[var(--foreground)]">
             <option value="all">All Archives</option>
@@ -664,6 +665,7 @@
     const isSecondaryStatus = s => ["Family chart","Family history","Parentage disputed","Family tradition","GEDCOM Cited", "Family Chronicle", "Research Lead", "Ancestry Member Tree (Parish Era)"].includes(s);
     const genLabelShort = g => g === -1 ? "Next Gen (-1)" : `Gen ${g}`;
     function shortDates(p) {
+      if (p.id === "P014" && p.status === "Birth year disputed") return "b. 1920–21?";
       const b = (p.birth_date || "").replace(/\(.*?\)/g, "").trim();
       if (b.startsWith("Due ")) return "Date withheld";
       const d = (p.death_date || "").replace(/\(.*?\)/g, "").trim();
@@ -1639,10 +1641,10 @@
     function renderDocs() {
       const filters = [
         { id: "all", label: `All (${DATA.docs.length})` },
-        { id: "friedman", label: "Friedman (4)" },
-        { id: "kornreich", label: "Kornreich & Frank (7)" },
-        { id: "bloom", label: "Bloom (3)" },
-        { id: "grover", label: "Grover (2)" },
+        { id: "friedman", label: "Friedman (6)" },
+        { id: "kornreich", label: "Kornreich & Frank (9)" },
+        { id: "bloom", label: "Bloom (4)" },
+        { id: "grover", label: "Grover (3)" },
         { id: "belfer", label: "Belfer / Bukovina (2)" },
         { id: "lawrence", label: "Lawrence UK (2)" },
       ];
@@ -1881,7 +1883,7 @@
     document.getElementById("rec-archive-select").addEventListener("change", e => { state.recArchive = e.target.value; state.recLimit = 40; renderRecords(); });
     document.getElementById("rec-load-more").addEventListener("click", () => { state.recLimit += 60; renderRecords(); });
     document.getElementById("rec-load-all").addEventListener("click", () => { state.recLimit = DATA.records.length; renderRecords(); });
-    document.getElementById("btn-export-csv").addEventListener("click", () => downloadCsv(DATA.records, "friedman_ancestry_515_records.csv"));
+    document.getElementById("btn-export-csv").addEventListener("click", () => downloadCsv(DATA.records, "friedman_ancestry_536_records.csv"));
     document.getElementById("btn-export-filtered").addEventListener("click", () => downloadCsv(getFilteredRecords(), "friedman_ancestry_filtered_records.csv"));
     document.getElementById("btn-export-photos").addEventListener("click", () => {
       const blob = new Blob([JSON.stringify(customPhotos, null, 2)], { type: "application/json" });
@@ -1903,8 +1905,22 @@
     document.getElementById("person-modal").addEventListener("click", e => { if (e.target.id === "person-modal") e.target.classList.add("hidden"); });
 
     // Load data/ancestry.json and boot!
-    Promise.all(["data/ancestry.json","data/history.json?v=20261224"].map(u=>fetch(u).then(r=>{if(!r.ok)throw new Error("HTTP "+r.status);return r.json()})))
-      .then(([archive,hist])=>{
+    Promise.all(["data/ancestry.json","data/history.json?v=20261224","data/registers.json?v=11"].map(u=>fetch(u).then(r=>{if(!r.ok)throw new Error("HTTP "+r.status);return r.json()})))
+      .then(([archive,hist,registers])=>{
+          // Add historical source pages without changing the original family files.
+          hist.images.push(...registers.images);
+          hist.citations.push(...registers.citations);
+          Object.assign(hist.meta,registers.meta);
+          const morton=archive.people.find(p=>p.id==="P014");
+          if(morton){
+            morton.status="Birth year disputed";
+            morton.birth_date="c. 1920–21 (disputed)";
+            morton.bio="The 1940 census, sheet 1B, lines 57–60, lists Morton as 19 and Murray as 13. The old tree gives 1925 for Morton. Check a birth record before treating either date as certain.";
+          }
+          for (const pid of ["P028","P029"]) {
+            const patch=hist.updates[pid];
+            if(patch?.bio)patch.bio=patch.bio.replace("Evidence that they were Murray’s parents is still missing.","The 1940 census places Murray with Isadore and Beatrice. No surname before marriage appears for Beatrice on that page.");
+          }
           Object.assign(archive.meta,hist.meta);
           Object.assign(archive.layouts,hist.layouts);
           for(const person of archive.people){
