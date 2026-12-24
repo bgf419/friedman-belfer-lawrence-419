@@ -1,0 +1,724 @@
+{
+  "meta": {
+    "edition": "V12 · The Tiffany Street household",
+    "total_people": 514,
+    "total_records": 556
+  },
+  "records": [
+    {
+      "id": "R537",
+      "key": "directory",
+      "person": "Samuel Nadel",
+      "date": "1917",
+      "archive": "Trow’s Manhattan and Bronx general directory · printed p. 1453, column 3",
+      "type": "Directory",
+      "summary": "The listing under Nadel, with one l, places Samuel, a presser, at the same Tiffany Street address as the later affidavit and the 1920 census. Other men of the same name appear on the page.",
+      "citation": "Trow’s Manhattan and Bronx general directory · printed p. 1453, column 3",
+      "url": "https://archive.org/details/trowsgeneraldire1917trow/page/n1432/mode/1up",
+      "profiles": [
+        "F12S",
+        "P029"
+      ],
+      "tier": "Direct Verified",
+      "place": "Bronx, NY",
+      "branch": "friedman"
+    },
+    {
+      "id": "R538",
+      "key": "affidavit",
+      "person": "Isidor Friedman and Beatrice Nadell",
+      "date": "1919-12-18",
+      "archive": "NYC Municipal Archives · Bronx license 6577 · affidavit, PDF p. 3",
+      "type": "Sworn affidavit",
+      "summary": "Both signed the affidavit. The groom was 27, a tailor born in Russian Poland. His parents were Morris Friedman and Pearl. The bride was 19, an embroiderer born in Russia. She named Samuel Nadell and Rose. Samuel’s birthplace was corrected to Austria. Both maternal surnames are difficult to read.",
+      "citation": "NYC Municipal Archives · Bronx license 6577 · affidavit, PDF p. 3",
+      "url": "https://a860-historicalvitalrecords.nyc.gov/search",
+      "profiles": [
+        "P028",
+        "P029",
+        "F12M",
+        "F12P",
+        "F12S",
+        "F12R"
+      ],
+      "tier": "Direct Verified",
+      "place": "Bronx, NY",
+      "branch": "friedman"
+    },
+    {
+      "id": "R539",
+      "key": "return",
+      "person": "Isidor Friedman and Beatrice Nadell",
+      "date": "1920-01-06",
+      "archive": "NYC Municipal Archives · Bronx license 6577 · marriage return, PDF p. 2",
+      "type": "Marriage return",
+      "summary": "The return places the wedding on West 79th Street in Manhattan. The borough of issue and the borough of the ceremony differ. The return and affidavit belong to the same license file.",
+      "citation": "NYC Municipal Archives · Bronx license 6577 · marriage return, PDF p. 2",
+      "url": "https://a860-historicalvitalrecords.nyc.gov/search",
+      "profiles": [
+        "P028",
+        "P029"
+      ],
+      "tier": "Direct Verified",
+      "place": "Manhattan, NY",
+      "branch": "friedman"
+    },
+    {
+      "id": "R540",
+      "key": "certificate",
+      "person": "Isidor Friedman and Beatrice Nadell",
+      "date": "1920-01-06",
+      "archive": "NYC Municipal Archives · Manhattan marriage certificate 1633 · both sides",
+      "type": "Marriage certificate",
+      "summary": "The health certificate agrees with the license return on the couple, ceremony date and place. The bride’s signature in the license file resolves the unusual first letter in the city’s marriage index.",
+      "citation": "NYC Municipal Archives · Manhattan marriage certificate 1633 · both sides",
+      "url": "https://a860-historicalvitalrecords.nyc.gov/search",
+      "profiles": [
+        "P028",
+        "P029",
+        "F12M",
+        "F12P",
+        "F12S",
+        "F12R"
+      ],
+      "tier": "Direct Verified",
+      "place": "Manhattan, NY",
+      "branch": "friedman"
+    },
+    {
+      "id": "R541",
+      "key": "tiffany",
+      "person": "Samuel and Rachel Nadell with Isidor and Beatrice Friedman",
+      "date": "January 1920",
+      "archive": "NARA · T625, roll 1138 · Bronx ED 295 · sheet 31A, lines 33–36",
+      "type": "Census schedule",
+      "summary": "Samuel, 58, an Austrian-born presser, and Rachel, 46, born in Russia, lived with daughter Beatrice, 19, and son-in-law Isidor, 27, a tailor from Poland. The schedule gives Yiddish for all four. The reported naturalization year of 1919 is a clue. The schedule names Rachel as wife and does not identify her as Beatrice’s mother.",
+      "citation": "NARA · T625, roll 1138 · Bronx ED 295 · sheet 31A, lines 33–36",
+      "url": "https://archive.org/details/14thcensusofpopu1138unit/page/n105/mode/1up",
+      "profiles": [
+        "P028",
+        "P029",
+        "F12S",
+        "F12X",
+        "F12R"
+      ],
+      "tier": "Direct Verified",
+      "place": "Bronx, NY",
+      "branch": "friedman"
+    },
+    {
+      "id": "R542",
+      "key": "soundex",
+      "person": "Nadell household",
+      "date": "1920",
+      "archive": "NARA · New York Soundex M1578, roll 574 · frame 250 · N340",
+      "type": "Census index",
+      "summary": "The index card locates the household on the Bronx schedule. Both sources describe one enumeration.",
+      "citation": "NARA · New York Soundex M1578, roll 574 · frame 250 · N340",
+      "url": "https://archive.org/details/soundex1920ny574/page/n250/mode/1up",
+      "profiles": [
+        "P028",
+        "P029",
+        "F12S",
+        "F12X"
+      ],
+      "tier": "Indexed record",
+      "place": "Bronx, NY",
+      "branch": "friedman"
+    },
+    {
+      "id": "R543",
+      "key": "lillian",
+      "person": "Lillian Friedman",
+      "date": "1921-10-25",
+      "archive": "New York City Clerk · Manhattan, vol. 14 · bride index, frame 613",
+      "type": "Marriage license index",
+      "summary": "Lillian Friedman appears near the foot of the page under license 34299. Compare the number and date in the groom index.",
+      "citation": "New York City Clerk · Manhattan, vol. 14 · bride index, frame 613",
+      "url": "https://archive.org/details/NYC_Marriage_Index_Manhattan_1921/page/n613/mode/1up",
+      "profiles": [
+        "F12L",
+        "F12C",
+        "P028"
+      ],
+      "tier": "Indexed record",
+      "place": "Manhattan, NY",
+      "branch": "friedman"
+    },
+    {
+      "id": "R544",
+      "key": "charles",
+      "person": "Charles Wood",
+      "date": "1921-10-25",
+      "archive": "New York City Clerk · Manhattan, vol. 14 · groom index, frame 1870",
+      "type": "Marriage license index",
+      "summary": "Charles Wood appears under the same license 34299. The health certificate has a different number and date.",
+      "citation": "New York City Clerk · Manhattan, vol. 14 · groom index, frame 1870",
+      "url": "https://archive.org/details/NYC_Marriage_Index_Manhattan_1921/page/n1870/mode/1up",
+      "profiles": [
+        "F12L",
+        "F12C",
+        "P028"
+      ],
+      "tier": "Indexed record",
+      "place": "Manhattan, NY",
+      "branch": "friedman"
+    },
+    {
+      "id": "R545",
+      "key": "woodmarriage",
+      "person": "Charles Wood and Lillian Friedman",
+      "date": "1921-11-10",
+      "archive": "NYC Department of Health · Manhattan certificate 30122 · public index",
+      "type": "Marriage certificate index",
+      "summary": "The same marriage number pairs both names. The original may give both parents of Lillian. Compare those names with Morris and Pearl on Isidor’s affidavit. Only the index has been read.",
+      "citation": "NYC Department of Health · Manhattan certificate 30122 · public index",
+      "url": "https://data.cityofnewyork.us/resource/j62e-7maa.json?county=MANHATTAN&year=1921&number=30122",
+      "profiles": [
+        "F12L",
+        "F12C",
+        "P028",
+        "F12M",
+        "F12P"
+      ],
+      "tier": "Indexed record",
+      "place": "Manhattan, NY",
+      "branch": "friedman"
+    },
+    {
+      "id": "R546",
+      "key": "pearl",
+      "person": "Charles and Lillian Wood with Pearl Friedman",
+      "date": "1940",
+      "archive": "NARA · T627, roll 2652 · ED 31-1174 · sheet 13A, household 533, lines 23–25",
+      "type": "Census schedule",
+      "summary": "The enumerator lists Charles, 47, Lillian, 39, and Pearl Friedman, 70, a widow, as Charles’s mother-in-law. All three were born in Poland. This places a Pearl Friedman in Lillian’s family. The identity of the Pearl named by Isidor still needs a second parent or a town match.",
+      "citation": "NARA · T627, roll 2652 · ED 31-1174 · sheet 13A, household 533, lines 23–25",
+      "url": "https://catalog.archives.gov/medialz/census-1940/T627/NY/m-t0627-02652/m-t0627-02652-00206.jpg",
+      "profiles": [
+        "F12L",
+        "F12C",
+        "F12P",
+        "P028"
+      ],
+      "tier": "Direct Verified",
+      "place": "Manhattan, NY",
+      "branch": "friedman"
+    },
+    {
+      "id": "R547",
+      "key": "isadore",
+      "person": "Isadore Friedman",
+      "date": "1942",
+      "archive": "NARA · RG 147 · New York City · U1755 · film 2283760, frames 5358–59",
+      "type": "Draft registration",
+      "summary": "Isadore gave July 15, 1891, Poland. His address and telephone match Murray’s 1946 card naming his father. Isadore called Charles Wood his brother. The 1919 groom’s age implies a slightly later birth. No town appears on this card.",
+      "citation": "NARA · RG 147 · New York City · U1755 · film 2283760, frames 5358–59",
+      "url": "https://catalog.archives.gov/id/501301358",
+      "profiles": [
+        "P028",
+        "P010",
+        "F12L",
+        "F12C"
+      ],
+      "tier": "Direct Verified",
+      "place": "Manhattan, NY",
+      "branch": "friedman"
+    },
+    {
+      "id": "R548",
+      "key": "woodcard",
+      "person": "Charles Wood",
+      "date": "1942",
+      "archive": "NARA · RG 147 · New York City · film 2369062, frames 2420–21",
+      "type": "Draft registration",
+      "summary": "Charles named Isidore Friedman as his contact. Their businesses were a few doors apart on Amsterdam Avenue. Charles’s birthplace appears to read Mlava, Poland, now Mława. This gives us a town to check for Charles only.",
+      "citation": "NARA · RG 147 · New York City · film 2369062, frames 2420–21",
+      "url": "https://catalog.archives.gov/id/501771404",
+      "profiles": [
+        "F12L",
+        "F12C",
+        "P028"
+      ],
+      "tier": "Direct Verified",
+      "place": "Manhattan, NY",
+      "branch": "friedman"
+    },
+    {
+      "id": "R549",
+      "key": "wood1950",
+      "person": "Charles and Lillian Wood",
+      "date": "1950",
+      "archive": "NARA · New York County ED 31-1049 · sheet 4, household 35, lines 14–16",
+      "type": "Census schedule",
+      "summary": "The Woods still occupied the same apartment as on Charles’s 1942 card. A son born in New York appears on the following line. His age needs a second source. This branch depends on confirming Lillian’s relationship to Isadore.",
+      "citation": "NARA · New York County ED 31-1049 · sheet 4, household 35, lines 14–16",
+      "url": "https://nara-1950-census.s3.amazonaws.com/1950census/43290879-New_York/43290879-New_York-105361/43290879-New_York-105361-0004.jpg",
+      "profiles": [
+        "F12L",
+        "F12C",
+        "P028"
+      ],
+      "tier": "Direct Verified",
+      "place": "Manhattan, NY",
+      "branch": "friedman"
+    },
+    {
+      "id": "R550",
+      "key": "nadel-declarations",
+      "person": "Samuel Nadel and Sam Nadel",
+      "date": "1914–1927",
+      "archive": "German Genealogy Group · Bronx declarations of intention · vol. 29, entry 385 and vol. 72, entry 124",
+      "type": "Declaration index",
+      "summary": "Two candidates for the presser. Check each against Tiffany Street, Austria and the apparent 1917 first papers date. A name match alone cannot establish a town.",
+      "citation": "German Genealogy Group · Bronx declarations of intention · vol. 29, entry 385 and vol. 72, entry 124",
+      "url": "https://www.germangenealogygroup.com/records-search/naturalizations.php",
+      "profiles": [
+        "F12S",
+        "P029"
+      ],
+      "tier": "Probable / Contextual",
+      "place": "Bronx, NY",
+      "branch": "friedman"
+    },
+    {
+      "id": "R551",
+      "key": "isidor-index",
+      "person": "Isidor Friedman",
+      "date": "1919-12-02",
+      "archive": "NARA · SDNY · M1972 · petition 30067, vol. 121",
+      "type": "Naturalization index",
+      "summary": "The year agrees with the census report, but the card suggests a birth in 1894. Check the address and occupation before attributing this petition.",
+      "citation": "NARA · SDNY · M1972 · petition 30067, vol. 121",
+      "url": "https://catalog.archives.gov/id/60497697",
+      "profiles": [
+        "P028"
+      ],
+      "tier": "Probable / Contextual",
+      "place": "Manhattan, NY",
+      "branch": "friedman"
+    },
+    {
+      "id": "R552",
+      "key": "bronx-archive",
+      "person": "Samuel Nadel",
+      "date": "1915–1925",
+      "archive": "Bronx County Clerk · Archives Department",
+      "type": "Archive guide",
+      "summary": "The clerk can search declarations that have no completed naturalization online. The 1915 and 1925 state census schedules offer another way to identify additional children.",
+      "citation": "Bronx County Clerk · Archives Department",
+      "url": "https://www.nycourts.gov/courts/12th-judicial-district/bronx-county-clerks-office/bronx-county-clerks-office-archives-department",
+      "profiles": [
+        "F12S",
+        "P029"
+      ],
+      "tier": "Research guide",
+      "place": "Bronx, NY",
+      "branch": "friedman"
+    },
+    {
+      "id": "R553",
+      "key": "korn1940",
+      "person": "Leon and Frieda Kornreich with David Werner",
+      "date": "1940-04-04",
+      "archive": "NARA · T627, roll 2600 · Kings ED 24-2087B · sheet 4B, household 83, lines 56–60",
+      "type": "Census schedule",
+      "summary": "The original sheet extends the earlier family transcription in R018. The fifth line appears to read David Werner, 37, single, Polish-born, brother-in-law. He and Leon worked as waiters. Leon and Frieda were both reported naturalized.",
+      "citation": "NARA · T627, roll 2600 · Kings ED 24-2087B · sheet 4B, household 83, lines 56–60",
+      "url": "https://catalog.archives.gov/medialz/census-1940/T627/NY/m-t0627-02600/m-t0627-02600-00938.jpg",
+      "profiles": [
+        "P020",
+        "P021",
+        "P085"
+      ],
+      "tier": "Direct Verified",
+      "place": "Brooklyn, NY",
+      "branch": "kornreich"
+    },
+    {
+      "id": "R554",
+      "key": "regina",
+      "person": "Regina Werner and the Kornreich household",
+      "date": "April 1950",
+      "archive": "NARA · Kings ED 24-2667 · sheet 10, line 1 · continuation of household 72 on sheet 9",
+      "type": "Census continuation",
+      "summary": "The first row continues the preceding household in apartment 2A. Regina, whose surname looks like Weaner, is 69, born in Austria, and described as mother-in-law. The apparent married entry conflicts with the family’s account of Solomon’s death. The page gives no maiden name.",
+      "citation": "NARA · Kings ED 24-2667 · sheet 10, line 1 · continuation of household 72 on sheet 9",
+      "url": "https://nara-1950-census.s3.amazonaws.com/1950census/43290879-New_York/43290879-New_York-014435/43290879-New_York-014435-0011.jpg",
+      "profiles": [
+        "P033",
+        "P032",
+        "P020",
+        "P021"
+      ],
+      "tier": "Direct Verified",
+      "place": "Brooklyn, NY",
+      "branch": "kornreich"
+    },
+    {
+      "id": "R555",
+      "key": "ben",
+      "person": "Ben Kornreich",
+      "date": "1950-01-24",
+      "archive": "NARA · EDNY · certificate 6853766 · petition 470900",
+      "type": "Naturalization card",
+      "summary": "Ben gave March 6, 1901 as his birth date and the same building as Leo and Frieda. His card gives no apartment. It does not demonstrate that he was Leo’s brother Benny or that he was the groom in R491.",
+      "citation": "NARA · EDNY · certificate 6853766 · petition 470900",
+      "url": "https://catalog.archives.gov/id/73107948",
+      "profiles": [
+        "P096",
+        "P020"
+      ],
+      "tier": "Probable / Contextual",
+      "place": "Brooklyn, NY",
+      "branch": "kornreich"
+    },
+    {
+      "id": "R556",
+      "key": "drucker",
+      "person": "Victor and Celia Drucker with a Frank cousin",
+      "date": "1940",
+      "archive": "NARA · Kings ED 24-2087B · sheet 4A, lines 1–5",
+      "type": "Census schedule",
+      "summary": "The household includes two sons and a 30-year-old Polish-born cousin whose name appears to be Shirley Frank. Compare her with the family chart before assigning parents. This is the page immediately before Leon’s family on sheet 4B.",
+      "citation": "NARA · Kings ED 24-2087B · sheet 4A, lines 1–5",
+      "url": "https://catalog.archives.gov/medialz/census-1940/T627/NY/m-t0627-02600/m-t0627-02600-00937.jpg",
+      "profiles": [
+        "A33",
+        "A34",
+        "SF"
+      ],
+      "tier": "Direct Verified",
+      "place": "Brooklyn, NY",
+      "branch": "kornreich"
+    }
+  ],
+  "amend": {
+    "R042": {
+      "summary": "Frieda, 31, was admitted on November 29, 1932. Her signed card gives certificate 3622485. Petition 167515 is the index reading. Use the certificate to verify the handwriting. Her age and Eastern Parkway address agree with the later household.",
+      "url": "https://catalog.archives.gov/id/73107640",
+      "profiles": [
+        "P021"
+      ],
+      "key": "updateR042",
+      "tier": "Indexed record",
+      "archive": "NARA · EDNY naturalization index · certificate 3622485",
+      "citation": "NARA · EDNY naturalization index · certificate 3622485",
+      "type": "Signed naturalization card"
+    },
+    "R043": {
+      "summary": "Unassigned same-name declaration. The April 1940 census already reports Leon as naturalized. No evidence connects this December filing with the family. Check the original before use.",
+      "url": "https://www.germangenealogygroup.com/records-search/naturalizations.php",
+      "profiles": [
+        "P020"
+      ],
+      "key": "updateR043",
+      "tier": "Probable / Contextual",
+      "type": "Declaration index · unresolved"
+    },
+    "R044": {
+      "summary": "Excluded from the family timeline. The December 14, 1943 card gives age 60 for Leo. The family’s Leon would have been 47 and was reported naturalized in 1940. The name match is insufficient.",
+      "url": "https://catalog.archives.gov/id/73107853",
+      "profiles": [
+        "P020"
+      ],
+      "key": "updateR044",
+      "tier": "Probable / Contextual",
+      "archive": "NARA · EDNY · certificate 5727942 · petition 390736",
+      "citation": "NARA · EDNY · certificate 5727942 · petition 390736",
+      "type": "Rejected match"
+    },
+    "R171": {
+      "summary": "Leon, age 30, was admitted on August 31, 1926, certificate 2353382. His Southern District declaration 108618 dates to May 27, 1922. This fits the year 1896, but the card gives no town. Check the full petition against Szczawne and March 15.",
+      "url": "https://catalog.archives.gov/id/73108366",
+      "profiles": [
+        "P020"
+      ],
+      "key": "updateR171",
+      "tier": "Probable / Contextual",
+      "archive": "NARA · EDNY naturalization index · petition 60348",
+      "citation": "NARA · EDNY naturalization index · petition 60348",
+      "type": "Signed naturalization card"
+    },
+    "R420": {
+      "summary": "Prioritize Frieda’s 1932 certificate 3622485 and Leon’s 1926 petition 60348. Compare birth dates, place, vessel, witnesses and travel dates. The 1943 card R044 is inconsistent with this family.",
+      "url": "https://www.archives.gov/philadelphia",
+      "profiles": [
+        "P020",
+        "P021"
+      ],
+      "key": "updateR420",
+      "tier": "Research guide"
+    },
+    "R476": {
+      "summary": "The indexed first name reads “geatrice.” She signed Beatrice Nadell in the original license file. The city records and census jointly document the wedding couple. The final link to Murray is still being tested."
+    },
+    "R018": {
+      "summary": "The family’s 1940 census citation is confirmed. The original adds a fifth person, apparently David Werner, Leon’s brother-in-law. See the full page and lines 56–60 in the new census entry.",
+      "url": "https://catalog.archives.gov/medialz/census-1940/T627/NY/m-t0627-02600/m-t0627-02600-00938.jpg",
+      "profiles": [
+        "P020",
+        "P021",
+        "P085"
+      ],
+      "key": "updateR018"
+    },
+    "R498": {
+      "summary": "The two sides of the Bronx license index agree on 6577, December 18, 1919. The original affidavit now confirms both signatures. See R538–R540."
+    },
+    "R499": {
+      "summary": "The two sides of the Bronx license index agree on 6577, December 18, 1919. The original affidavit now confirms both signatures. See R538–R540."
+    },
+    "R001": {
+      "summary": "The Kornreich couple and two children occupy the closing four lines of sheet 9. Continue to the first line of sheet 10 for Regina, recorded as mother-in-law. The sampled row for Leo reports 22 years of marriage, consistent with 1928.",
+      "url": "https://nara-1950-census.s3.amazonaws.com/1950census/43290879-New_York/43290879-New_York-014435/43290879-New_York-014435-0010.jpg",
+      "profiles": [
+        "P020",
+        "P021",
+        "P033"
+      ],
+      "key": "updateR001"
+    }
+  },
+  "people": [
+    {
+      "id": "F12M",
+      "name": "Morris Friedman",
+      "sex": "M",
+      "gen": 4,
+      "branch": "friedman",
+      "birth_date": "",
+      "birth_place": "Russian Poland · affidavit",
+      "death_date": "",
+      "death_place": "",
+      "living": null,
+      "status": "Relationship under review",
+      "occupation": "",
+      "parents": [],
+      "spouses": [],
+      "bio": "Isidor named Morris as his father in his 1919 affidavit. The connection to Murray’s family remains conditional on identifying the couple across the 1920 and 1940 households.",
+      "tip": "Possible father",
+      "compare": [
+        "P028",
+        "F12P"
+      ]
+    },
+    {
+      "id": "F12P",
+      "name": "Pearl Friedman",
+      "sex": "F",
+      "gen": 4,
+      "branch": "friedman",
+      "birth_date": "",
+      "birth_place": "Russian Poland · affidavit",
+      "death_date": "",
+      "death_place": "",
+      "living": null,
+      "status": "Relationship under review",
+      "occupation": "",
+      "parents": [],
+      "spouses": [],
+      "bio": "Isidor named Pearl as his mother. Her maiden name may read Lichner. A widowed Pearl Friedman, 70, lived with Lillian and Charles Wood in 1940. These may be the same woman. No birth date from the second record has been assigned.",
+      "tip": "Possible mother",
+      "compare": [
+        "P028",
+        "F12M",
+        "F12L"
+      ]
+    },
+    {
+      "id": "F12S",
+      "name": "Samuel Nadell",
+      "sex": "M",
+      "gen": 4,
+      "branch": "friedman",
+      "birth_date": "c. 1861–62",
+      "birth_place": "Austria",
+      "death_date": "",
+      "death_place": "",
+      "living": null,
+      "status": "Relationship under review",
+      "occupation": "Men’s clothing presser",
+      "parents": [],
+      "spouses": [
+        "F12X"
+      ],
+      "bio": "Father of the bride Beatrice Nadell according to her affidavit. The directory spells his name Nadel. His age and birthplace come from the 1920 census. The connection to the later Friedman family needs a child’s vital record.",
+      "tip": "Possible father",
+      "compare": [
+        "P029",
+        "F12R"
+      ]
+    },
+    {
+      "id": "F12R",
+      "name": "Rose (surname open)",
+      "sex": "F",
+      "gen": 4,
+      "branch": "friedman",
+      "birth_date": "",
+      "birth_place": "Russia · affidavit",
+      "death_date": "",
+      "death_place": "",
+      "living": null,
+      "status": "Relationship under review",
+      "occupation": "",
+      "parents": [],
+      "spouses": [],
+      "bio": "Beatrice’s marriage affidavit names Rose, born in Russia. Her surname looks like Pregosher or Prigosher. No independent source has established the spelling or whether she was also known as Rachel.",
+      "tip": "Possible mother",
+      "compare": [
+        "P029",
+        "F12S",
+        "F12X"
+      ]
+    },
+    {
+      "id": "F12X",
+      "name": "Rachel Nadell",
+      "sex": "F",
+      "gen": 4,
+      "branch": "friedman",
+      "birth_date": "c. 1873–74",
+      "birth_place": "Russia",
+      "death_date": "",
+      "death_place": "",
+      "living": null,
+      "status": "Relationship under review",
+      "occupation": "",
+      "parents": [],
+      "spouses": [
+        "F12S"
+      ],
+      "bio": "Samuel’s wife was 46 in the Bronx census. The relationship column describes her position relative to the head of household. It does not say whether she was the mother of Beatrice.",
+      "tip": "Wife in 1920",
+      "compare": [
+        "F12R",
+        "P029"
+      ]
+    },
+    {
+      "id": "F12L",
+      "name": "Lillian Friedman Wood",
+      "sex": "F",
+      "gen": 3,
+      "branch": "friedman",
+      "birth_date": "c. 1900–01",
+      "birth_place": "Poland",
+      "death_date": "",
+      "death_place": "",
+      "living": null,
+      "status": "Relationship under review",
+      "occupation": "",
+      "parents": [],
+      "spouses": [
+        "F12C"
+      ],
+      "bio": "The New York marriage indexes pair Lillian Friedman with Charles Wood. The 1940 census identifies Pearl Friedman as Charles’s mother-in-law. His reciprocal draft contact with Isadore makes Lillian a plausible sister of Isadore. Her parents need confirmation.",
+      "tip": "Possible sister",
+      "compare": [
+        "P028",
+        "F12P"
+      ],
+      "possibleParents": [
+        "F12P"
+      ]
+    },
+    {
+      "id": "F12C",
+      "name": "Charles Wood",
+      "sex": "M",
+      "gen": 3,
+      "branch": "friedman",
+      "birth_date": "1893 · draft card",
+      "birth_place": "Mlava, Poland · tentative reading",
+      "death_date": "",
+      "death_place": "",
+      "living": null,
+      "status": "Relationship under review",
+      "occupation": "Self-employed",
+      "parents": [],
+      "spouses": [
+        "F12L"
+      ],
+      "bio": "Charles named Isidore as his contact. Isadore called Charles his brother. The marriage and census evidence suggest the word may have meant brother-in-law. The draft birthplace belongs to Charles.",
+      "tip": "In-law hypothesis",
+      "compare": [
+        "P028"
+      ]
+    }
+  ],
+  "updates": {
+    "P028": {
+      "birth_date": "1891-07-15",
+      "bio": "Isadore gave July 15, 1891 and Poland on his draft card. The address and telephone agree with Murray’s 1946 registration. The 1940 schedule shows the tailor and his wife Beatrice with sons Morton and Murray. An earlier couple match by name, occupation, age range and birth countries, though the groom’s age is off by about a year. Morris and Pearl are candidate parents.",
+      "possibleParents": [
+        "F12M",
+        "F12P"
+      ],
+      "compare": [
+        "F12L",
+        "F12C"
+      ]
+    },
+    "P029": {
+      "bio": "Beatrice lived with Isadore and their two sons in 1940. Beatrice Nadell signed the December 1919 affidavit in her own name. The newlyweds then appear with her father Samuel on Tiffany Street. This is a strong match to the later couple. Confirm with a record that names Murray and his mother’s birth surname together.",
+      "possibleParents": [
+        "F12S",
+        "F12R"
+      ],
+      "compare": [
+        "F12X"
+      ]
+    },
+    "P020": {
+      "bio": "The marriage notices place Leibe Kornreich in Szczawne, born 1896. The family book gives March 15. The 1940 household reports naturalization. The 1943 Leo card gives an incompatible age. Leon’s 1926 card fits the year, pending a birthplace and birth date match."
+    },
+    "P021": {
+      "bio": "The book, headstone and Bukowsko indexes favor 29 December 1900. Social Security summaries R040 and R041 give 27 December. Freida Werner is named with Szloma Werner and Ryfka Ames. The 1928 notices pair her with Leibe Kornreich. The exact village, her mother’s civil name and the arrival date remain open. The 1940 and 1950 households add evidence for David and Regina respectively."
+    },
+    "P033": {
+      "bio": "Regina, 69, is listed as mother-in-law on the continuation of Leo’s 1950 household. This supports the family account of Frieda’s mother. The schedule cannot resolve the Ryfka Ames entry in the Bukowsko birth index. Compare both pages 41 A and 41b and check the conflicting marital status."
+    },
+    "P085": {
+      "bio": "The family tree places David’s birth in Brzozowiec in 1903. The 1940 Brooklyn census appears to name David Werner, 37, as Leon’s brother-in-law and a waiter. In 1950 the family tree associates him with diamond polishing in the Bronx."
+    },
+    "P096": {
+      "bio": "The family book names a brother Benny. A Ben Kornreich gave the same building as Leo on his 1950 naturalization card, but the connection needs a family record. Bernard in the Drucker household has a different reported age."
+    }
+  },
+  "audit": [
+    {
+      "severity": "CHECK",
+      "person": "Beatrice Nadell and Isidor Friedman",
+      "issue": "The marriage is documented. The link to Murray’s parents is a strong inference.",
+      "fix": "Find Beatrice’s birth surname on a record that names her son. Dashed lines indicate proposed parentage."
+    },
+    {
+      "severity": "CHECK",
+      "person": "Leon Kornreich",
+      "issue": "Petition 390736 in 1943 concerns a man aged 60. The family’s Leon would have been 47.",
+      "fix": "Removed from the timeline. Test the 1926 petition 60348 using the actual birth date and place."
+    }
+  ],
+  "events": [
+    {
+      "year": "1919-12-18",
+      "branch": "friedman",
+      "title": "Isidor and Beatrice sign the Bronx affidavit",
+      "desc": "The bride signs Beatrice Nadell. The link to the later household is probable."
+    },
+    {
+      "year": "1920-01-06",
+      "branch": "friedman",
+      "title": "A Manhattan wedding",
+      "desc": "The newlyweds were enumerated on Tiffany Street in the Bronx that January."
+    },
+    {
+      "year": "1942",
+      "branch": "friedman",
+      "title": "Two draft cards name each other",
+      "desc": "Isadore Friedman and Charles Wood each gave the other as the person who would know his address."
+    }
+  ]
+}

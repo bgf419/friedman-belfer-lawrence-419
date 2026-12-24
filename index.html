@@ -186,7 +186,7 @@
   <div id="loading-splash" class="fixed inset-0 z-50 flex flex-col items-center justify-center gap-3 bg-[var(--background)]">
     <div class="w-10 h-10 rounded-full border-2 border-[var(--border)] border-t-[var(--primary)] animate-spin"></div>
     <div class="font-display text-lg font-semibold text-[var(--foreground)]">Friedman · Belfer · Lawrence</div>
-    <div class="text-xs text-[var(--muted-foreground)]">Loading 507 relatives, 83 portraits &amp; 536 research records…</div>
+    <div class="text-xs text-[var(--muted-foreground)]">Loading 514 profiles, 83 portraits &amp; 556 research records…</div>
   </div>
 
   <!-- STICKY FULL-WIDTH APP SHELL HEADER -->
@@ -201,14 +201,15 @@
           Friedman · Belfer · Lawrence
         </div>
         <div id="header-sub" class="text-[11px] text-[var(--muted-foreground)] truncate hidden sm:block">
-          7 generations from Brett · 507 People · 83 Portraits
+          7 generations from Brett · 514 People · 83 Portraits
         </div>
       </div>
     </div>
 
     <!-- Primary Navigation Tabs -->
     <nav class="flex items-center gap-1 overflow-x-auto no-scrollbar py-1" role="tablist" aria-label="Archive views">
-      <a class="fbl-more" href="registers.html">New records ↗</a>
+      <a class="fbl-more" href="evidence.html">New evidence →</a>
+      <a class="fbl-more" href="registers.html">Registers →</a>
       <a class="fbl-more" href="branches.html">Discoveries ↗</a>
       <a class="fbl-more" href="branches.html#cousins">Cousins ↗</a>
       <button class="tab-btn px-2.5 sm:px-3 py-1.5 rounded-lg text-xs font-semibold border border-transparent text-[var(--foreground)] hover:bg-[var(--accent)] whitespace-nowrap" data-tab="tree" data-active="true">
@@ -221,7 +222,7 @@
         Originals <span class="opacity-75 font-mono text-[11px]" id="nav-cnt-docs">(26)</span>
       </button>
       <button class="tab-btn px-2.5 sm:px-3 py-1.5 rounded-lg text-xs font-semibold border border-transparent text-[var(--foreground)] hover:bg-[var(--accent)] whitespace-nowrap" data-tab="records" data-active="false">
-        Records <span class="opacity-75 font-mono text-[11px]" id="nav-cnt-recs">(536)</span>
+        Records <span class="opacity-75 font-mono text-[11px]" id="nav-cnt-recs">(556)</span>
       </button>
       <button class="tab-btn px-2.5 sm:px-3 py-1.5 rounded-lg text-xs font-semibold border border-transparent text-[var(--foreground)] hover:bg-[var(--accent)] whitespace-nowrap" data-tab="timeline" data-active="false">
         Timeline
@@ -248,7 +249,7 @@
             Historical families (.ged)
           </a>
           <button id="btn-export-csv" class="block w-full text-left px-3 py-2 rounded-lg hover:bg-[var(--accent)] text-[var(--foreground)] font-medium">
-            Download 536 Records (.csv)
+            Download 556 Records (.csv)
           </button>
           <div class="border-t border-[var(--card-border)] my-1"></div>
           <button id="btn-export-photos" class="block w-full text-left px-3 py-2 rounded-lg hover:bg-[var(--accent)] text-[var(--foreground)]">
@@ -272,13 +273,13 @@
       <!-- View Selector Pills -->
       <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar max-w-full">
         <button class="pill-btn tree-mode-btn px-2.5 py-1 rounded-lg text-xs font-medium border border-[var(--border)] bg-[var(--content)] text-[var(--foreground)] whitespace-nowrap" data-mode="friedman_all" data-active="true">
-          Friedman · Kornreich · Bloom · Grover (277)
+          Friedman · Kornreich · Bloom · Grover (284)
         </button>
         <button class="pill-btn tree-mode-btn px-2.5 py-1 rounded-lg text-xs font-medium border border-[var(--border)] bg-[var(--content)] text-[var(--foreground)] whitespace-nowrap" data-mode="unified_all" data-active="false">
-          EVERYONE Unified (507)
+          EVERYONE Unified (514)
         </button>
         <button class="pill-btn tree-mode-btn px-2.5 py-1 rounded-lg text-xs font-medium border border-[var(--border)] bg-[var(--content)] text-[var(--foreground)] whitespace-nowrap" data-mode="pedigree" data-active="false">
-          Direct Pedigree (56)
+          Direct Pedigree (56 + 4 possible)
         </button>
         <button class="pill-btn tree-mode-btn px-2.5 py-1 rounded-lg text-xs font-medium border border-[var(--border)] bg-[var(--content)] text-[var(--foreground)] whitespace-nowrap" data-mode="belfer_all" data-active="false">
           All Belfer·Skop·Pozdnyakov (53)
@@ -287,7 +288,7 @@
           All Lawrence·Collins·Kemp UK (185)
         </button>
         <button class="pill-btn tree-mode-btn px-2.5 py-1 rounded-lg text-xs font-medium border border-[var(--border)] bg-[var(--content)] text-[var(--foreground)] whitespace-nowrap" data-mode="roster" data-active="false">
-          All 507 Roster
+          All 514 Roster
         </button>
       </div>
 
@@ -303,7 +304,7 @@
           Photos (83)
         </button>
         <select id="tree-branch-select" class="px-2 py-1 rounded-lg text-xs border border-[var(--border)] bg-[var(--content)] text-[var(--foreground)] focus:outline-none">
-          <option value="all">All 6 Lines (507)</option>
+          <option value="all">All 6 Lines (514)</option>
           <option value="friedman">Friedman</option>
           <option value="kornreich">Kornreich / Werner / Frank / Liebman</option>
           <option value="bloom">Bloom / Schechter / Molin</option>
@@ -446,7 +447,7 @@
     <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-4 sm:p-5 space-y-3" style="box-shadow: var(--shadow-sm);">
       <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2.5">
         <div class="flex flex-wrap items-center gap-2 flex-1 min-w-0">
-          <input id="rec-search" type="search" placeholder="Search 536 records (person, Barming, Matterdale, Kindertransport, Joutovsky, Eastern Pkwy)…"
+          <input id="rec-search" type="search" placeholder="Search 556 records (person, Barming, Matterdale, Kindertransport, Joutovsky, Eastern Pkwy)…"
             class="w-full sm:w-96 px-3.5 py-2 rounded-lg text-xs bg-[var(--content)] border border-[var(--border)] text-[var(--foreground)] placeholder:text-[var(--placeholder)] focus:outline-none focus:border-[var(--primary)]" />
           <select id="rec-archive-select" class="px-3 py-2 rounded-lg text-xs bg-[var(--content)] border border-[var(--border)] text-[var(--foreground)]">
             <option value="all">All Archives</option>
@@ -662,7 +663,7 @@
     const esc = s => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
     const trunc = (str, n) => !str ? "" : (str.length > n ? str.slice(0, n - 1) + "…" : str);
     const branchColor = b => (BRANCH_META[b] || BRANCH_META.self).color;
-    const isSecondaryStatus = s => ["Family chart","Family history","Parentage disputed","Family tradition","GEDCOM Cited", "Family Chronicle", "Research Lead", "Ancestry Member Tree (Parish Era)"].includes(s);
+    const isSecondaryStatus = s => ["Relationship under review","Family chart","Family history","Parentage disputed","Family tradition","GEDCOM Cited", "Family Chronicle", "Research Lead", "Ancestry Member Tree (Parish Era)"].includes(s);
     const genLabelShort = g => g === -1 ? "Next Gen (-1)" : `Gen ${g}`;
     function shortDates(p) {
       if (p.id === "P014" && p.status === "Birth year disputed") return "b. 1920–21?";
@@ -790,7 +791,7 @@
       const avatar = photo
         ? `<image href="${photo}" x="${cx - r}" y="${cy - r}" width="${r*2}" height="${r*2}" preserveAspectRatio="xMidYMid slice" clip-path="url(#av-${p.id})"/><circle cx="${cx}" cy="${cy}" r="${r}" fill="none" stroke="${col}" stroke-width="2"/>`
         : `<circle cx="${cx}" cy="${cy}" r="${r}" fill="color-mix(in srgb, ${col} 16%, var(--card))" stroke="${col}" stroke-width="1.8"/><text x="${cx}" y="${cy + 4.5}" text-anchor="middle" font-size="12" font-weight="700" fill="${col}">${esc(getInitials(p))}</text>`;
-      const sub = p.occupation ? trunc(p.occupation, 26) : trunc(p.birth_place || p.death_place || BRANCH_META[p.branch]?.short || "", 26);
+      const sub = p.tip || (p.occupation ? trunc(p.occupation, 26) : trunc(p.birth_place || p.death_place || BRANCH_META[p.branch]?.short || "", 26));
       const strokeCol = sel ? "var(--primary)" : (inSpot ? col : "var(--border)");
       const strokeW = sel ? 2.8 : (inSpot ? 1.9 : 1.15);
       return `
@@ -878,7 +879,7 @@
       Object.keys(posMap).forEach(cid => {
         const p = peopleById[cid];
         if (!p) return;
-        const pars = (p.parents || []).filter(pid => !!coords[pid]).sort();
+        const pars = (p.possibleParents || p.parents || []).filter(pid => !!coords[pid]).sort();
         if (!pars.length) return;
         const key = pars.join("+");
         if (!famGroups.has(key)) famGroups.set(key, { pars, kids: [] });
@@ -1130,7 +1131,7 @@
       const firstW = (baseName[0] || "").toLowerCase(), lastW = (baseName[baseName.length - 1] || "").toLowerCase();
       const recs = DATA.records.filter(r => {
         if (r.profiles?.includes(p.id) || p.research?.includes(r.id)) return true;
-        if (r.key) return false;
+        if (r.key || p.tip) return false;
         const hay = `${r.person} ${r.summary}`.toLowerCase();
         return firstW.length > 2 && lastW.length > 2 && hay.includes(firstW) && hay.includes(lastW);
       });
@@ -1185,6 +1186,9 @@
               </div>
             </div>
           ` : ""}
+          ${(p.tip || p.possibleParents || ["P020","P021","P033","P085","P096"].includes(p.id)) ? '<a class="fbl-more" href="evidence.html">Read the evidence and conflicts →</a>' : ""}
+          ${relChips("Possible parents · unconfirmed", (p.possibleParents || []).map(id=>peopleById[id]))}
+          ${relChips("People to compare", (p.compare || []).map(id=>peopleById[id]))}
           ${relChips("Parents", parents)}
           ${relChips("Spouse(s)", spouses)}
           ${relChips("Children", children)}
@@ -1883,7 +1887,7 @@
     document.getElementById("rec-archive-select").addEventListener("change", e => { state.recArchive = e.target.value; state.recLimit = 40; renderRecords(); });
     document.getElementById("rec-load-more").addEventListener("click", () => { state.recLimit += 60; renderRecords(); });
     document.getElementById("rec-load-all").addEventListener("click", () => { state.recLimit = DATA.records.length; renderRecords(); });
-    document.getElementById("btn-export-csv").addEventListener("click", () => downloadCsv(DATA.records, "friedman_ancestry_536_records.csv"));
+    document.getElementById("btn-export-csv").addEventListener("click", () => downloadCsv(DATA.records, "friedman_ancestry_556_records.csv"));
     document.getElementById("btn-export-filtered").addEventListener("click", () => downloadCsv(getFilteredRecords(), "friedman_ancestry_filtered_records.csv"));
     document.getElementById("btn-export-photos").addEventListener("click", () => {
       const blob = new Blob([JSON.stringify(customPhotos, null, 2)], { type: "application/json" });
@@ -1905,8 +1909,8 @@
     document.getElementById("person-modal").addEventListener("click", e => { if (e.target.id === "person-modal") e.target.classList.add("hidden"); });
 
     // Load data/ancestry.json and boot!
-    Promise.all(["data/ancestry.json","data/history.json?v=20261224","data/registers.json?v=11"].map(u=>fetch(u).then(r=>{if(!r.ok)throw new Error("HTTP "+r.status);return r.json()})))
-      .then(([archive,hist,registers])=>{
+    Promise.all(["data/ancestry.json","data/history.json?v=20261224","data/registers.json?v=11","data/evidence.json?v=12"].map(u=>fetch(u).then(r=>{if(!r.ok)throw new Error("HTTP "+r.status);return r.json()})))
+      .then(([archive,hist,registers,proof])=>{
           // Add historical source pages without changing the original family files.
           hist.images.push(...registers.images);
           hist.citations.push(...registers.citations);
@@ -1936,6 +1940,34 @@
           archive.audits.unshift(...hist.audit);
           hist.research.forEach((why,i)=>archive.gaps[i].why=why);
           archive.timeline=archive.timeline.filter(e=>!hist.replaceEvents.includes(e.year)).concat(hist.events).sort((a,b)=>a.year.localeCompare(b.year));
+          // Candidate edges are visible on the diagram but excluded from confirmed kinship traversal.
+          Object.assign(archive.meta,proof.meta);
+          for (const person of archive.people) Object.assign(person,proof.updates[person.id] || {});
+          archive.people.push(...proof.people);
+          for(const prefix of ["EXHAUSTIVE_FRIEDMAN","UNIFIED_ALL"]){
+            const pos=archive.layouts[prefix+"_POS"], base=pos.P028.row;
+            for(const pt of Object.values(pos))if(pt.row>=base-0.43)pt.row+=6.6;
+            for(const [id,col,offset] of [["F12L",4,2.2],["F12C",4,3.3],["F12M",5,1.1],["F12P",5,2.2],["F12S",5,3.3],["F12X",5,4.4],["F12R",5,5.5]]){
+              pos[id]={col,row:base+offset};
+            }
+            archive.layouts[prefix+"_SPOUSES"].push(["F12L","F12C"],["F12S","F12X"]);
+          }
+          const direct=archive.layouts.PEDIGREE_POS;
+          for (const point of Object.values(direct)) point.row+=2.5;
+          for (const [id,row] of [["F12M",0.45],["F12P",1.55],["F12S",2.65],["F12R",3.75]])direct[id]={col:5,row};
+          direct.P028.row=1.05;direct.P029.row=3.25;
+          archive.records.forEach(r=>Object.assign(r,proof.amend[r.id] || {}));
+          archive.records.unshift(...proof.records);
+          for(const field of ["tier","branch"]){
+            const totals={};
+            archive.records.forEach(row=>{totals[row[field]]=(totals[row[field]] || 0)+1});
+            archive.meta["counts_by_"+field]=totals;
+          }
+          archive.audits.unshift(...proof.audit);
+          Object.assign(archive.gaps[0],{branch:"Friedman and Nadell",priority:"HIGH",gap:"Does the 1919 bride appear as Murray’s mother under her birth surname?",why:"The wedding, 1920 census and two 1942 draft cards agree on important details. The 1940 schedule places Murray with the couple but omits the maiden name.",how_to_unlock:"Compare the name on Murray’s birth or extended marriage certificate with Beatrice Nadell. Check Lillian’s 1921 Manhattan certificate 30122 for Morris and Pearl, then compare Samuel’s Bronx declarations."});
+          for(const event of archive.timeline)event.desc=(event.desc||"").replace("; Leo Kornreich naturalizes (1943).",".");
+          archive.timeline.push(...proof.events);
+          archive.timeline.sort((a,b)=>a.year.localeCompare(b.year));
           return archive;
         })
       .then(json => {
