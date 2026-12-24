@@ -1,0 +1,2602 @@
+0 HEAD
+1 SOUR FRIEDMAN-FAMILY
+2 VERS 10.0
+1 GEDC
+2 VERS 5.5.1
+2 FORM LINEAGE-LINKED
+1 CHAR UTF-8
+0 @I9@ INDI
+1 NOTE P010 / Confirmed Primary. See source notes for unresolved relationships.
+1 NAME Murray Philip /Friedman/
+1 SEX M
+1 BIRT
+2 DATE 09 FEB 1927
+2 PLAC New York, NY
+1 DEAT
+2 DATE 31 MAR 2023
+2 PLAC Manalapan, Monmouth County, NJ
+1 FAMS @F4@
+1 FAMC @F8@
+1 SOUR @SR422@
+1 SOUR @SR421@
+0 @I10@ INDI
+1 NOTE P014 / Confirmed Family. See source notes for unresolved relationships.
+1 NAME Morton /Friedman/
+1 SEX M
+1 BIRT
+2 DATE 1925
+2 PLAC New York
+1 DEAT Y
+1 FAMC @F8@
+1 SOUR @SR425@
+0 @I12@ INDI
+1 NOTE P011 / Confirmed Primary. See source notes for unresolved relationships.
+1 NAME Estelle /Friedman/
+1 SEX F
+1 BIRT
+2 DATE 23 FEB 1932
+2 PLAC Brooklyn, Kings County, NY
+1 DEAT
+2 DATE (c. 2025–2026)
+2 PLAC New Jersey / New York
+1 FAMS @F4@
+1 FAMC @F11@
+0 @I14@ INDI
+1 NOTE P012 / Confirmed Primary. See source notes for unresolved relationships.
+1 NAME David /Bloom/
+1 SEX M
+1 BIRT
+2 DATE 24 DEC 1942
+2 PLAC Brooklyn, Kings County, NY
+1 DEAT
+2 DATE 10 MAY 2005
+2 PLAC Jackson Township, Ocean County, NJ (08527)
+1 FAMS @F5@
+1 FAMC @F12@
+0 @I16@ INDI
+1 NOTE P013 / Confirmed Primary. See source notes for unresolved relationships.
+1 NAME Carole Joyce /Bloom/
+1 SEX F
+1 BIRT
+2 DATE 09 DEC 1943
+2 PLAC Brooklyn, Kings County, NY
+1 DEAT
+2 DATE 07 FEB 2026
+2 PLAC New Jersey (buried Beth Israel Cemetery, Woodbridge, NJ)
+1 FAMS @F5@
+1 FAMC @F14@
+0 @I19@ INDI
+1 NOTE P028 / Confirmed Primary. See source notes for unresolved relationships.
+1 NAME Isidore /Friedman/
+1 SEX M
+1 BIRT
+2 DATE (c. 1891–1892)
+2 PLAC Poland
+1 DEAT
+2 PLAC New York
+1 FAMS @F8@
+1 SOUR @SR476@
+1 SOUR @SR498@
+1 SOUR @SR499@
+0 @I20@ INDI
+1 NOTE P029 / Confirmed Primary. See source notes for unresolved relationships.
+1 NAME Beatrice /Friedman/
+1 SEX F
+1 BIRT
+2 DATE (c. 1900–1901)
+2 PLAC Russia
+1 DEAT
+2 PLAC New York
+1 FAMS @F8@
+1 SOUR @SR421@
+1 SOUR @SR422@
+1 SOUR @SR476@
+1 SOUR @SR498@
+1 SOUR @SR499@
+0 @I21@ INDI
+1 NOTE P020 / Strong index match. See source notes for unresolved relationships.
+1 NAME Leibusch /Kornreich/
+1 SEX M
+1 BIRT
+2 DATE 15 MAR 1896
+2 PLAC Szczawne, Galicia · marriage notice
+1 DEAT
+2 DATE 01 AUG 1998
+2 PLAC Brooklyn, NY (ZIP 11229-2076, age 102)
+1 FAMS @F11@
+1 FAMC @F16@
+1 SOUR @SR405@
+1 SOUR @SR420@
+1 SOUR @SR413@
+1 SOUR @SR406@
+1 SOUR @SR416@
+1 SOUR @SR418@
+1 SOUR @SR419@
+1 SOUR @SR500@
+1 SOUR @SR501@
+0 @I22@ INDI
+1 NOTE P021 / Strong index match. See source notes for unresolved relationships.
+1 NAME Frieda /Kornreich/
+1 SEX F
+1 BIRT
+2 DATE 29 DEC 1900
+2 PLAC Brzezowiec in the certificate index · district unresolved
+1 DEAT
+2 DATE 15 MAR 2001
+2 PLAC Brooklyn, NY (ZIP 11229-2076, age 100)
+1 FAMS @F11@
+1 FAMC @F17@
+1 SOUR @SR404@
+1 SOUR @SR405@
+1 SOUR @SR420@
+1 SOUR @SR413@
+1 SOUR @SR416@
+1 SOUR @SR418@
+1 SOUR @SR419@
+1 SOUR @SR500@
+1 SOUR @SR501@
+0 @I23@ INDI
+1 NOTE P022 / Confirmed Primary. See source notes for unresolved relationships.
+1 NAME Meyer /Bloom/
+1 SEX M
+1 BIRT
+2 DATE 14 JAN 1915
+2 PLAC New York (lived Ramapo, Rockland Co. June 1915)
+1 DEAT
+2 DATE 05 JAN 1993
+2 PLAC Paterson, NJ (07501)
+1 FAMS @F12@
+1 FAMC @F18@
+1 SOUR @SR496@
+1 SOUR @SR497@
+0 @I24@ INDI
+1 NOTE P023 / Confirmed Primary. See source notes for unresolved relationships.
+1 NAME Golda 'Augusta' /Bloom/
+1 SEX F
+1 BIRT
+2 DATE (c. 1912–1914)
+2 PLAC Poland (family shtetl: Podhajec / Pidhaitsi)
+1 DEAT
+2 DATE 20 DEC 1990
+2 PLAC Long Beach, Nassau County, NY (11561)
+1 FAMS @F12@
+1 FAMC @F19@
+1 SOUR @SR410@
+1 SOUR @SR496@
+1 SOUR @SR497@
+0 @I25@ INDI
+1 NOTE P024 / Confirmed Primary. See source notes for unresolved relationships.
+1 NAME Arthur 'Buddy' Bernard /Grover/
+1 SEX M
+1 BIRT
+2 DATE 01 MAR 1912
+2 PLAC Brooklyn, Kings County, NY
+1 DEAT
+2 DATE 12 JAN 1964
+2 PLAC New York (buried New Montefiore Cemetery, West Babylon, NY)
+1 FAMS @F14@
+1 FAMC @F20@
+1 SOUR @SR474@
+1 SOUR @SR475@
+1 SOUR @SR502@
+0 @I26@ INDI
+1 NOTE P025 / Confirmed Primary. See source notes for unresolved relationships.
+1 NAME Ruth /Grover/
+1 SEX F
+1 BIRT
+2 DATE 08 SEP 1918
+2 PLAC Brooklyn, Kings County, NY
+1 DEAT
+2 DATE 09 JUL 1990
+2 PLAC Hollywood, Broward County, FL
+1 FAMS @F14@
+1 FAMC @F21@
+1 SOUR @SR474@
+1 SOUR @SR475@
+0 @I27@ INDI
+1 NOTE P030 / Ancestry GEDCOM Cited. See source notes for unresolved relationships.
+1 NAME Myloch /Kornreich/
+1 SEX M
+1 BIRT
+2 DATE (Unknown)
+2 PLAC Galicia, Austria (Sanok region, Poland)
+1 DEAT
+2 PLAC Galicia / Poland
+1 FAMS @F16@
+1 SOUR @SR414@
+1 SOUR @SR415@
+1 SOUR @SR405@
+0 @I28@ INDI
+1 NOTE P031 / Parentage disputed. See source notes for unresolved relationships.
+1 NAME Esther /Kornreich/
+1 SEX F
+1 BIRT
+2 DATE (c. 1865–1875)
+2 PLAC Galicia, Austria (Sanok region, Poland)
+1 DEAT Y
+1 FAMS @F16@
+1 FAMC @F22@
+1 SOUR @SR405@
+0 @I29@ INDI
+1 NOTE P032 / Ancestry GEDCOM Cited. See source notes for unresolved relationships.
+1 NAME Solomon /Werner/
+1 SEX M
+1 BIRT
+2 DATE (c. 1875–1880)
+2 PLAC Brzozowiec, Lesko District, Galicia (Poland)
+1 DEAT
+2 DATE 1916
+2 PLAC Poland (during WWI)
+1 FAMS @F17@
+1 SOUR @SR404@
+1 SOUR @SR416@
+1 SOUR @SR405@
+0 @I30@ INDI
+1 NOTE P033 / Name unresolved. See source notes for unresolved relationships.
+1 NAME Regina /Werner/
+1 SEX F
+1 BIRT
+2 DATE 04 APR 1880
+2 PLAC Galicia, Austria (Sanok / Lesko region, Poland)
+1 DEAT
+2 DATE 16 JUN 1956
+2 PLAC New York City, NY (buried New Montefiore Cemetery, West Babylon, NY)
+1 FAMS @F17@
+1 FAMC @F23@
+1 SOUR @SR404@
+1 SOUR @SR416@
+1 SOUR @SR405@
+1 SOUR @SR418@
+0 @I31@ INDI
+1 NOTE P034 / Ancestry GEDCOM Cited. See source notes for unresolved relationships.
+1 NAME Louis /Bloom/
+1 SEX M
+1 BIRT
+2 DATE ABT 1883
+2 PLAC Russia
+1 DEAT
+2 PLAC New York
+1 FAMS @F18@
+0 @I32@ INDI
+1 NOTE P035 / Ancestry GEDCOM Cited. See source notes for unresolved relationships.
+1 NAME Anna /Bloom/
+1 SEX F
+1 BIRT
+2 DATE ABT 1887
+2 PLAC Russia
+1 DEAT
+2 PLAC New York
+1 FAMS @F18@
+0 @I33@ INDI
+1 NOTE P038 / Ancestry GEDCOM Cited. See source notes for unresolved relationships.
+1 NAME Isaac /Schechter/
+1 SEX M
+1 BIRT
+2 DATE ABT 1885
+2 PLAC Poland (Podhajec / Pidhaitsi region)
+1 DEAT
+2 PLAC New York
+1 FAMS @F19@
+1 SOUR @SR410@
+0 @I34@ INDI
+1 NOTE P039 / Ancestry GEDCOM Cited. See source notes for unresolved relationships.
+1 NAME Anna /Schechter/
+1 SEX F
+1 BIRT
+2 DATE ABT 1885
+2 PLAC Poland (Podhajec / Pidhaitsi region)
+1 DEAT
+2 PLAC New York
+1 FAMS @F19@
+1 SOUR @SR410@
+0 @I35@ INDI
+1 NOTE P070 / Confirmed Primary. See source notes for unresolved relationships.
+1 NAME Irving /Grover/
+1 SEX M
+1 BIRT
+2 DATE 01 AUG 1885
+2 PLAC Pinsk, Russia (now Belarus)
+1 DEAT
+2 DATE 19 AUG 1950
+2 PLAC Brooklyn, NY (buried Montefiore Cemetery, Queens, NY)
+1 FAMS @F20@
+1 FAMC @F24@
+1 SOUR @SR408@
+1 SOUR @SR472@
+1 SOUR @SR482@
+1 SOUR @SR503@
+1 SOUR @SR510@
+1 SOUR @SR511@
+0 @I36@ INDI
+1 NOTE P071 / Confirmed Primary. See source notes for unresolved relationships.
+1 NAME Minnie /Grover/
+1 SEX F
+1 BIRT
+2 DATE (c. 1888–1890)
+2 PLAC Russia
+1 DEAT
+2 DATE (July 1954)
+2 PLAC Brooklyn, NY
+1 FAMS @F20@
+1 FAMC @F25@
+1 SOUR @SR472@
+1 SOUR @SR482@
+1 SOUR @SR507@
+0 @I37@ INDI
+1 NOTE P036 / Confirmed Primary. See source notes for unresolved relationships.
+1 NAME Henry /Schwartz/
+1 SEX M
+1 BIRT
+2 DATE 03 FEB 1894
+2 PLAC Austria (Galicia)
+1 DEAT
+2 DATE 05 FEB 1958
+2 PLAC New York
+1 FAMS @F21@
+1 FAMC @F26@
+1 SOUR @SR424@
+1 SOUR @SR478@
+0 @I38@ INDI
+1 NOTE P037 / Confirmed Primary. See source notes for unresolved relationships.
+1 NAME Jeanette /Schwartz/
+1 SEX F
+1 BIRT
+2 DATE 12 FEB 1896
+2 PLAC New York City, NY
+1 DEAT
+2 DATE 17 AUG 1940
+2 PLAC Brooklyn, Kings County, NY (buried Mount Hebron Cemetery)
+1 FAMS @F21@
+1 FAMC @F27@
+1 SOUR @SR411@
+1 SOUR @SR424@
+1 SOUR @SR470@
+0 @I39@ INDI
+1 NOTE P072 / Ancestry GEDCOM Cited. See source notes for unresolved relationships.
+1 NAME David /Ames/
+1 SEX M
+1 BIRT
+2 DATE (c. 1850s)
+2 PLAC Sanok / Lesko region, Galicia (Poland)
+1 DEAT
+2 PLAC Galicia (Poland)
+1 FAMC @F22@
+1 FAMS @F23@
+1 SOUR @SR417@
+0 @I40@ INDI
+1 NOTE P073 / Ancestry GEDCOM Cited. See source notes for unresolved relationships.
+1 NAME Esther /Ames/
+1 SEX F
+1 BIRT
+2 DATE 1836
+2 PLAC Czaszyn, Podkarpackie, Poland
+1 DEAT
+2 DATE 1921
+2 PLAC Lesko, Podkarpackie, Poland
+1 FAMS @F23@
+1 SOUR @SR417@
+0 @I41@ INDI
+1 NOTE P074 / Ancestry GEDCOM Cited. See source notes for unresolved relationships.
+1 NAME Abraham B. /Grover/
+1 SEX M
+1 BIRT
+2 DATE 06 DEC 1862
+2 PLAC Russia (Pinsk region, now Belarus)
+1 DEAT
+2 DATE 30 OCT 1911
+2 PLAC Manhattan, NY
+1 FAMS @F24@
+1 SOUR @SR408@
+1 SOUR @SR409@
+0 @I42@ INDI
+1 NOTE P075 / Ancestry GEDCOM Cited. See source notes for unresolved relationships.
+1 NAME Rose / Rachel /Grover/
+1 SEX F
+1 BIRT
+2 DATE (c. 1862–1866)
+2 PLAC Russia (Pinsk region, now Belarus)
+1 DEAT
+2 PLAC New York
+1 FAMS @F24@
+0 @I43@ INDI
+1 NOTE P076 / Ancestry GEDCOM Cited. See source notes for unresolved relationships.
+1 NAME Samuel /Cohen/
+1 SEX M
+1 BIRT
+2 DATE (c. 1860–1868)
+2 PLAC Russia
+1 DEAT Y
+1 FAMS @F25@
+0 @I44@ INDI
+1 NOTE P077 / Ancestry GEDCOM Cited. See source notes for unresolved relationships.
+1 NAME Rifka /Cohen/
+1 SEX F
+1 BIRT
+2 DATE (c. 1862–1870)
+2 PLAC Russia
+1 DEAT Y
+1 FAMS @F25@
+0 @I45@ INDI
+1 NOTE P078 / Ancestry GEDCOM Cited. See source notes for unresolved relationships.
+1 NAME Benjamin /Schwartz/
+1 SEX M
+1 BIRT
+2 DATE 21 DEC 1870
+2 PLAC Austria (Galicia)
+1 DEAT
+2 DATE 13 MAR 1951
+2 PLAC Los Angeles, CA
+1 FAMS @F26@
+1 FAMC @F28@
+1 SOUR @SR412@
+0 @I46@ INDI
+1 NOTE P079 / Ancestry GEDCOM Cited. See source notes for unresolved relationships.
+1 NAME Jennie /Schwartz/
+1 SEX F
+1 BIRT
+2 DATE 1872
+2 PLAC Austria (Galicia)
+1 DEAT
+2 DATE 24 AUG 1925
+2 PLAC Manhattan, NY
+1 FAMS @F26@
+1 SOUR @SR469@
+0 @I47@ INDI
+1 NOTE P044 / Confirmed Primary. See source notes for unresolved relationships.
+1 NAME Louis /Glaser/
+1 SEX M
+1 BIRT
+2 DATE ABT 1874
+2 PLAC Russia
+1 DEAT
+2 DATE 06 JAN 1916
+2 PLAC Manhattan, NY
+1 FAMS @F27@
+1 SOUR @SR411@
+1 SOUR @SR477@
+0 @I48@ INDI
+1 NOTE P045 / Confirmed Primary. See source notes for unresolved relationships.
+1 NAME Fannie /Glaser/
+1 SEX F
+1 BIRT
+2 DATE ABT 1873
+2 PLAC Russia
+1 DEAT
+2 DATE 12 MAR 1936
+2 PLAC Brooklyn, Kings County, NY
+1 FAMS @F27@
+1 FAMC @F29@
+1 SOUR @SR411@
+1 SOUR @SR471@
+1 SOUR @SR477@
+0 @I49@ INDI
+1 NOTE P040 / Family tradition. See source notes for unresolved relationships.
+1 NAME Lizer /Ames/
+1 SEX M
+1 BIRT
+2 DATE 1823
+2 PLAC Galicia, Austrian Empire (Poland)
+1 DEAT
+2 DATE 1905
+2 PLAC Drohobyczka, Podkarpackie, Poland
+1 FAMS @F22@
+1 SOUR @SR442@
+1 SOUR @SR419@
+1 SOUR @SR418@
+1 SOUR @SR417@
+0 @I50@ INDI
+1 NOTE P041 / Family tradition. See source notes for unresolved relationships.
+1 NAME Chavid /Ames/
+1 SEX F
+1 BIRT
+2 DATE (c. 1825–1830)
+2 PLAC Galicia, Austrian Empire (Poland)
+1 DEAT
+2 PLAC Galicia (Poland)
+1 FAMS @F22@
+1 SOUR @SR442@
+1 SOUR @SR417@
+0 @I51@ INDI
+1 NOTE P080 / Confirmed Primary. See source notes for unresolved relationships.
+1 NAME Bessie /Schwartzbarth/
+1 SEX F
+1 BIRT
+2 DATE ABT 1848
+2 PLAC Galicia, Austria (now Lviv / Lvov, Ukraine)
+1 DEAT
+2 DATE 11 DEC 1924
+2 PLAC New York City, NY (buried Mount Hebron Cemetery)
+1 FAMS @F28@
+1 SOUR @SR412@
+1 SOUR @SR467@
+0 @I52@ INDI
+1 NOTE P081 / Ancestry GEDCOM Cited. See source notes for unresolved relationships.
+1 NAME Wolfe /Epstein/
+1 SEX M
+1 BIRT
+2 DATE (1850-06)
+2 PLAC Poland / Russia
+1 DEAT
+2 DATE 26 MAR 1907
+2 PLAC Manhattan, NY
+1 FAMS @F29@
+0 @I53@ INDI
+1 NOTE P082 / Ancestry GEDCOM Cited. See source notes for unresolved relationships.
+1 NAME Goldie /Epstein/
+1 SEX F
+1 BIRT
+2 DATE 1850
+2 PLAC Russia
+1 DEAT
+2 PLAC New York
+1 FAMS @F29@
+0 @I54@ INDI
+1 NOTE P042 / Family history. See source notes for unresolved relationships.
+1 NAME Herschel /Frank/
+1 SEX M
+1 BIRT
+2 DATE (c. 1810–1825)
+2 PLAC Eastern Poland / Galicia
+1 DEAT
+2 PLAC Galicia (Poland)
+1 FAMS @F30@
+0 @I55@ INDI
+1 NOTE P050 / Confirmed Chronicle. See source notes for unresolved relationships.
+1 NAME Richa /Frank/
+1 SEX F
+1 BIRT
+2 DATE (c. 1850s)
+2 PLAC Sanok / Smerek, Galicia
+1 DEAT
+2 DATE 1912
+2 PLAC Galicia (Poland)
+1 FAMC @F22@
+1 FAMS @F31@
+1 SOUR @SR442@
+1 SOUR @SR426@
+0 @I56@ INDI
+1 NOTE P051 / Confirmed Chronicle. See source notes for unresolved relationships.
+1 NAME Leibusch /Frank/
+1 SEX M
+1 BIRT
+2 DATE (c. 1850s)
+2 PLAC Sanok / Smerek, Galicia
+1 DEAT
+2 DATE ABT 1923
+2 PLAC Galicia (Poland)
+1 FAMC @F30@
+1 FAMS @F31@
+1 FAMS @F32@
+1 SOUR @SR442@
+1 SOUR @SR426@
+0 @I57@ INDI
+1 NOTE P052 / Confirmed Chronicle. See source notes for unresolved relationships.
+1 NAME Ignatz /Ames/
+1 SEX M
+1 BIRT
+2 DATE 1860
+2 PLAC Galicia (Poland)
+1 DEAT
+2 DATE 16 JAN 1922
+2 PLAC New York
+1 FAMC @F22@
+1 FAMS @F33@
+1 SOUR @SR442@
+1 SOUR @SR443@
+0 @I58@ INDI
+1 NOTE P053 / Confirmed Primary. See source notes for unresolved relationships.
+1 NAME Molly /Ames/
+1 SEX F
+1 BIRT
+2 DATE (c. 1865–1875)
+2 PLAC Galicia
+1 DEAT
+2 DATE 05 AUG 1942
+2 PLAC New York (Mount Hebron Cemetery)
+1 FAMS @F33@
+1 SOUR @SR442@
+1 SOUR @SR443@
+1 SOUR @SR489@
+0 @I60@ INDI
+1 NOTE P086 / Ancestry GEDCOM Cited. See source notes for unresolved relationships.
+1 NAME Joseph /Werner/
+1 SEX M
+1 BIRT
+2 DATE 16 AUG 1906
+2 PLAC Brzozowiec, Lesko, Poland
+1 DEAT
+2 DATE 21 OCT 1953
+2 PLAC New York, NY
+1 FAMC @F17@
+1 FAMS @F35@
+1 SOUR @SR487@
+0 @I61@ INDI
+1 NOTE P087 / Ancestry GEDCOM Cited. See source notes for unresolved relationships.
+1 NAME Max /Kornreich/
+1 SEX M
+1 BIRT
+2 DATE 15 MAR 1887
+2 PLAC Austria (Galicia)
+1 DEAT
+2 DATE 03 NOV 1973
+2 PLAC Bronx, NY
+1 FAMC @F16@
+1 FAMS @F36@
+1 SOUR @SR485@
+0 @I62@ INDI
+1 NOTE P088 / Ancestry GEDCOM Cited. See source notes for unresolved relationships.
+1 NAME Herman /Schechter/
+1 SEX M
+1 BIRT
+2 DATE 21 OCT 1908
+2 PLAC Podhajec, Poland (now Pidhaitsi, Ukraine)
+1 DEAT
+2 DATE 14 MAR 2005
+2 PLAC New York
+1 FAMC @F19@
+1 SOUR @SR410@
+0 @I64@ INDI
+1 NOTE P090 / Confirmed Primary. See source notes for unresolved relationships.
+1 NAME Leonard Martin /Grover/
+1 SEX M
+1 BIRT
+2 DATE 15 DEC 1919
+2 PLAC Brooklyn, NY
+1 DEAT
+2 DATE 04 APR 1989
+2 PLAC Jamaica, Queens, NY
+1 FAMC @F20@
+1 SOUR @SR504@
+0 @I65@ INDI
+1 NOTE P091 / Strong index match. See source notes for unresolved relationships.
+1 NAME Ruth Marion /Grover/
+1 SEX F
+1 BIRT
+2 DATE 27 SEP 1909
+2 PLAC 325 Bedford Ave, Brooklyn, NY
+1 DEAT
+2 DATE 13 AUG 1992
+2 PLAC Valley Village, Los Angeles County, CA
+1 FAMC @F20@
+1 FAMS @F37@
+1 SOUR @SR479@
+1 SOUR @SR484@
+1 SOUR @SR513@
+1 SOUR @SR514@
+1 SOUR @SR515@
+0 @I67@ INDI
+1 NOTE P093 / Ancestry GEDCOM Cited. See source notes for unresolved relationships.
+1 NAME Milton  /Schwartz/
+1 SEX M
+1 BIRT
+2 DATE 29 JUN 1924
+2 PLAC Brooklyn, NY
+1 DEAT
+2 DATE 19 OCT 2008
+2 PLAC Eastchester, Westchester County, NY
+1 FAMC @F21@
+1 FAMS @F39@
+1 SOUR @SR463@
+1 SOUR @SR464@
+1 SOUR @SR424@
+0 @I68@ INDI
+1 NOTE P054 / Confirmed Chronicle. See source notes for unresolved relationships.
+1 NAME Harry /Frank/
+1 SEX M
+1 BIRT
+2 DATE (c. 1880s)
+2 PLAC Smerek / Sanok, Galicia
+1 DEAT
+2 PLAC Scranton, PA
+1 FAMC @F31@
+1 FAMS @F40@
+1 SOUR @SR442@
+1 SOUR @SR443@
+0 @I69@ INDI
+1 NOTE P055 / Confirmed Primary. See source notes for unresolved relationships.
+1 NAME Gussie /Englander/
+1 SEX F
+1 BIRT
+2 DATE ABT 1885
+2 PLAC Sanok / Smerek, Poland
+1 DEAT
+2 PLAC Scranton, PA
+1 FAMC @F31@
+1 FAMS @F41@
+1 SOUR @SR442@
+1 SOUR @SR443@
+1 SOUR @SR492@
+0 @I70@ INDI
+1 NOTE P056 / Confirmed Primary. See source notes for unresolved relationships.
+1 NAME Louis /Frank/
+1 SEX M
+1 BIRT
+2 DATE (c. 1894–1895)
+2 PLAC Sanok / Smerek, Austria (Galicia)
+1 DEAT
+2 PLAC Scranton, PA
+1 FAMC @F31@
+1 FAMS @F42@
+0 @I71@ INDI
+1 NOTE P058 / Confirmed Primary. See source notes for unresolved relationships.
+1 NAME Gertie Diernfeld / /Berkowitz/
+1 SEX F
+1 BIRT
+2 DATE (c. 1888–1895)
+2 PLAC Sanok / Smerek, Galicia
+1 DEAT
+2 PLAC Scranton, PA
+1 FAMC @F31@
+1 FAMS @F43@
+1 FAMS @F44@
+1 SOUR @SR442@
+0 @I72@ INDI
+1 NOTE P059 / Family account. See source notes for unresolved relationships.
+1 NAME Mary  /Frank/
+1 SEX F
+1 BIRT
+2 DATE ABT 1893
+2 PLAC Sanok / Smerek, Galicia
+1 DEAT
+2 DATE (1982 (family tree))
+1 FAMC @F31@
+1 FAMS @F45@
+1 SOUR @SR442@
+1 SOUR @SR451@
+1 SOUR @SR452@
+1 SOUR @SR460@
+1 SOUR @SR443@
+1 SOUR @SR461@
+1 SOUR @SR493@
+0 @I73@ INDI
+1 NOTE P061 / Confirmed Chronicle. See source notes for unresolved relationships.
+1 NAME Sara  /Frank/
+1 SEX F
+1 BIRT
+2 DATE (c. 1880s)
+2 PLAC Sanok / Smerek, Galicia
+1 DEAT
+2 DATE 1945
+2 PLAC Europe / Slovakia
+1 FAMC @F31@
+1 FAMS @F46@
+1 SOUR @SR449@
+1 SOUR @SR450@
+1 SOUR @SR444@
+1 SOUR @SR442@
+0 @I74@ INDI
+1 NOTE P062 / Corroborated household. See source notes for unresolved relationships.
+1 NAME Esther /Frank/
+1 SEX F
+1 BIRT
+2 DATE (c. 1896–1897)
+1 DEAT Y
+1 FAMC @F31@
+1 FAMS @F47@
+1 SOUR @SR442@
+1 SOUR @SR458@
+1 SOUR @SR459@
+1 SOUR @SR451@
+1 SOUR @SR452@
+1 SOUR @SR494@
+0 @I75@ INDI
+1 NOTE P063 / Confirmed Primary. See source notes for unresolved relationships.
+1 NAME David /Kornfeld/
+1 SEX M
+1 BIRT
+2 DATE 16 DEC 1912
+2 PLAC Czechoslovakia
+1 DEAT
+2 DATE 16 DEC 1982
+2 PLAC Scranton, PA
+1 FAMC @F46@
+1 FAMS @F48@
+1 SOUR @SR449@
+1 SOUR @SR450@
+1 SOUR @SR444@
+0 @I76@ INDI
+1 NOTE P064 / Confirmed Primary. See source notes for unresolved relationships.
+1 NAME Leo /Diernfeld/
+1 SEX M
+1 BIRT
+2 DATE 17 MAR 1917
+2 PLAC Scranton, PA
+1 DEAT
+2 PLAC Pennsylvania
+1 FAMC @F43@
+0 @I77@ INDI
+1 NOTE P065 / Confirmed Primary. See source notes for unresolved relationships.
+1 NAME Edward James /Englander/
+1 SEX M
+1 BIRT
+2 DATE 12 JUN 1918
+2 PLAC Scranton, PA
+1 DEAT
+2 PLAC Pennsylvania
+1 FAMC @F41@
+0 @I78@ INDI
+1 NOTE P066 / Household only. See source notes for unresolved relationships.
+1 NAME Nathan /Kornreich/
+1 SEX M
+1 BIRT
+2 DATE 25 AUG 1903
+2 PLAC New York (parents Austria)
+1 DEAT
+2 DATE 1989
+2 PLAC Mount Hebron Cemetery (1st Sanoker S&B)
+1 FAMS @F49@
+1 SOUR @SR490@
+0 @I345@ INDI
+1 NOTE P096 / Family Chronicle. See source notes for unresolved relationships.
+1 NAME Benny /Kornreich/
+1 SEX M
+1 BIRT
+2 PLAC Galicia, Austria (Poland)
+1 DEAT Y
+1 FAMC @F16@
+1 SOUR @SR491@
+0 @I347@ INDI
+1 NOTE P098 / Family Chronicle. See source notes for unresolved relationships.
+1 NAME Chavid /Kornreich/
+1 SEX F
+1 BIRT
+2 PLAC Galicia, Austria (Poland)
+1 DEAT Y
+1 FAMC @F16@
+1 SOUR @SR406@
+0 @I348@ INDI
+1 NOTE P099 / Family Chronicle. See source notes for unresolved relationships.
+1 NAME Solomon /Kornreich/
+1 SEX M
+1 BIRT
+2 PLAC Galicia, Austria (Poland)
+1 DEAT Y
+1 FAMC @F16@
+1 FAMS @F148@
+1 SOUR @SR486@
+0 @I349@ INDI
+1 NOTE P099B / Family Chronicle. See source notes for unresolved relationships.
+1 NAME Rose /Kornreich/
+1 SEX F
+1 BIRT
+2 DATE 25 APR 1903
+1 DEAT
+2 DATE 19 JUL 1993
+2 PLAC USA
+1 FAMS @F36@
+1 SOUR @SR485@
+0 @I350@ INDI
+1 NOTE P099C / Family Chronicle. See source notes for unresolved relationships.
+1 NAME Dr. Milton /Kornrich/
+1 SEX M
+1 BIRT
+2 DATE 14 AUG 1933
+2 PLAC USA
+1 DEAT
+2 DATE 17 MAR 2020
+2 PLAC Dix Hills, NY
+1 FAMC @F36@
+1 SOUR @SR423@
+0 @I351@ INDI
+1 NOTE P099D / Corroborated household. See source notes for unresolved relationships.
+1 NAME Ruth /Kornreich/
+1 SEX F
+1 BIRT
+2 DATE 29 JAN 1930
+2 PLAC Brooklyn, New York
+1 DEAT
+2 DATE 17 OCT 2016
+2 PLAC Frankfort, Kentucky
+1 FAMC @F36@
+1 FAMS @F150@
+1 FAMS @F151@
+1 SOUR @SR462@
+1 SOUR @SR466@
+0 @I352@ INDI
+1 NOTE P099E / Family Chronicle. See source notes for unresolved relationships.
+1 NAME Esther /Kornreich/
+1 SEX F
+1 DEAT Y
+1 FAMS @F148@
+1 SOUR @SR486@
+0 @I354@ INDI
+1 NOTE P099G / Family Chronicle. See source notes for unresolved relationships.
+1 NAME Herbert /Liebman/
+1 SEX M
+1 BIRT
+2 DATE 01 MAY 1927
+2 PLAC USA
+1 DEAT
+2 DATE BEF 2016
+1 FAMS @F150@
+1 SOUR @SR462@
+0 @I355@ INDI
+1 NOTE P099H / Family Chronicle. See source notes for unresolved relationships.
+1 NAME Adolf /Kerber/
+1 SEX M
+1 BIRT
+2 DATE 24 MAR 1920
+1 DEAT
+2 DATE BEF 2016
+1 FAMS @F151@
+1 SOUR @SR462@
+0 @I385@ INDI
+1 NOTE P634 / Secondary Tree. See source notes for unresolved relationships.
+1 NAME Rose /Werner/
+1 SEX F
+1 BIRT
+2 DATE 03 MAR 1912
+1 DEAT
+2 DATE 25 SEP 2000
+2 PLAC USA
+1 FAMS @F35@
+1 SOUR @SR487@
+0 @I388@ INDI
+1 NOTE P637 / Secondary Tree. See source notes for unresolved relationships.
+1 NAME Channa /Ames/
+1 SEX F
+1 BIRT
+2 PLAC Galicia, Austria (Poland)
+1 DEAT Y
+1 FAMC @F23@
+1 SOUR @SR407@
+0 @I392@ INDI
+1 NOTE P643 / Secondary Tree. See source notes for unresolved relationships.
+1 NAME Tess /Molin/
+1 SEX F
+1 BIRT
+2 DATE ABT 1912
+2 PLAC Galicia / New York
+1 DEAT Y
+1 FAMC @F19@
+1 FAMS @F159@
+1 SOUR @SR481@
+0 @I393@ INDI
+1 NOTE P644 / Secondary Tree. See source notes for unresolved relationships.
+1 NAME Albert /Molin/
+1 SEX M
+1 BIRT
+2 DATE ABT 1902
+1 DEAT Y
+1 FAMS @F159@
+1 SOUR @SR481@
+0 @I401@ INDI
+1 NOTE P660 / Secondary Tree. See source notes for unresolved relationships.
+1 NAME William Bernard /Grover/
+1 SEX M
+1 BIRT
+2 DATE 07 NOV 1884
+2 PLAC Pinsk, Belarus (Russian Empire)
+1 DEAT
+2 DATE 1970
+2 PLAC New York, USA
+1 FAMC @F24@
+1 FAMS @F162@
+1 SOUR @SR473@
+1 SOUR @SR508@
+0 @I402@ INDI
+1 NOTE P661 / Secondary Tree. See source notes for unresolved relationships.
+1 NAME Anna /Grover/
+1 SEX F
+1 BIRT
+2 DATE ABT 1885
+1 DEAT Y
+1 FAMS @F162@
+1 SOUR @SR473@
+1 SOUR @SR505@
+0 @I403@ INDI
+1 NOTE P662 / Secondary Tree. See source notes for unresolved relationships.
+1 NAME Harriet /Grover/
+1 SEX F
+1 BIRT
+2 DATE ABT 1917
+2 PLAC Brooklyn, NY
+1 DEAT Y
+1 FAMC @F20@
+1 SOUR @SR483@
+1 SOUR @SR506@
+1 SOUR @SR509@
+0 @I404@ INDI
+1 NOTE P663 / Secondary Tree. See source notes for unresolved relationships.
+1 NAME Alice /Schwartz/
+1 SEX F
+1 BIRT
+2 PLAC USA
+1 FAMS @F39@
+1 SOUR @SR424@
+0 @I420@ INDI
+1 NOTE P679 / Secondary Tree. See source notes for unresolved relationships.
+1 NAME Mollie /Glaser/
+1 SEX F
+1 BIRT
+2 DATE 26 JUN 1897
+2 PLAC New York, USA
+1 DEAT
+2 DATE (Aft. 1966)
+2 PLAC USA
+1 FAMC @F27@
+1 SOUR @SR480@
+0 @I423@ INDI
+1 NOTE K1 / Family account. See source notes for unresolved relationships.
+1 NAME Menahem-Mendel /Kornfeld/
+1 SEX M
+1 DEAT
+2 DATE 1947
+1 FAMS @F46@
+1 SOUR @SR449@
+1 SOUR @SR450@
+1 SOUR @SR444@
+0 @I424@ INDI
+1 NOTE K2 / Corroborated household. See source notes for unresolved relationships.
+1 NAME Mildred  /Koenig/
+1 SEX F
+1 DEAT
+2 DATE 22 DEC 1983
+1 FAMS @F48@
+1 SOUR @SR449@
+1 SOUR @SR450@
+0 @I425@ INDI
+1 NOTE K3 / Corroborated household. See source notes for unresolved relationships.
+1 NAME Louis  /Kornfeld/
+1 SEX M
+1 BIRT
+2 DATE 15 MAR 1903
+1 DEAT
+2 DATE 1965
+1 FAMC @F46@
+1 FAMS @F163@
+1 SOUR @SR449@
+1 SOUR @SR450@
+1 SOUR @SR453@
+0 @I426@ INDI
+1 NOTE K4 / Corroborated household. See source notes for unresolved relationships.
+1 NAME Bertha /Roth/
+1 SEX F
+1 BIRT
+2 DATE 15 AUG 1900
+1 DEAT
+2 DATE 24 JAN 1999
+1 FAMS @F163@
+1 SOUR @SR450@
+1 SOUR @SR453@
+0 @I427@ INDI
+1 NOTE K5 / Corroborated household. See source notes for unresolved relationships.
+1 NAME Harold B. /Kornfeld/
+1 SEX M
+1 BIRT
+2 DATE 24 OCT 1932
+1 DEAT
+2 DATE 10 NOV 2025
+1 FAMC @F163@
+1 FAMS @F164@
+1 SOUR @SR453@
+1 SOUR @SR454@
+0 @I428@ INDI
+1 NOTE K6 / Named in family notice. See source notes for unresolved relationships.
+1 NAME Helene Audrey /Kearson/
+1 SEX F
+1 DEAT
+2 DATE BEF 2025
+1 FAMS @F164@
+1 SOUR @SR453@
+1 SOUR @SR454@
+0 @I429@ INDI
+1 NOTE K7 / Named in family notice. See source notes for unresolved relationships.
+1 NAME Leo /Kornfeld/
+1 SEX M
+1 DEAT
+2 DATE BEF 2025
+1 FAMC @F163@
+1 SOUR @SR453@
+0 @I430@ INDI
+1 NOTE K29 / Family account. See source notes for unresolved relationships.
+1 NAME Herman-Martin  /Kornfeld/
+1 SEX M
+1 DEAT
+2 DATE 1976
+1 FAMC @F46@
+1 FAMS @F165@
+1 SOUR @SR449@
+1 SOUR @SR450@
+1 SOUR @SR444@
+0 @I431@ INDI
+1 NOTE K30 / Family account. See source notes for unresolved relationships.
+1 NAME Alice /Stein/
+1 SEX F
+1 FAMS @F165@
+1 SOUR @SR449@
+1 SOUR @SR450@
+1 SOUR @SR444@
+0 @I432@ INDI
+1 NOTE K33 / Family account. See source notes for unresolved relationships.
+1 NAME Gitta /Kornfeld/
+1 SEX F
+1 BIRT
+2 DATE 24 DEC 1911
+1 DEAT
+2 DATE 24 FEB 1986
+1 FAMC @F46@
+1 FAMS @F166@
+1 SOUR @SR449@
+1 SOUR @SR450@
+1 SOUR @SR444@
+1 SOUR @SR442@
+0 @I433@ INDI
+1 NOTE K34 / Family account. See source notes for unresolved relationships.
+1 NAME Ernst /Fink/
+1 SEX M
+1 FAMS @F166@
+1 SOUR @SR449@
+1 SOUR @SR450@
+0 @I434@ INDI
+1 NOTE K37 / Family account. See source notes for unresolved relationships.
+1 NAME Joseph S.  /Kalina/
+1 SEX M
+1 FAMC @F46@
+1 SOUR @SR449@
+1 SOUR @SR450@
+1 SOUR @SR444@
+1 SOUR @SR457@
+0 @I435@ INDI
+1 NOTE K40 / Family account. See source notes for unresolved relationships.
+1 NAME Esther  /Kornfeld/
+1 SEX F
+1 DEAT
+2 DATE (Holocaust)
+1 FAMC @F46@
+1 FAMS @F167@
+1 SOUR @SR449@
+1 SOUR @SR450@
+1 SOUR @SR444@
+1 SOUR @SR445@
+0 @I436@ INDI
+1 NOTE K41 / Family account. See source notes for unresolved relationships.
+1 NAME Eli
+1 SEX M
+1 FAMS @F167@
+1 SOUR @SR449@
+0 @I437@ INDI
+1 NOTE K42 / Family account. See source notes for unresolved relationships.
+1 NAME Judith /Kornfeld/
+1 SEX F
+1 DEAT
+2 DATE (Holocaust)
+1 FAMC @F167@
+1 SOUR @SR449@
+1 SOUR @SR445@
+0 @I438@ INDI
+1 NOTE K43 / Family account. See source notes for unresolved relationships.
+1 NAME Alfred /Kornfeld/
+1 SEX M
+1 DEAT
+2 DATE (Holocaust)
+1 FAMC @F167@
+1 SOUR @SR449@
+1 SOUR @SR445@
+0 @I439@ INDI
+1 NOTE K44 / Family account. See source notes for unresolved relationships.
+1 NAME Solomon  /Weiss/
+1 SEX M
+1 DEAT
+2 DATE (Deceased · year unresolved)
+1 FAMS @F45@
+1 FAMC @F168@
+1 SOUR @SR442@
+1 SOUR @SR452@
+1 SOUR @SR443@
+1 SOUR @SR461@
+1 SOUR @SR493@
+0 @I440@ INDI
+1 NOTE K45 / Family account. See source notes for unresolved relationships.
+1 NAME Rischa /Weiss/
+1 SEX F
+1 DEAT Y
+1 FAMS @F32@
+1 FAMS @F168@
+1 SOUR @SR442@
+0 @I441@ INDI
+1 NOTE K47 / Corroborated household. See source notes for unresolved relationships.
+1 NAME Morris /Weiss/
+1 SEX M
+1 BIRT
+2 DATE (c. 1896–1898)
+1 DEAT
+2 DATE (1981 (family tree))
+1 FAMS @F47@
+1 FAMC @F168@
+1 SOUR @SR442@
+1 SOUR @SR458@
+1 SOUR @SR461@
+1 SOUR @SR494@
+0 @I442@ INDI
+1 NOTE K48 / Corroborated household. See source notes for unresolved relationships.
+1 NAME Dr. Leonard /Weiss/
+1 SEX M
+1 BIRT
+2 DATE 1926
+1 DEAT
+2 DATE 2018
+1 FAMC @F47@
+1 FAMS @F169@
+1 SOUR @SR458@
+1 SOUR @SR459@
+1 SOUR @SR451@
+1 SOUR @SR452@
+0 @I443@ INDI
+1 NOTE K49 / Corroborated household. See source notes for unresolved relationships.
+1 NAME Sally /Shair/
+1 SEX F
+1 BIRT
+2 DATE 10 JUL 1931
+1 DEAT
+2 DATE 24 DEC 2014
+1 FAMS @F169@
+1 FAMC @F170@
+1 SOUR @SR458@
+1 SOUR @SR459@
+0 @I444@ INDI
+1 NOTE K51 / Named in family notice. See source notes for unresolved relationships.
+1 NAME Sam /Shair/
+1 SEX M
+1 DEAT
+2 DATE BEF 2014
+1 FAMS @F170@
+1 SOUR @SR458@
+1 SOUR @SR459@
+0 @I445@ INDI
+1 NOTE K52 / Named in family notice. See source notes for unresolved relationships.
+1 NAME Jean /Shair/
+1 SEX F
+1 DEAT
+2 DATE BEF 2014
+1 FAMS @F170@
+1 SOUR @SR458@
+1 SOUR @SR459@
+0 @I446@ INDI
+1 NOTE IF / Chart and family sources. See source notes for unresolved relationships.
+1 NAME Isaac /Frank/
+1 SEX M
+1 DEAT
+2 DATE (WWII)
+1 FAMC @F31@
+1 FAMS @F171@
+1 SOUR @SR426@
+1 SOUR @SR442@
+1 SOUR @SR430@
+1 SOUR @SR444@
+0 @I447@ INDI
+1 NOTE PR / Chart and family sources. See source notes for unresolved relationships.
+1 NAME Pearl /Rand/
+1 SEX F
+1 FAMS @F171@
+1 SOUR @SR426@
+1 SOUR @SR430@
+0 @I448@ INDI
+1 NOTE SF / Family chart. See source notes for unresolved relationships.
+1 NAME Shirley /Frank/
+1 SEX F
+1 DEAT
+2 DATE 1984
+1 FAMC @F171@
+1 SOUR @SR426@
+0 @I449@ INDI
+1 NOTE MF / Chart and family sources. See source notes for unresolved relationships.
+1 NAME Mary /Frank/
+1 SEX F
+1 BIRT
+2 DATE 1897
+1 DEAT
+2 DATE 1963
+1 FAMC @F171@
+1 FAMS @F172@
+1 SOUR @SR426@
+1 SOUR @SR427@
+1 SOUR @SR431@
+1 SOUR @SR435@
+1 SOUR @SR433@
+0 @I450@ INDI
+1 NOTE SK / Chart and family sources. See source notes for unresolved relationships.
+1 NAME Samuel /Kirshner/
+1 SEX M
+1 BIRT
+2 DATE 1896
+1 DEAT
+2 DATE 1962
+1 FAMS @F172@
+1 SOUR @SR426@
+1 SOUR @SR427@
+1 SOUR @SR431@
+1 SOUR @SR435@
+1 SOUR @SR433@
+0 @I451@ INDI
+1 NOTE RF / Chart and family sources. See source notes for unresolved relationships.
+1 NAME Rachel /Frank/
+1 SEX F
+1 DEAT
+2 DATE (WWII)
+1 FAMC @F171@
+1 SOUR @SR426@
+1 SOUR @SR427@
+0 @I452@ INDI
+1 NOTE EF / Chart and family sources. See source notes for unresolved relationships.
+1 NAME Evelyn /Frank/
+1 SEX F
+1 BIRT
+2 DATE 1907
+1 DEAT
+2 DATE 1989
+1 FAMC @F171@
+1 FAMS @F173@
+1 SOUR @SR426@
+1 SOUR @SR427@
+1 SOUR @SR440@
+0 @I453@ INDI
+1 NOTE SM / Chart and family sources. See source notes for unresolved relationships.
+1 NAME Sam /Miller/
+1 SEX M
+1 BIRT
+2 DATE 1909
+1 DEAT
+2 DATE 1976
+1 FAMS @F173@
+1 SOUR @SR426@
+1 SOUR @SR427@
+1 SOUR @SR440@
+0 @I454@ INDI
+1 NOTE JF / Chart and family sources. See source notes for unresolved relationships.
+1 NAME Joseph /Frank/
+1 SEX M
+1 BIRT
+2 DATE 1907
+1 DEAT
+2 DATE 1985
+1 FAMC @F171@
+1 FAMS @F174@
+1 SOUR @SR426@
+1 SOUR @SR427@
+0 @I455@ INDI
+1 NOTE MW / Chart and family sources. See source notes for unresolved relationships.
+1 NAME Molly /Witchner/
+1 SEX F
+1 BIRT
+2 DATE 1906
+1 DEAT
+2 DATE 1960
+1 FAMS @F174@
+1 SOUR @SR426@
+1 SOUR @SR427@
+0 @I456@ INDI
+1 NOTE SH / Chart and family sources. See source notes for unresolved relationships.
+1 NAME Shprintza /Frank/
+1 SEX F
+1 DEAT
+2 DATE (WWII)
+1 FAMC @F171@
+1 FAMS @F175@
+1 SOUR @SR426@
+1 SOUR @SR427@
+1 SOUR @SR445@
+0 @I457@ INDI
+1 NOTE SH1 / Family chart. See source notes for unresolved relationships.
+1 NAME Shlomo
+1 SEX M
+1 DEAT
+2 DATE (WWII)
+1 FAMC @F175@
+1 SOUR @SR445@
+0 @I458@ INDI
+1 NOTE SH2 / Chart and family sources. See source notes for unresolved relationships.
+1 NAME Rachelle
+1 SEX F
+1 DEAT
+2 DATE (WWII)
+1 FAMC @F175@
+1 SOUR @SR445@
+1 SOUR @SR427@
+0 @I459@ INDI
+1 NOTE MX / Chart and family sources. See source notes for unresolved relationships.
+1 NAME Max /Frank/
+1 SEX M
+1 BIRT
+2 DATE 1911
+1 DEAT
+2 DATE 1975
+1 FAMC @F171@
+1 FAMS @F176@
+1 SOUR @SR426@
+1 SOUR @SR427@
+0 @I460@ INDI
+1 NOTE RR / Chart and family sources. See source notes for unresolved relationships.
+1 NAME Rose /Rice/
+1 SEX F
+1 BIRT
+2 DATE 1910
+1 DEAT
+2 DATE 1988
+1 FAMS @F176@
+1 SOUR @SR426@
+1 SOUR @SR427@
+0 @I461@ INDI
+1 NOTE HE / Family chart. See source notes for unresolved relationships.
+1 NAME Hersh /Frank/
+1 SEX M
+1 DEAT
+2 DATE (WWII)
+1 FAMC @F171@
+1 SOUR @SR426@
+0 @I462@ INDI
+1 NOTE AB / Family chart. See source notes for unresolved relationships.
+1 NAME Abram /Frank/
+1 SEX M
+1 DEAT
+2 DATE (WWII)
+1 FAMC @F171@
+1 SOUR @SR426@
+0 @I463@ INDI
+1 NOTE SI / Chart and family sources. See source notes for unresolved relationships.
+1 NAME Sidney S. /Kirshner/
+1 SEX M
+1 BIRT
+2 DATE 1921
+1 DEAT
+2 DATE 1997
+1 FAMC @F172@
+1 FAMS @F177@
+1 SOUR @SR427@
+1 SOUR @SR431@
+1 SOUR @SR432@
+0 @I464@ INDI
+1 NOTE RG / Chart and family sources. See source notes for unresolved relationships.
+1 NAME Roberta /Gerstein/
+1 SEX F
+1 BIRT
+2 DATE 1929
+1 DEAT
+2 DATE 2020
+1 FAMS @F177@
+1 SOUR @SR427@
+1 SOUR @SR432@
+0 @I465@ INDI
+1 NOTE NO / Chart and family sources. See source notes for unresolved relationships.
+1 NAME Norman /Kirshner/
+1 SEX M
+1 BIRT
+2 DATE 1923
+1 DEAT
+2 DATE 2010
+1 FAMC @F172@
+1 SOUR @SR427@
+1 SOUR @SR433@
+1 SOUR @SR434@
+0 @I466@ INDI
+1 NOTE LE / Chart and family sources. See source notes for unresolved relationships.
+1 NAME Leonard /Kirshner/
+1 SEX M
+1 BIRT
+2 DATE 1925
+1 DEAT
+2 DATE 2006
+1 FAMC @F172@
+1 FAMS @F178@
+1 SOUR @SR427@
+1 SOUR @SR430@
+1 SOUR @SR435@
+1 SOUR @SR436@
+0 @I467@ INDI
+1 NOTE MA / Chart and family sources. See source notes for unresolved relationships.
+1 NAME Marilyn /Goichman/
+1 SEX F
+1 BIRT
+2 DATE 1928
+1 DEAT
+2 DATE 2002
+1 FAMS @F178@
+1 SOUR @SR427@
+1 SOUR @SR436@
+0 @I468@ INDI
+1 NOTE BA / Chart and family sources. See source notes for unresolved relationships.
+1 NAME Barbara /Miller/
+1 SEX F
+1 BIRT
+2 DATE 1936
+1 DEAT
+2 DATE 1990
+1 FAMC @F173@
+1 FAMS @F179@
+1 SOUR @SR427@
+1 SOUR @SR428@
+1 SOUR @SR439@
+0 @I469@ INDI
+1 NOTE BO / Chart and family sources. See source notes for unresolved relationships.
+1 NAME E. Robert /Feibus/
+1 SEX M
+1 BIRT
+2 DATE 1936
+1 DEAT
+2 DATE 2024
+1 FAMS @F179@
+1 SOUR @SR427@
+1 SOUR @SR428@
+1 SOUR @SR439@
+0 @I470@ INDI
+1 NOTE RU / Chart and family sources. See source notes for unresolved relationships.
+1 NAME Renee Ruth /Miller/
+1 SEX F
+1 BIRT
+2 DATE 1933
+1 DEAT
+2 DATE 2026
+1 FAMC @F173@
+1 FAMS @F180@
+1 SOUR @SR427@
+1 SOUR @SR428@
+1 SOUR @SR440@
+0 @I471@ INDI
+1 NOTE JU / Chart and family sources. See source notes for unresolved relationships.
+1 NAME Judy /Cohen/
+1 SEX F
+1 BIRT
+2 DATE 1961
+1 DEAT
+2 DATE 2015
+1 FAMC @F180@
+1 SOUR @SR428@
+1 SOUR @SR429@
+1 SOUR @SR440@
+1 SOUR @SR441@
+0 @I472@ INDI
+1 NOTE A01 / Family history. See source notes for unresolved relationships.
+1 NAME Rivka /Frank/
+1 SEX F
+1 FAMS @F30@
+1 SOUR @SR442@
+0 @I473@ INDI
+1 NOTE A02 / Family history. See source notes for unresolved relationships.
+1 NAME Esther /Frank/
+1 SEX F
+1 FAMC @F30@
+1 FAMS @F181@
+1 SOUR @SR442@
+0 @I474@ INDI
+1 NOTE A12 / Family history. See source notes for unresolved relationships.
+1 NAME Jack /Fink/
+1 SEX M
+1 FAMS @F181@
+1 SOUR @SR442@
+0 @I475@ INDI
+1 NOTE A03 / Family history. See source notes for unresolved relationships.
+1 NAME Sarah /Frank/
+1 SEX F
+1 FAMC @F30@
+1 FAMS @F182@
+1 SOUR @SR442@
+0 @I476@ INDI
+1 NOTE A13 / Family history. See source notes for unresolved relationships.
+1 NAME Abraham /Odzer/
+1 SEX M
+1 FAMS @F182@
+1 SOUR @SR442@
+0 @I477@ INDI
+1 NOTE A04 / Family history. See source notes for unresolved relationships.
+1 NAME Liepa  /Frank/
+1 SEX M
+1 FAMC @F30@
+1 FAMS @F183@
+1 SOUR @SR442@
+0 @I478@ INDI
+1 NOTE A05 / Family history. See source notes for unresolved relationships.
+1 NAME Jack /Frank/
+1 SEX M
+1 FAMC @F30@
+1 FAMS @F184@
+1 SOUR @SR442@
+0 @I479@ INDI
+1 NOTE A06 / Family history. See source notes for unresolved relationships.
+1 NAME David /Frank/
+1 SEX M
+1 FAMC @F30@
+1 SOUR @SR442@
+0 @I480@ INDI
+1 NOTE A07 / Family history. See source notes for unresolved relationships.
+1 NAME Joseph /Frank/
+1 SEX M
+1 FAMC @F30@
+1 SOUR @SR442@
+0 @I481@ INDI
+1 NOTE A08 / Family history. See source notes for unresolved relationships.
+1 NAME Rivka /Frank/
+1 SEX F
+1 FAMC @F30@
+1 SOUR @SR442@
+0 @I482@ INDI
+1 NOTE A09 / Family history. See source notes for unresolved relationships.
+1 NAME Aaron /Frank/
+1 SEX M
+1 FAMC @F30@
+1 SOUR @SR442@
+0 @I483@ INDI
+1 NOTE A14 / Family history. See source notes for unresolved relationships.
+1 NAME Max /Frank/
+1 SEX M
+1 FAMC @F183@
+1 SOUR @SR442@
+0 @I484@ INDI
+1 NOTE A15 / Family history. See source notes for unresolved relationships.
+1 NAME Cyvia /Frank/
+1 SEX F
+1 FAMC @F184@
+1 FAMS @F185@
+1 SOUR @SR442@
+0 @I485@ INDI
+1 NOTE B15 / Family history. See source notes for unresolved relationships.
+1 NAME Harry /Siegel/
+1 SEX M
+1 FAMS @F185@
+1 SOUR @SR442@
+0 @I486@ INDI
+1 NOTE A16 / Family history. See source notes for unresolved relationships.
+1 NAME Yitta /Frank/
+1 SEX F
+1 FAMC @F184@
+1 FAMS @F186@
+1 SOUR @SR442@
+0 @I487@ INDI
+1 NOTE B16 / Family history. See source notes for unresolved relationships.
+1 NAME Elya /Fink/
+1 SEX M
+1 FAMS @F186@
+1 SOUR @SR442@
+0 @I488@ INDI
+1 NOTE A17 / Family history. See source notes for unresolved relationships.
+1 NAME Cheva /Frank/
+1 SEX F
+1 FAMC @F184@
+1 FAMS @F187@
+1 SOUR @SR442@
+0 @I489@ INDI
+1 NOTE B17 / Family history. See source notes for unresolved relationships.
+1 NAME Mortcha /Spindler/
+1 SEX M
+1 FAMS @F187@
+1 SOUR @SR442@
+0 @I490@ INDI
+1 NOTE A20 / Family history. See source notes for unresolved relationships.
+1 NAME Blanche /Lehrman/
+1 SEX F
+1 BIRT
+2 DATE (c. 1898–1899)
+1 FAMS @F42@
+0 @I491@ INDI
+1 NOTE A21 / Family history. See source notes for unresolved relationships.
+1 NAME Fanny /Tanne/
+1 SEX F
+1 FAMS @F40@
+1 SOUR @SR442@
+1 SOUR @SR443@
+0 @I492@ INDI
+1 NOTE A22 / Family history. See source notes for unresolved relationships.
+1 NAME Harry /Englander/
+1 SEX M
+1 DEAT
+2 DATE BEF 1950
+1 FAMS @F41@
+1 SOUR @SR442@
+1 SOUR @SR443@
+1 SOUR @SR492@
+0 @I493@ INDI
+1 NOTE A24 / Family history. See source notes for unresolved relationships.
+1 NAME Samuel /Diernfeld/
+1 SEX M
+1 FAMS @F43@
+0 @I494@ INDI
+1 NOTE A25 / Family history. See source notes for unresolved relationships.
+1 NAME Sam /Berkowitz/
+1 SEX M
+1 FAMS @F44@
+1 SOUR @SR442@
+0 @I495@ INDI
+1 NOTE A26 / Family history. See source notes for unresolved relationships.
+1 NAME Hannah Frank /Sternbach/
+1 SEX F
+1 DEAT
+2 DATE (WWII)
+1 FAMC @F31@
+1 FAMS @F188@
+1 SOUR @SR442@
+0 @I496@ INDI
+1 NOTE A28 / Family history. See source notes for unresolved relationships.
+1 NAME Edward /Sternbach/
+1 SEX M
+1 DEAT
+2 DATE 1998
+1 FAMC @F188@
+1 SOUR @SR442@
+1 SOUR @SR444@
+0 @I497@ INDI
+1 NOTE A30 / Parentage disputed. See source notes for unresolved relationships.
+1 NAME Cheva /Frank/
+1 SEX F
+1 DEAT
+2 DATE (WWII)
+1 FAMC @F31@
+1 SOUR @SR442@
+1 SOUR @SR444@
+0 @I498@ INDI
+1 NOTE A31 / Family history. See source notes for unresolved relationships.
+1 NAME David /Ames/
+1 SEX M
+1 FAMC @F33@
+1 FAMS @F189@
+1 SOUR @SR442@
+1 SOUR @SR443@
+0 @I499@ INDI
+1 NOTE A32 / Family history. See source notes for unresolved relationships.
+1 NAME Fanny Odzer /Ames/
+1 SEX F
+1 FAMC @F182@
+1 FAMS @F189@
+1 SOUR @SR442@
+1 SOUR @SR443@
+0 @I500@ INDI
+1 NOTE A33 / Family history. See source notes for unresolved relationships.
+1 NAME Celia /Ames/
+1 SEX F
+1 FAMC @F33@
+1 FAMS @F190@
+1 SOUR @SR442@
+1 SOUR @SR488@
+0 @I501@ INDI
+1 NOTE A34 / Family history. See source notes for unresolved relationships.
+1 NAME Victor /Drucker/
+1 SEX M
+1 BIRT
+2 DATE (c. 1897–1898)
+1 FAMS @F190@
+1 SOUR @SR442@
+1 SOUR @SR488@
+0 @I502@ INDI
+1 NOTE A35 / Family history. See source notes for unresolved relationships.
+1 NAME Miriam /Ames/
+1 SEX F
+1 FAMC @F33@
+1 SOUR @SR442@
+0 @I503@ INDI
+1 NOTE A36 / Family history. See source notes for unresolved relationships.
+1 NAME Edit  /Ames/
+1 SEX F
+1 FAMC @F33@
+1 FAMS @F191@
+1 SOUR @SR442@
+1 SOUR @SR449@
+1 SOUR @SR444@
+0 @I504@ INDI
+1 NOTE A37 / Family history. See source notes for unresolved relationships.
+1 NAME Haim-Hugo /Deutch/
+1 SEX M
+1 FAMS @F191@
+1 SOUR @SR449@
+0 @I505@ INDI
+1 NOTE A44 / Family history. See source notes for unresolved relationships.
+1 NAME Eddy /Cohen/
+1 SEX M
+1 DEAT
+2 DATE BEF 2026
+1 FAMS @F180@
+1 SOUR @SR440@
+0 @I506@ INDI
+1 NOTE A47 / Family history. See source notes for unresolved relationships.
+1 NAME Hannah /Kornreich/
+1 SEX F
+1 BIRT
+2 DATE 23 NOV 1911
+1 DEAT
+2 DATE 2002
+1 FAMS @F49@
+1 SOUR @SR490@
+0 @I507@ INDI
+1 NOTE A48 / Strong index match. See source notes for unresolved relationships.
+1 NAME Bernard /Juceam/
+1 SEX M
+1 BIRT
+2 DATE (c. 1908–1909)
+1 DEAT
+2 DATE 24 JAN 1978
+1 FAMS @F37@
+1 SOUR @SR484@
+1 SOUR @SR513@
+1 SOUR @SR514@
+0 @F4@ FAM
+1 HUSB @I9@
+1 WIFE @I12@
+0 @F5@ FAM
+1 HUSB @I14@
+1 WIFE @I16@
+0 @F8@ FAM
+1 HUSB @I19@
+1 WIFE @I20@
+1 CHIL @I9@
+1 CHIL @I10@
+0 @F11@ FAM
+1 HUSB @I21@
+1 WIFE @I22@
+1 CHIL @I12@
+0 @F12@ FAM
+1 HUSB @I23@
+1 WIFE @I24@
+1 CHIL @I14@
+0 @F14@ FAM
+1 HUSB @I25@
+1 WIFE @I26@
+1 CHIL @I16@
+0 @F16@ FAM
+1 HUSB @I27@
+1 WIFE @I28@
+1 CHIL @I21@
+1 CHIL @I61@
+1 CHIL @I345@
+1 CHIL @I347@
+1 CHIL @I348@
+0 @F17@ FAM
+1 HUSB @I29@
+1 WIFE @I30@
+1 CHIL @I22@
+1 CHIL @I60@
+0 @F18@ FAM
+1 HUSB @I31@
+1 WIFE @I32@
+1 CHIL @I23@
+0 @F19@ FAM
+1 HUSB @I33@
+1 WIFE @I34@
+1 CHIL @I24@
+1 CHIL @I62@
+1 CHIL @I392@
+0 @F20@ FAM
+1 HUSB @I35@
+1 WIFE @I36@
+1 CHIL @I25@
+1 CHIL @I64@
+1 CHIL @I65@
+1 CHIL @I403@
+0 @F21@ FAM
+1 HUSB @I37@
+1 WIFE @I38@
+1 CHIL @I26@
+1 CHIL @I67@
+0 @F22@ FAM
+1 HUSB @I49@
+1 WIFE @I50@
+1 CHIL @I28@
+1 CHIL @I39@
+1 CHIL @I55@
+1 CHIL @I57@
+1 NOTE Esther Werner’s link to the Ames couple is tentative. The family book records a disagreement about her birth surname.
+0 @F23@ FAM
+1 HUSB @I39@
+1 WIFE @I40@
+1 CHIL @I30@
+1 CHIL @I388@
+0 @F24@ FAM
+1 HUSB @I41@
+1 WIFE @I42@
+1 CHIL @I35@
+1 CHIL @I401@
+0 @F25@ FAM
+1 HUSB @I43@
+1 WIFE @I44@
+1 CHIL @I36@
+0 @F26@ FAM
+1 HUSB @I45@
+1 WIFE @I46@
+1 CHIL @I37@
+0 @F27@ FAM
+1 HUSB @I47@
+1 WIFE @I48@
+1 CHIL @I38@
+1 CHIL @I420@
+0 @F28@ FAM
+1 WIFE @I51@
+1 CHIL @I45@
+0 @F29@ FAM
+1 HUSB @I52@
+1 WIFE @I53@
+1 CHIL @I48@
+0 @F30@ FAM
+1 HUSB @I54@
+1 WIFE @I472@
+1 CHIL @I56@
+1 CHIL @I473@
+1 CHIL @I475@
+1 CHIL @I477@
+1 CHIL @I478@
+1 CHIL @I479@
+1 CHIL @I480@
+1 CHIL @I481@
+1 CHIL @I482@
+0 @F31@ FAM
+1 HUSB @I56@
+1 WIFE @I55@
+1 CHIL @I68@
+1 CHIL @I69@
+1 CHIL @I70@
+1 CHIL @I71@
+1 CHIL @I72@
+1 CHIL @I73@
+1 CHIL @I74@
+1 CHIL @I446@
+1 CHIL @I495@
+1 CHIL @I497@
+0 @F32@ FAM
+1 HUSB @I56@
+1 WIFE @I440@
+0 @F33@ FAM
+1 HUSB @I57@
+1 WIFE @I58@
+1 CHIL @I498@
+1 CHIL @I500@
+1 CHIL @I502@
+1 CHIL @I503@
+0 @F35@ FAM
+1 HUSB @I60@
+1 WIFE @I385@
+0 @F36@ FAM
+1 HUSB @I61@
+1 WIFE @I349@
+1 CHIL @I350@
+1 CHIL @I351@
+0 @F37@ FAM
+1 HUSB @I507@
+1 WIFE @I65@
+0 @F39@ FAM
+1 HUSB @I67@
+1 WIFE @I404@
+0 @F40@ FAM
+1 HUSB @I68@
+1 WIFE @I491@
+0 @F41@ FAM
+1 HUSB @I492@
+1 WIFE @I69@
+1 CHIL @I77@
+0 @F42@ FAM
+1 HUSB @I70@
+1 WIFE @I490@
+0 @F43@ FAM
+1 HUSB @I493@
+1 WIFE @I71@
+1 CHIL @I76@
+0 @F44@ FAM
+1 HUSB @I494@
+1 WIFE @I71@
+0 @F45@ FAM
+1 HUSB @I439@
+1 WIFE @I72@
+0 @F46@ FAM
+1 HUSB @I423@
+1 WIFE @I73@
+1 CHIL @I75@
+1 CHIL @I425@
+1 CHIL @I430@
+1 CHIL @I432@
+1 CHIL @I434@
+1 CHIL @I435@
+0 @F47@ FAM
+1 HUSB @I441@
+1 WIFE @I74@
+1 CHIL @I442@
+0 @F48@ FAM
+1 HUSB @I75@
+1 WIFE @I424@
+0 @F49@ FAM
+1 HUSB @I78@
+1 WIFE @I506@
+0 @F148@ FAM
+1 HUSB @I348@
+1 WIFE @I352@
+0 @F150@ FAM
+1 HUSB @I354@
+1 WIFE @I351@
+0 @F151@ FAM
+1 HUSB @I355@
+1 WIFE @I351@
+0 @F159@ FAM
+1 HUSB @I393@
+1 WIFE @I392@
+0 @F162@ FAM
+1 HUSB @I401@
+1 WIFE @I402@
+0 @F163@ FAM
+1 HUSB @I425@
+1 WIFE @I426@
+1 CHIL @I427@
+1 CHIL @I429@
+0 @F164@ FAM
+1 HUSB @I427@
+1 WIFE @I428@
+0 @F165@ FAM
+1 HUSB @I430@
+1 WIFE @I431@
+0 @F166@ FAM
+1 HUSB @I433@
+1 WIFE @I432@
+0 @F167@ FAM
+1 HUSB @I436@
+1 WIFE @I435@
+1 CHIL @I437@
+1 CHIL @I438@
+0 @F168@ FAM
+1 WIFE @I440@
+1 CHIL @I439@
+1 CHIL @I441@
+0 @F169@ FAM
+1 HUSB @I442@
+1 WIFE @I443@
+0 @F170@ FAM
+1 HUSB @I444@
+1 WIFE @I445@
+1 CHIL @I443@
+0 @F171@ FAM
+1 HUSB @I446@
+1 WIFE @I447@
+1 CHIL @I448@
+1 CHIL @I449@
+1 CHIL @I451@
+1 CHIL @I452@
+1 CHIL @I454@
+1 CHIL @I456@
+1 CHIL @I459@
+1 CHIL @I461@
+1 CHIL @I462@
+0 @F172@ FAM
+1 HUSB @I450@
+1 WIFE @I449@
+1 CHIL @I463@
+1 CHIL @I465@
+1 CHIL @I466@
+0 @F173@ FAM
+1 HUSB @I453@
+1 WIFE @I452@
+1 CHIL @I468@
+1 CHIL @I470@
+0 @F174@ FAM
+1 HUSB @I454@
+1 WIFE @I455@
+0 @F175@ FAM
+1 WIFE @I456@
+1 CHIL @I457@
+1 CHIL @I458@
+0 @F176@ FAM
+1 HUSB @I459@
+1 WIFE @I460@
+0 @F177@ FAM
+1 HUSB @I463@
+1 WIFE @I464@
+0 @F178@ FAM
+1 HUSB @I466@
+1 WIFE @I467@
+0 @F179@ FAM
+1 HUSB @I469@
+1 WIFE @I468@
+0 @F180@ FAM
+1 HUSB @I505@
+1 WIFE @I470@
+1 CHIL @I471@
+0 @F181@ FAM
+1 HUSB @I474@
+1 WIFE @I473@
+0 @F182@ FAM
+1 HUSB @I476@
+1 WIFE @I475@
+1 CHIL @I499@
+0 @F183@ FAM
+1 HUSB @I477@
+1 CHIL @I483@
+0 @F184@ FAM
+1 HUSB @I478@
+1 CHIL @I484@
+1 CHIL @I486@
+1 CHIL @I488@
+0 @F185@ FAM
+1 HUSB @I485@
+1 WIFE @I484@
+0 @F186@ FAM
+1 HUSB @I487@
+1 WIFE @I486@
+0 @F187@ FAM
+1 HUSB @I489@
+1 WIFE @I488@
+0 @F188@ FAM
+1 WIFE @I495@
+1 CHIL @I496@
+0 @F189@ FAM
+1 HUSB @I498@
+1 WIFE @I499@
+0 @F190@ FAM
+1 HUSB @I501@
+1 WIFE @I500@
+0 @F191@ FAM
+1 HUSB @I504@
+1 WIFE @I503@
+0 @SR404@ SOUR
+1 TITL Bukowsko Jewish birth certificates · 41 A* and 41b
+1 NOTE Freida, born 29 December 1900, is listed with Szloma Werner and Ryfka Ames. Page 41 A gives Brzezowiec and flags further details. The certificate may have been issued later. Obtain both sides and comp
+2 CONC are the district and house number.
+1 NOTE https://semanchuk.com/gen/data/debbieg/BukowskoBirths/jewish.html#:~:text=Freida%20Werner
+0 @SR405@ SOUR
+1 TITL Bukowsko Jewish marriage notices · 22, 22a and 23
+1 NOTE Lisko notices 22 and 22a pair Freida Werner, born 29 December 1900, with Leibe Kornreich, born 1896 in Szczawne. Bukowsko 23 has Leib Korenreich. The parents’ surnames fit both households. The notices
+2 CONC  do not establish the wedding date or town.
+1 NOTE https://www.semanchuk.com/gen/data/debbieg/BukowskoBanns1850-1975/index_jewish.html#:~:text=Leibe%20Kornreich
+0 @SR406@ SOUR
+1 TITL Bukowsko marriage notices · 18, 18a and 19
+1 NOTE Jochewet Kornreich, born 4 May 1904, and Leiser Singer of Czaszyn. Her village and the two parental surnames resemble Leon’s. Test whether she is Chavid in the family book using given names, addresses
+2 CONC  and witnesses.
+1 NOTE https://www.semanchuk.com/gen/data/debbieg/BukowskoBanns1850-1975/index_jewish.html#:~:text=Jochewet%20Kornreich
+0 @SR407@ SOUR
+1 TITL Bukowsko birth certificates · 35 A and B
+1 NOTE Leiser Ames was born in Czaszyn in 1895 to Arji Singer and Chana Ames. Compare this with the 1928 groom and Regina’s sister Channa. Neither identification is proved.
+1 NOTE https://semanchuk.com/gen/data/debbieg/BukowskoBirths/jewish.html#:~:text=Leiser%20Ames
+0 @SR408@ SOUR
+1 TITL Pinsk Jewish family lists · coverage
+1 NOTE The 1874 main list covers all 1,256 families. Some additions still await transcription. The first 793 families are missing in 1894. Look for Abraham at about 11 or 12 only after confirming his town an
+2 CONC d his father’s name.
+1 NOTE https://www.jewishgen.org/belarus/belarus_familylists.html
+0 @SR409@ SOUR
+1 TITL Minsk · NIAB fond 333, inventory 9
+1 NOTE Files 871–873 cover Pinsk district Jewish lists in 1874–76. For earlier families check 868–869, 743 and 217/268. The locality index reaches 1811. No Grover identification yet.
+1 NOTE https://inv.velikie.org/archive/niab/333/9/
+0 @SR410@ SOUR
+1 TITL Podhajce · AGAD collection 300
+1 NOTE Search index 2651 for Herman Schechter, reportedly born 21 October 1908. Use the entry number in register 2650, volume XXXVI. Compare parents with Isaac and Anna before assigning the same hometown to 
+2 CONC his sister Gussie.
+1 NOTE https://agad.gov.pl/inwentarze/Mojz300x.xml#:~:text=Sygn.%3A%202651
+0 @SR411@ SOUR
+1 TITL New York municipal death index · FamilySearch P3CL-94S
+1 NOTE The linked index gives Jeanette Schwartz, died 17 August 1940. The family profile names parents Louis Glazer and Fannie Epstein. Jennie and Jeanette occur separately with identical years. Retain one p
+2 CONC erson pending separate birth evidence.
+1 NOTE https://ancestors.familysearch.org/en/P3CL-94S/jeanette-glazer-1896-1940
+0 @SR412@ SOUR
+1 TITL Mount Hebron · block 4, reference 3
+1 NOTE Rachmial Schwarzbarth, Bessie Schwartzbarth and Moses Schwartzbarth are in 4-3-C, plots 3-14, 4-14 and 5-14. The common society and adjacent graves support a records search. Their family relationships
+2 CONC  are open.
+1 NOTE https://www.mounthebroncemetery.com/interments/?block=4&fname=&lname=&page=2&reference=3&society=&yod=
+0 @SR413@ SOUR
+1 TITL Museum of Family History · burial society gate
+1 NOTE The Szczawne–Kulaszner society at New Montefiore names both a Werner and a Kornreich. It supports searching the district. Individual identity remains unverified.
+1 NOTE https://www.museumoffamilyhistory.com/lia-sg-01sp.htm
+0 @SR414@ SOUR
+1 TITL JewishGen · Bukowsko court list
+1 NOTE A list compiled by Marek Silarski includes Millech Kornreich and Lacia Werner. Check the file, residence, children and spouse before connecting Millech to Leon’s father.
+1 NOTE https://kehilalinks.jewishgen.org/Bukowsko/
+0 @SR415@ SOUR
+1 TITL Sanok State Archive · Bukowsko court 60/1900/0
+1 NOTE The archive lists 533 probate units in series A. A name lookup is needed to determine whether the court-list names occur there. The catalog does not establish a specific estate.
+1 NOTE https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/170555
+0 @SR416@ SOUR
+1 TITL Lesko · Jewish civil registers 60/448/0
+1 NOTE No convincing match in unit 6, scans 183–193 for 1928 marriages, or unit 2, scans 102–105 near Regina’s reported April 1880 birth. Unit 7, scans 131–134 and 142 were a partial check of 1916 deaths. Se
+2 CONC parate from the Przemyśl notices.
+1 NOTE https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/156235
+0 @SR417@ SOUR
+1 TITL JRI-Poland · Lesko project 8340
+1 NOTE AMES appears in a collection covering births 1882–84 and deaths 1877–84, 1888–1900 and 1940–41. This is a surname hit. Individual entries require a researcher account.
+1 NOTE https://jri-poland.org/project-explorer/lesko/vital--records--project--8340/
+0 @SR418@ SOUR
+1 TITL Przemyśl land maps · collection 56/126/0
+1 NOTE Map references for Brzozowiec 150M, Czaszyn 292M, Szczawne 1645M, Kulaszne 852M and Drohobyczka 375M. Use house numbers from vital records to locate households and test them in property registers.
+1 NOTE https://www.geshergalicia.org/wp-content/uploads/2015/01/Cadastral-Maps_Records-in-Fond-126-in-the-Polish-State-Archives-Przemy%C5%9Bl.pdf
+0 @SR419@ SOUR
+1 TITL Galician town locator · 1900
+1 NOTE Czaszyn appears under Lisko on page 12, Drohobyczka under Dubiecko on page 16 and Szczawne under Bukowsko Miasto on page 72. Page 7 lists a separate Brzezowiec under Brzesko. Be cautious about similar
+2 CONC  place names.
+1 NOTE https://www.geshergalicia.org/wp-content/uploads/2014/09/1900Galician_Town_Locator2.pdf
+0 @SR420@ SOUR
+1 TITL National Archives · naturalization files
+1 NOTE Request Eastern District of New York petitions 167515, volume 556 for Frieda, and 390736, volume 1394 for Leo, as listed in R042 and R044. Compare towns and arrival dates against the conflicting 1928 
+2 CONC and 1929 accounts.
+1 NOTE https://www.archives.gov/philadelphia/finding-aids/nyc/naturalization-holdings
+0 @SR421@ SOUR
+1 TITL New Jersey death certificate · item 12
+1 NOTE Murray’s death certificate could give Beatrice’s surname before marriage. Check the answer against a birth or marriage document to guard against an informant error.
+1 NOTE https://edrs.nj.gov/documents/Instructions_for_Completing_Items_on_the_DCForm_after_feb192007.pdf#page=2
+0 @SR422@ SOUR
+1 TITL Social Security · original SS-5 application
+1 NOTE With proof of death, the SSA age-100 rule could permit disclosure of the parents’ names on Murray’s original application from 9 February 2027 onward. Verify the current conditions before ordering.
+1 NOTE https://www.ssa.gov/foia/request.html
+0 @SR423@ SOUR
+1 TITL I. J. Morris · Milton Kornrich
+1 NOTE The funeral home gives 14 August 1933 and 17 March 2020. The birth date agrees with the family book. This notice does not enumerate the full descendant line.
+1 NOTE https://www.dignitymemorial.com/obituaries/dix-hills-ny/milton-kornrich-9088292
+0 @SR424@ SOUR
+1 TITL Westchester Reform Temple · remembrance book p. 52
+1 NOTE A memorial grouping brings together Milton, Jeannette and Henry Schwartz with members of the Gersh family. This supports the household identification without assigning a parent to each name.
+1 NOTE https://www.wrtemple.org/wp-content/uploads/2022/07/2021-Book-of-Remembrance.pdf#page=52
+0 @SR425@ SOUR
+1 TITL Adele Evelyn Kohlman Siegel · Houston
+1 NOTE A family notice links the Siegel and Friedman households through a daughter, two grandchildren and a great-grandchild. It supports the Houston family group but cannot by itself establish the paternal 
+2 CONC connection.
+1 NOTE https://www.legacy.com/us/obituaries/legacyremembers/adele-siegel-obituary?id=8271464
+0 @SR426@ SOUR
+1 TITL Isaac Frank and Pearl Rand · generations 3–4
+1 NOTE The chart pairs Isaac Frank with Pearl Rand beneath Leibusch Frank and Richa Ames. A family photograph supports this pairing. The narrative about Isaac and Cheva is ambiguous.
+1 NOTE https://www.frankfamilycircle.com/issac-frank-branch-3-4
+0 @SR427@ SOUR
+1 TITL Frank family chart · generations 4–5
+1 NOTE The branches through Mary, Evelyn, Joseph and Max appear with spouses and descendants.
+1 NOTE https://www.frankfamilycircle.com/issac-frank-branch-4-5
+0 @SR428@ SOUR
+1 TITL Frank family chart · generations 5–6
+1 NOTE Use the family group headings with the obituaries. The printed dates include obvious errors.
+1 NOTE https://www.frankfamilycircle.com/isaac-frank-branch-5-6
+0 @SR429@ SOUR
+1 TITL Frank family chart · generations 6–7
+1 NOTE This generation includes descendants from several branches. Some of the chart’s connecting lines are ambiguous, so the exact parent is left open in those cases.
+1 NOTE https://www.frankfamilycircle.com/isaac-frank-branch-6-7
+0 @SR430@ SOUR
+1 TITL ANU Museum · tree 4155
+1 NOTE Contributed family tree links Leonard Kirshner to Sam Kirshner and Mary Frank, with Isaac Frank and Pearl Rand above them. Possibly derived from the same family compilation.
+1 NOTE https://dbs.anumuseum.org.il/skn/en/c6/e22720526/Personalities/Kirshner_Leonard
+0 @SR431@ SOUR
+1 TITL Sidney Kirshner · 1997 obituary
+1 NOTE Compare the family members listed here with the Frank family charts before assigning individual parent links.
+1 NOTE https://archive.timesleader.com/article/908278/sidney-kirshner-march-23-1997-sidney-s-kirshner-75-of-mary-street-shavertown-kingston-township-died-sunday-at-the-rochester-general-hospital-rochester-n-
+2 CONC y
+0 @SR432@ SOUR
+1 TITL Roberta Kirshner · 2020 obituary
+1 NOTE The 2020 obituary corrects a conflicting chart date and identifies eight children.
+1 NOTE https://www.rosenbergfuneralchapel.com/obituary/ROBERTA-KIRSHNER
+0 @SR433@ SOUR
+1 TITL Norman Kirshner · Duke University
+1 NOTE Duke identifies the parents as Samuel and Marie Frank Kirshner. Norman became the first chair of pharmacology at Duke in 1977.
+1 NOTE https://today.duke.edu/2010/06/kirshner.html
+0 @SR434@ SOUR
+1 TITL Norman Kirshner · 2010 obituary
+1 NOTE Compare the family members listed here with the Frank family charts before assigning individual parent links.
+1 NOTE https://www.legacy.com/us/obituaries/newsobserver/name/norman-kirshner-obituary?id=12751191
+0 @SR435@ SOUR
+1 TITL Leonard Kirshner · 2006 obituary
+1 NOTE Compare the family members listed here with the Frank family charts before assigning individual parent links.
+1 NOTE https://www.legacy.com/us/obituaries/legacyremembers/leonard-kirshner-obituary?id=26246542
+0 @SR436@ SOUR
+1 TITL Marilyn Kirshner · 2002 obituary
+1 NOTE Compare the family members listed here with the Frank family charts before assigning individual parent links.
+1 NOTE https://archive.timesleader.com/article/1032241/marilyn-kirshner-2
+0 @SR437@ SOUR
+1 TITL Jack Kanter · 1993 obituary
+1 NOTE Compare the family members listed here with the Frank family charts before assigning individual parent links.
+1 NOTE https://archive.timesleader.com/article/826024/jack-kanter-march-20-1993-jack-d-kanter-40-of-butler-street-kingston-died-saturday-morning-at-wilkes-barre-general-hospital
+0 @SR438@ SOUR
+1 TITL Patricia Roth Kanter · 2011 obituary
+1 NOTE Compare the family members listed here with the Frank family charts before assigning individual parent links.
+1 NOTE https://archive.timesleader.com/article/182689/stories-patricia-roth-kanter80269
+0 @SR439@ SOUR
+1 TITL E. Robert Feibus · 2024 obituary
+1 NOTE The 2024 notice links the Feibus and Gleason households through two children and four grandchildren.
+1 NOTE https://www.tributearchive.com/obituaries/33977805/e-robert-feibus
+0 @SR440@ SOUR
+1 TITL Renee Ruth Cohen · 2026 obituary
+1 NOTE A 2026 memorial identifies Renee as the daughter of Sam and Evelyn Miller and names both children.
+1 NOTE https://feldmanmortuary.com/tribute/details/5500/Renee-Cohen/obituary.html
+0 @SR441@ SOUR
+1 TITL Judy Cohen Bary · 2015 obituary
+1 NOTE Compare the family members listed here with the Frank family charts before assigning individual parent links.
+1 NOTE https://www.legacy.com/us/obituaries/legacyremembers/judy-cohen-obituary?id=43097876
+0 @SR442@ SOUR
+1 TITL Frank Family History · Lea Susan Chartock, 2000
+1 NOTE A firsthand family compilation with conflicting claims. The account places Frieda in Budapest, Prague and Vienna. Her parentage as implied there conflicts with the Bukowsko certificates.
+1 NOTE https://www.frankfamilycircle.com/frank-family-history
+0 @SR443@ SOUR
+1 TITL Ames family seder and Weiss documents
+1 NOTE Includes a family photograph from about 1936, Mary Frank and Solomon Weiss’s 1923 marriage certificate and Mary’s 1941 naturalization.
+1 NOTE https://www.frankfamilycircle.com/early-years-in-america-c1pl1
+0 @SR444@ SOUR
+1 TITL Photographs in Europe
+1 NOTE A Polish photograph places Isaac and Pearl with Mary Kirschner and Evelyn Miller. Another identifies Cheva and Harry Frank with Irving. Etka and Max Ames appear separately in 1920s Austria.
+1 NOTE https://www.frankfamilycircle.com/while-in-europe
+0 @SR445@ SOUR
+1 TITL Frank family Holocaust memorial
+1 NOTE The 2000 family memorial names Max and Mania Ames, among others. It does not assign specific parents to either one.
+1 NOTE https://www.frankfamilycircle.com/holocaust-memorial
+0 @SR446@ SOUR
+1 TITL Daniel Kanter · 2022 obituary
+1 NOTE The notice names a spouse, four children and seven grandchildren. The seven given names agree with the chart.
+1 NOTE https://www.legacy.com/us/obituaries/golackawanna/name/daniel-kanter-obituary?id=36813729
+0 @SR447@ SOUR
+1 TITL Trudy Gober · 2024 obituary
+1 NOTE An independent family notice links the Kirshner household across two generations, naming two grandchildren.
+1 NOTE https://www.tributearchive.com/obituaries/33003989/gertrude-trudy-gober
+0 @SR448@ SOUR
+1 TITL Jay Breitman · 2013 obituary
+1 NOTE Names a brother and sister-in-law, two nephews and a niece, supporting the modern spelling of the surname.
+1 NOTE https://www.dignitymemorial.com/obituaries/austin-tx/jay-breitman-8214963
+0 @SR449@ SOUR
+1 TITL Memoir · Tamar Fink Arbel
+1 NOTE Tamar records how Etka Ames and Haim-Hugo Deutch settled at Herut. Her history of Sara Frank and Mendel Kornfeld names the children and explains the changed surnames Kalina and Ben-Ya’acov.
+1 NOTE https://www.frankfamilycircle.com/sara-kornfeld
+0 @SR450@ SOUR
+1 TITL Kornfeld chart · generations 4–5
+1 NOTE The chart sets out the Kornfeld family, with conflicting and incomplete dates in several entries. Check the Europe photo captions and the family memoir separately.
+1 NOTE https://www.frankfamilycircle.com/sarah-frank-branch-4-5
+0 @SR451@ SOUR
+1 TITL Frank Family Circle · club presidents
+1 NOTE The list distinguishes Leonard J. Weiss of Long Island from Leonard Weiss of Honesdale. Records referring to a Leonard Weiss need a second identifying detail.
+1 NOTE https://www.frankfamilycircle.com/presidents
+0 @SR452@ SOUR
+1 TITL Crystal Lake · Leonard J. Weiss
+1 NOTE The writer distinguishes his own recollections from those of a second Lenny Weiss of Honesdale. The family history dates the first reunion to 4 September 1960.
+1 NOTE https://www.frankfamilycircle.com/crystal-lake-c1cf0
+0 @SR453@ SOUR
+1 TITL Harold B. Kornfeld · Carlucci-Golden-DeSantis, 2025
+1 NOTE Names parents Louis and Bertha Roth Kornfeld, siblings, spouse, nephew, five children and three spouses. Reports eight grandchildren and six great-grandchildren.
+1 NOTE https://www.nepafuneralhome.com/obituary/Harold-Kornfeld
+0 @SR454@ SOUR
+1 TITL Rabbi Marc Soloway · Boulder Jewish News, November 11, 2025
+1 NOTE Provides Harold’s Hebrew name and two names among the eight grandchildren. The birthplace and length of marriage vary from the funeral notice.
+1 NOTE https://boulderjewishnews.org/2025/baruch-dayan-haemet-harold-kornfeld-zl/
+0 @SR455@ SOUR
+1 TITL Larry Gelb · Legacy Remembers, April 29, 2020
+1 NOTE Identifies the jazz musician’s parents as Ruth Kornfeld Gelb and Harold Gelb. Separates his two daughters from three stepchildren and names his two brothers.
+1 NOTE https://www.legacy.com/us/obituaries/legacyremembers/larry-gelb-obituary?id=2108144
+0 @SR456@ SOUR
+1 TITL Bruce Gelb · Daily Breeze, December 16, 2006
+1 NOTE Names the mother, two brothers, wife and three children. The 2020 notice links the same family across Pennsylvania and California.
+1 NOTE https://www.legacy.com/us/obituaries/dailybreeze/name/bruce-gelb-obituary?id=25336267
+0 @SR457@ SOUR
+1 TITL Joseph S. Kalina with Stanley R. Alten · A Holocaust Odyssey, 1994
+1 NOTE Book catalog and synopsis. The family memoir connects the writer, Joe, to the Kornfeld siblings. The book concerns his experience in Slovakia.
+1 NOTE https://books.google.com/books/about/A_Holocaust_Odyssey.html?id=4dRtAAAAMAAJ
+0 @SR458@ SOUR
+1 TITL Dr. Leonard Weiss · Tri-County Independent, December 31, 2018
+1 NOTE Identifies his parents, childhood on Monroe Avenue in Scranton, wartime service and career as a Honesdale optometrist. Names wife Sally, three children and four grandchildren.
+1 NOTE https://www.legacy.com/us/obituaries/tricountyindependent/name/leonard-weiss-obituary?id=12065323
+0 @SR459@ SOUR
+1 TITL Sally Shair Weiss · Arthur A. Bryant Funeral Home, 2014
+1 NOTE Gives the Shair parents and the same three children and four grandchildren as the 2018 notice. The narrative gives 1931 as her birth year despite a header error.
+1 NOTE https://bryantfuneralhome.com/tribute/details/256/Sally-Weiss/obituary.html
+0 @SR460@ SOUR
+1 TITL Leonard James Weiss · Introduction to the family chronicle
+1 NOTE The signed introduction identifies Leonard James Weiss as the organizer of the 2000 book.
+1 NOTE https://www.frankfamilycircle.com/our-story
+0 @SR461@ SOUR
+1 TITL Stecker · Weiss family reconstruction, Solomon and Morris of Galicia
+1 NOTE An unsourced family reconstruction names Mary Frank as Solomon’s wife and gives an estimated death around 1976, conflicting with the 1942 burial attribution. Its descriptions of descendants need indep
+2 CONC endent confirmation.
+1 NOTE https://www.mstecker.com/pages/weiss-swf.htm
+0 @SR462@ SOUR
+1 TITL Ruth Kerber · A.R.N. Funeral and Cremation Services, October 2016
+1 NOTE Identifies Max and Rose as parents, Milton as brother, two late husbands, five children and twelve grandchildren. It does not distinguish step or adoptive links.
+1 NOTE https://www.arnmortuary.com/obituaries/ruth-kerber
+0 @SR463@ SOUR
+1 TITL Milton Schwartz · New York Times, October 23, 2008
+1 NOTE The tribute by Herrick, Feinstein names Alice, two sons, two daughters-in-law and eight grandchildren without assigning the grandchildren to households.
+1 NOTE https://www.legacy.com/us/obituaries/nytimes/name/milton-schwartz-obituary?id=28961756
+0 @SR464@ SOUR
+1 TITL Milton Schwartz · archived obituary extract, October 19, 2008
+1 NOTE Use the entry for Milton (Chic), husband of Alice. The date, wife and children match the family tree and the professional tribute.
+1 NOTE https://www.mesaieux.com/genealogy/milton_schwartz
+0 @SR465@ SOUR
+1 TITL Sylvia Koch · Chicago Tribune, July 31, 2007
+1 NOTE The Chicago notice includes three Koch grandchildren also listed under Ruth Kerber. Check the in-law connection before assigning relatives.
+1 NOTE https://www.legacy.com/us/obituaries/chicagotribune/name/sylvia-koch-obituary?id=2495218
+0 @SR466@ SOUR
+1 TITL The Jewish Post & Opinion · Indiana, December 14, 2016, page 8
+1 NOTE The Kerber obituary in print repeats the family notice. Treat these as two copies of the same testimony.
+1 NOTE https://jewishpostopinion.com/wp-content/uploads/2016/12/IN-12_14_16F.pdf#page=8
+0 @SR467@ SOUR
+1 TITL NYC · Brooklyn 1924 · Death 22381
+1 NOTE Bessie Schwartzbarth. The city index gives age 78, implying a birth around 1846, and a date one day after the cemetery record. Verify both dates, maiden name and parents on the certificate.
+1 NOTE https://data.cityofnewyork.us/resource/797j-9xvg.json?county=kings&year=1924&number=22381
+0 @SR468@ SOUR
+1 TITL NYC · Manhattan 1934 · Death 7849
+1 NOTE Moses H Schwarzbarth, 67. The burial register places Moses Schwartzbarth immediately adjacent to Bessie and gives the same date. This does not establish a relationship.
+1 NOTE https://data.cityofnewyork.us/resource/797j-9xvg.json?county=manhattan&year=1934&number=7849
+0 @SR469@ SOUR
+1 TITL NYC · Manhattan 1925 · Death 21040
+1 NOTE Jennie Schwartz. Exact death date from the family tree. Age 50 implies a birth around 1875. Her husband or parents are needed to distinguish other women of that name.
+1 NOTE https://data.cityofnewyork.us/resource/797j-9xvg.json?county=manhattan&year=1925&number=21040
+0 @SR470@ SOUR
+1 TITL NYC · Brooklyn 1940 · Death 16859
+1 NOTE Jeanette Schwartz. Age 44 agrees with the tree and date. The FamilySearch municipal death derivative spells her birth surname Glazer.
+1 NOTE https://data.cityofnewyork.us/resource/797j-9xvg.json?county=kings&year=1940&number=16859
+0 @SR471@ SOUR
+1 TITL NYC · Brooklyn 1936 · Death 6184
+1 NOTE Fannie Epstein, 64. Same birth surname, age range and death date as Fannie Glaser in the tree. The surname at death differs. Confirm spouse or parents before merging.
+1 NOTE https://data.cityofnewyork.us/resource/797j-9xvg.json?county=kings&year=1936&number=6184
+0 @SR472@ SOUR
+1 TITL NYC · Manhattan 1908 · Marriage 23605
+1 NOTE Irving Grover and Minnie Cohen. Both names and exact date match. Look for Abraham and Rose or Rachel among the parents, then compare with William’s certificate.
+1 NOTE https://data.cityofnewyork.us/resource/j62e-7maa.json?county=MANHATTAN&year=1908&number=23605
+0 @SR473@ SOUR
+1 TITL NYC · Manhattan 1908 · Marriage 6350
+1 NOTE William B Grover and Anna Yeblan. The middle initial and given names agree with the family tree. Compare parents against Irving’s December marriage before accepting the surname Yeblan.
+1 NOTE https://data.cityofnewyork.us/resource/j62e-7maa.json?county=MANHATTAN&year=1908&number=6350
+0 @SR474@ SOUR
+1 TITL NYC · Brooklyn 1936 · Marriage 11609
+1 NOTE Arthur B Grover and Ruth Schwartz match the saved initials and partner. The 1937 index contains a second similar pair. Compare the signatures, parents and addresses on both.
+1 NOTE https://data.cityofnewyork.us/resource/j62e-7maa.json?county=KINGS&year=1936&number=11609
+0 @SR475@ SOUR
+1 TITL NYC · Brooklyn 1937 · Marriage 10747
+1 NOTE Arthur R Grover and Ruth Schwartz. Same pair of names as in 1936 except for the groom’s middle initial. The two records could relate to different people or ceremonies.
+1 NOTE https://data.cityofnewyork.us/resource/j62e-7maa.json?county=KINGS&year=1937&number=10747
+0 @SR476@ SOUR
+1 TITL NYC · Manhattan 1920 · Marriage 1633
+1 NOTE The Manhattan index reads “geatrice Nadell.” Bronx license 6577 from 19 days earlier gives Beatrice Nadell and Isidor Friedman. Compare the originals to the family’s occupations, addresses and childre
+2 CONC n before assigning a surname.
+1 NOTE https://data.cityofnewyork.us/resource/j62e-7maa.json?county=MANHATTAN&year=1920&number=1633
+0 @SR477@ SOUR
+1 TITL NYC · Manhattan 1895 · Marriage 472
+1 NOTE Louis Glosser and Fannie Epstein. The date field says December 30 of 1894, registered under 1895. The tree gives 1891 and a child born in 1892. Check both parents and households.
+1 NOTE https://data.cityofnewyork.us/resource/j62e-7maa.json?county=MANHATTAN&year=1895&number=472
+0 @SR478@ SOUR
+1 TITL NYC · Manhattan 1918 · Marriage 14842
+1 NOTE Henry Schwartz on May 18, 1918, matching the tree. A Hannah Levy index row under the same number has a different date and soundex. No matching Jeanette row in the extract. Do not infer that Hannah was
+2 CONC  the bride.
+1 NOTE https://data.cityofnewyork.us/resource/j62e-7maa.json?county=MANHATTAN&year=1918&number=14842
+0 @SR479@ SOUR
+1 TITL NYC · Brooklyn 1909 · Birth 30812
+1 NOTE Ruth Grover, September 27, 1909. Matches full date for the sister of Arthur Grover. Keep her distinct from his wife Ruth Schwartz.
+1 NOTE https://data.cityofnewyork.us/resource/5gq7-rgmv.json?county=KINGS&year=1909&number=30812
+0 @SR480@ SOUR
+1 TITL NYC · Manhattan 1897 · Birth 25822
+1 NOTE Maile Glaser, June 26, 1897. Matches the date of birth for Mollie Glaser and the family grouping in the FamilySearch tree. Inspect parents to confirm.
+1 NOTE https://data.cityofnewyork.us/resource/5gq7-rgmv.json?county=MANHATTAN&year=1897&number=25822
+0 @SR481@ SOUR
+1 TITL NYC · Brooklyn 1934 · Marriage 9870
+1 NOTE Albert Molin and Theresa Schechter match Tess Schechter and Albert in the family archive. Compare her parents with Gussie’s to verify the sibling relationship.
+1 NOTE https://data.cityofnewyork.us/resource/j62e-7maa.json?county=KINGS&year=1934&number=9870
+0 @SR482@ SOUR
+1 TITL NYC · Manhattan 1907 · Marriage 7102
+1 NOTE Irving Grover and Minnie Cohen appear under the identical names 21 months before the December 1908 entry. Compare ages, signatures and parents to establish whether the two documents refer to the same 
+2 CONC couple.
+1 NOTE https://data.cityofnewyork.us/resource/j62e-7maa.json?county=MANHATTAN&year=1907&number=7102
+0 @SR483@ SOUR
+1 TITL NYC · Brooklyn 1936 · Marriage 17206
+1 NOTE Both spouses are indexed with the same surname. Fred B. and Harriet occupy neighboring graves beside Leonard at New Montefiore. Check the couple’s parents on the certificate to identify which Grover, 
+2 CONC if either, was Arthur’s sibling.
+1 NOTE https://data.cityofnewyork.us/resource/j62e-7maa.json?county=KINGS&year=1936&number=17206
+0 @SR484@ SOUR
+1 TITL NYC · Brooklyn 1935 · Marriage 11301
+1 NOTE Ruth Grover appears alongside Bernard Juceam. Their adjoining graves and the exact match to Ruth Marion Grover’s date of death strongly favor Arthur’s sister. The certificate could confirm her parents
+2 CONC .
+1 NOTE https://data.cityofnewyork.us/resource/j62e-7maa.json?county=KINGS&year=1935&number=11301
+0 @SR485@ SOUR
+1 TITL NYC · Manhattan 1928 · Marriage 31642
+1 NOTE Strong pair. The date is a year later than the family book. Four other Max Kornreich index entries in the city during 1919–28 have different brides. Compare his parents with Melech Kornreich and Esthe
+2 CONC r Werner.
+1 NOTE https://data.cityofnewyork.us/resource/j62e-7maa.json?county=MANHATTAN&year=1928&number=31642
+0 @SR486@ SOUR
+1 TITL NYC · Queens 1932 · Marriage 2159
+1 NOTE Candidate for Leo’s brother and his wife Esther. The maiden name is new. Compare his parents and the names of their children before joining this record. Retain the exact spelling Kamisky.
+1 NOTE https://data.cityofnewyork.us/resource/j62e-7maa.json?county=QUEENS&year=1932&number=2159
+0 @SR487@ SOUR
+1 TITL NYC · Manhattan 1934 · Marriage 18529
+1 NOTE The pair fits the names in the family tree, where her surname appears as Moscowitz. This predates the November 1937 border crossing listed for Joseph. Check the crossing for previous residence and the
+2 CONC  certificate for his parents.
+1 NOTE https://data.cityofnewyork.us/resource/j62e-7maa.json?county=MANHATTAN&year=1934&number=18529
+0 @SR488@ SOUR
+1 TITL NYC · Manhattan 1921 · Marriage 7119
+1 NOTE Strong match to the couple in the family chronicle. Check the bride’s parents against Isaac Ames and Molly Siegel.
+1 NOTE https://data.cityofnewyork.us/resource/j62e-7maa.json?county=MANHATTAN&year=1921&number=7119
+0 @SR489@ SOUR
+1 TITL NYC · Manhattan 1942 · Death 15853
+1 NOTE Age 75. Name, date and age range support Molly Siegel Ames, wife of Isaac. The index gives no parents.
+1 NOTE https://data.cityofnewyork.us/resource/797j-9xvg.json?county=manhattan&year=1942&number=15853
+0 @SR490@ SOUR
+1 TITL NYC · Manhattan 1933 · Marriage 937
+1 NOTE Possible match to the couple in the family’s Queens census copy. Their connection to Leo remains unresolved.
+1 NOTE https://data.cityofnewyork.us/resource/j62e-7maa.json?county=MANHATTAN&year=1933&number=937
+0 @SR491@ SOUR
+1 TITL NYC · Brooklyn 1935 · Marriage 3939
+1 NOTE Surname and first name alone are weak evidence for Benny Kornreich. Keep unlinked until both parents can be checked.
+1 NOTE https://data.cityofnewyork.us/resource/j62e-7maa.json?county=KINGS&year=1935&number=3939
+0 @SR492@ SOUR
+1 TITL NYC · Manhattan 1913 · Marriage 804
+1 NOTE Both entries read December 28 of 1912 in the 1913 index. For lookup use 1913. Likely the Gussie Frank Englander from the Scranton household.
+1 NOTE https://data.cityofnewyork.us/resource/j62e-7maa.json?county=MANHATTAN&year=1913&number=804
+0 @SR493@ SOUR
+1 TITL NYC · Manhattan 1924 · Marriage 2667
+1 NOTE Use index year 1924. Mary’s index entry says December 21, 1923, matching the family caption. Solomon’s gives the 22nd. An extra unrelated index row shares this number. Check the certificate.
+1 NOTE https://data.cityofnewyork.us/resource/j62e-7maa.json?county=MANHATTAN&year=1924&number=2667
+0 @SR494@ SOUR
+1 TITL NYC · Brooklyn 1925 · Marriage 7799
+1 NOTE The city index reverses the middle letters of Esther’s name. Check against the Scranton couple and compare the parents with those on Mary’s marriage certificate.
+1 NOTE https://data.cityofnewyork.us/resource/j62e-7maa.json?county=KINGS&year=1925&number=7799
+0 @SR495@ SOUR
+1 TITL NYC · Brooklyn 1931 · Marriage 2999
+1 NOTE The family history mentions Betty Frank Binik. Her parents’ names on this certificate could help distinguish the Harry and Isaac branches. The index itself does not name them.
+1 NOTE https://data.cityofnewyork.us/resource/j62e-7maa.json?county=KINGS&year=1931&number=2999
+0 @SR496@ SOUR
+1 TITL New York City · Kings license 877 · groom
+1 NOTE The City Clerk’s handwritten groom and bride index pages agree on Kings license 877. The January 10 date comes from the license index. The ceremony date and parents require checking the application or
+2 CONC  return. An adjacent entry for Sylvia is a different license. The city data URL only verifies the license number. Look in the left column, sixth entry.
+1 NOTE https://archive.org/details/NYC_Marriage_Index_Brooklyn_1942/page/n116/mode/1up
+0 @SR497@ SOUR
+1 TITL New York City · Kings license 877 · bride
+1 NOTE The City Clerk’s handwritten groom and bride index pages agree on Kings license 877. The January 10 date comes from the license index. The ceremony date and parents require checking the application or
+2 CONC  return. An adjacent entry for Sylvia is a different license. The city data URL only verifies the license number. In the right column use 877 to distinguish Augusta from Sylvia.
+1 NOTE https://archive.org/details/NYC_Marriage_Index_Brooklyn_1942/page/n1147/mode/1up
+0 @SR498@ SOUR
+1 TITL New York City · Bronx license 6577 · groom
+1 NOTE The City Clerk’s handwritten groom and bride license indexes agree on Bronx license 6577 and the December 18 date. Taken together, they strongly support reading the bride’s name as Beatrice Nadell in 
+2 CONC Manhattan marriage certificate index 1633 of January 6, 1920. The names and dates fit. Neither index names a child or ties this couple to 430 West 119th Street. Keep as a lead pending evidence that th
+2 CONC e couple were the parents of Morton and Murray.
+1 NOTE https://archive.org/details/NYC_Marriage_Index_Bronx_1919/page/n171/mode/1up
+0 @SR499@ SOUR
+1 TITL New York City · Bronx license 6577 · bride
+1 NOTE The City Clerk’s handwritten groom and bride license indexes agree on Bronx license 6577 and the December 18 date. Taken together, they strongly support reading the bride’s name as Beatrice Nadell in 
+2 CONC Manhattan marriage certificate index 1633 of January 6, 1920. The names and dates fit. Neither index names a child or ties this couple to 430 West 119th Street. Keep as a lead pending evidence that th
+2 CONC e couple were the parents of Morton and Murray.
+1 NOTE https://archive.org/details/NYC_Marriage_Index_Bronx_1919/page/n335/mode/1up
+0 @SR500@ SOUR
+1 TITL JewishGen · New York passenger list film guide
+1 NOTE If the reported arrival on 8 November 1928 is accurate, the manifest should be in volumes 9694–9696. Look at Family History Library films 1756117 and 1756118. The film guide only establishes date cove
+2 CONC rage.
+1 NOTE https://www.jewishgen.org/InfoFiles/PassLists/NewYork1920.html#:~:text=9694
+0 @SR501@ SOUR
+1 TITL FamilySearch · New York passenger lists, NARA T715
+1 NOTE Cross-check both the November 1928 and the 1929 arrival accounts under Freida, Frieda, Werner, Leibe and Korenreich, then inspect the second manifest page for relatives and last residence.
+1 NOTE https://www.familysearch.org/en/search/collection/1923888
+0 @SR502@ SOUR
+1 TITL New Montefiore Cemetery · M26404
+1 NOTE The name, age and date agree with Arthur Bernard Grover. The cemetery leaves the row blank. Age 51. Location in section 2, block 5, grave 2, plot RDSE.
+1 NOTE https://newmontefiorecemetery.org/interment/?id=5241372
+0 @SR503@ SOUR
+1 TITL Montefiore Cemetery · 72737
+1 NOTE The date and age agree with the family account. A second Irving entry at New Montefiore has a conflicting date. Age 65. Location in section A, block 2, gate 271/NS, row 004L, grave 1. Society listed a
+2 CONC s GOLDFADEN IND. SOC. OF B.P. INC.
+1 NOTE https://www.montefiorecemetery.org/interment/?id=5451782
+0 @SR504@ SOUR
+1 TITL New Montefiore Cemetery · M92314
+1 NOTE The age and exact date agree with Leonard. His grave is beside Harriet’s. Age 69. Location in section 2, block 5, row 2, grave 3, plot E1/2 2ND.N.
+1 NOTE https://newmontefiorecemetery.org/interment/?id=5275412
+0 @SR505@ SOUR
+1 TITL Mount Carmel Cemetery
+1 NOTE Same lot as William, next grave. The entry supplies no maiden name or relationship. Location in section 2, block 10, path 17, lot EH 822, grave 2.
+1 NOTE https://www.mountcarmelcemetery.com/interment/?id=6392463
+0 @SR506@ SOUR
+1 TITL New Montefiore Cemetery · M117320
+1 NOTE Age 81 fits Harriet’s approximate birth year of 1917. Her grave lies between Leonard and Fred B. Kings marriage index 17206 for Frederick B Grover and Sylvia Harriet Grover supports a possible identif
+2 CONC ication. Age 81. Location in section 2, block 5, row 2, grave 4, plot E.1/2 N.RD.
+1 NOTE https://newmontefiorecemetery.org/interment/?id=5214783
+0 @SR507@ SOUR
+1 TITL New Montefiore Cemetery · M11388
+1 NOTE This supports July 1954 over the proposed August 1964. The cemetery reports July 29, two days after July 27 in family material. Check the death certificate before choosing a day. Age 64. Location in s
+2 CONC ection 2, block 5, row 1, grave 2.
+1 NOTE https://newmontefiorecemetery.org/interment/?id=5205153
+0 @SR508@ SOUR
+1 TITL Mount Carmel Cemetery
+1 NOTE The death year fits William Bernard Grover, and the next grave is Anna Grover. Confirm his middle name or address before assigning the exact day. Location in section 2, block 10, path 17, lot EH 822, 
+2 CONC grave 1.
+1 NOTE https://www.mountcarmelcemetery.com/interment/?id=6392183
+0 @SR509@ SOUR
+1 TITL New Montefiore Cemetery · M17248
+1 NOTE Next to Harriet, one grave beyond Leonard. Kings marriage index 17206 pairs Frederick B Grover with Sylvia Harriet Grover on October 3, 1936. The shared surname appears on both lines. This makes Fred 
+2 CONC a likely husband of Harriet. Check parents on the certificate before merging. Age 47. Location in section 2, block 5, row 2, grave 5, plot RDSE..
+1 NOTE https://newmontefiorecemetery.org/interment/?id=5209814
+0 @SR510@ SOUR
+1 TITL New Montefiore Cemetery · M7969
+1 NOTE Next to Minnie, this entry gives October 26, 1950. The other cemetery gives August 19. A transfer is possible, but neither entry establishes one. Age zero may indicate missing information. Location in
+2 CONC  section 2, block 5, row 1, grave 3.
+1 NOTE https://newmontefiorecemetery.org/interment/?id=5210826
+0 @SR511@ SOUR
+1 TITL Montefiore Cemetery · 73064
+1 NOTE Another Irving, also 65, appears in the same cemetery database without a date or grave location. It may duplicate the dated entry. Age 65.
+1 NOTE https://www.montefiorecemetery.org/interment/?id=5452146
+0 @SR512@ SOUR
+1 TITL New Montefiore Cemetery · M123066
+1 NOTE The cemetery lists the surname GROVER and given names NAGELBERG RUTH. This date differs from the dates for both Ruth Marion Grover and Ruth Schwartz Grover. Leave the identity unresolved. Location in 
+2 CONC section 2, block 5, row 2, grave 1, plot E 1/2RD.
+1 NOTE https://newmontefiorecemetery.org/interment/?id=5227468
+0 @SR513@ SOUR
+1 TITL New Montefiore Cemetery · M101778
+1 NOTE Ruth’s death date and age agree with Ruth Marion Grover. She is next to Bernard, in the same section and block as Harriet and Leonard. Kings certificate 11301 pairs Ruth Grover and Bernard Juceam on J
+2 CONC uly 3, 1935. Age 82. Location in section 2, block 5, row 3, grave 4.
+1 NOTE https://newmontefiorecemetery.org/interment/?id=5170922
+0 @SR514@ SOUR
+1 TITL New Montefiore Cemetery · M61264
+1 NOTE Bernard is beside Ruth. Kings certificate 11301 records their marriage on July 3, 1935. The cemetery entry gives Bernard’s age as 69. Age 69. Location in section 2, block 5, row 3, grave 5.
+1 NOTE https://newmontefiorecemetery.org/interment/?id=5248401
+0 @SR515@ SOUR
+1 TITL Brooklyn telephone directory · 1954, part 459
+1 NOTE The searchable transcription puts a Ruth Juceam on what appears to be Ocean Parkway, the street where her parents were recorded in 1950. Check the original page for the number.
+1 NOTE https://ldsgenealogy.com/NY/books2/Brooklyn-New-York-City-Telephone-Directory-1954-part-459.htm#:~:text=Juceam%20Ruth
+0 TRLR

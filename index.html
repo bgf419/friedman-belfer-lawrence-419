@@ -173,14 +173,20 @@
       pointer-events: none;
     }
   </style>
-</head>
+  <style>
+  .fbl-more {display:inline-flex;align-items:center;justify-content:center;font-size:12px;padding:8px 11px;border:1px solid var(--border);border-radius:9px;font-weight:650;color:var(--primary);white-space:nowrap;background:var(--content);text-decoration:none}
+  .fbl-more:hover{background:var(--accent)}
+  .fbl-link{display:inline-block;margin-top:6px;text-decoration:underline;text-underline-offset:3px;color:var(--primary);font-size:12px;font-weight:600}
+  @media(max-width:1080px){body>header{height:auto!important;display:grid!important;grid-template-columns:1fr auto;gap:2px 5px!important;padding-block:5px}body>header>nav{grid-column:1/-1;grid-row:2;max-width:calc(100vw - 24px)}body>header>div:first-child{min-width:0;overflow:hidden}body>header>div:first-child>div:first-child{display:none}body>header>div:first-child>div:nth-child(2)>div:first-child{font-size:13px}}
+  @media(max-width:430px){body>header .fbl-more{font-size:11px;padding:7px 8px}}
+  </style><style>#rec-archive-select,#tree-branch-select{max-width:100%;min-width:0}#records-list>div{overflow-wrap:anywhere;min-width:0}#records-list>div>div>div{flex-wrap:wrap}#panel-records button{max-width:100%}#panel-records>div{min-width:0}</style></head>
 <body class="overflow-x-hidden">
 
   <!-- LOADING SPLASH -->
   <div id="loading-splash" class="fixed inset-0 z-50 flex flex-col items-center justify-center gap-3 bg-[var(--background)]">
     <div class="w-10 h-10 rounded-full border-2 border-[var(--border)] border-t-[var(--primary)] animate-spin"></div>
     <div class="font-display text-lg font-semibold text-[var(--foreground)]">Friedman · Belfer · Lawrence</div>
-    <div class="text-xs text-[var(--muted-foreground)]">Loading 422 relatives, 83 portraits &amp; 403 archive records…</div>
+    <div class="text-xs text-[var(--muted-foreground)]">Loading 507 relatives, 83 portraits &amp; 515 research records…</div>
   </div>
 
   <!-- STICKY FULL-WIDTH APP SHELL HEADER -->
@@ -195,13 +201,15 @@
           Friedman · Belfer · Lawrence
         </div>
         <div id="header-sub" class="text-[11px] text-[var(--muted-foreground)] truncate hidden sm:block">
-          13 Generations (1645–2027) · 422 People · 83 Portraits
+          7 generations from Brett · 507 People · 83 Portraits
         </div>
       </div>
     </div>
 
     <!-- Primary Navigation Tabs -->
     <nav class="flex items-center gap-1 overflow-x-auto no-scrollbar py-1" role="tablist" aria-label="Archive views">
+      <a class="fbl-more" href="branches.html">Discoveries ↗</a>
+      <a class="fbl-more" href="branches.html#cousins">Cousins ↗</a>
       <button class="tab-btn px-2.5 sm:px-3 py-1.5 rounded-lg text-xs font-semibold border border-transparent text-[var(--foreground)] hover:bg-[var(--accent)] whitespace-nowrap" data-tab="tree" data-active="true">
         Family Tree
       </button>
@@ -209,10 +217,10 @@
         Heritage Map <span class="opacity-75 font-mono text-[11px]" id="nav-cnt-places">(46)</span>
       </button>
       <button class="tab-btn px-2.5 sm:px-3 py-1.5 rounded-lg text-xs font-semibold border border-transparent text-[var(--foreground)] hover:bg-[var(--accent)] whitespace-nowrap" data-tab="docs" data-active="false">
-        Originals <span class="opacity-75 font-mono text-[11px]" id="nav-cnt-docs">(16)</span>
+        Originals <span class="opacity-75 font-mono text-[11px]" id="nav-cnt-docs">(20)</span>
       </button>
       <button class="tab-btn px-2.5 sm:px-3 py-1.5 rounded-lg text-xs font-semibold border border-transparent text-[var(--foreground)] hover:bg-[var(--accent)] whitespace-nowrap" data-tab="records" data-active="false">
-        Records <span class="opacity-75 font-mono text-[11px]" id="nav-cnt-recs">(403)</span>
+        Records <span class="opacity-75 font-mono text-[11px]" id="nav-cnt-recs">(515)</span>
       </button>
       <button class="tab-btn px-2.5 sm:px-3 py-1.5 rounded-lg text-xs font-semibold border border-transparent text-[var(--foreground)] hover:bg-[var(--accent)] whitespace-nowrap" data-tab="timeline" data-active="false">
         Timeline
@@ -235,11 +243,11 @@
           Export ▾
         </button>
         <div id="exports-dropdown" class="hidden absolute right-0 mt-1.5 w-52 rounded-xl border border-[var(--border)] bg-[var(--card)] p-1.5 space-y-1 z-40 text-xs" style="box-shadow: var(--shadow-md);">
-          <a href="assets/friedman_ancestry.ged" download="friedman_ancestry.ged" class="block w-full text-left px-3 py-2 rounded-lg hover:bg-[var(--accent)] text-[var(--foreground)] font-medium">
-            Download Family GEDCOM (.ged)
+          <a href="assets/historic-families.ged" download="historic-families.ged" class="block w-full text-left px-3 py-2 rounded-lg hover:bg-[var(--accent)] text-[var(--foreground)] font-medium">
+            Historical families (.ged)
           </a>
           <button id="btn-export-csv" class="block w-full text-left px-3 py-2 rounded-lg hover:bg-[var(--accent)] text-[var(--foreground)] font-medium">
-            Download 393 Records (.csv)
+            Download 515 Records (.csv)
           </button>
           <div class="border-t border-[var(--card-border)] my-1"></div>
           <button id="btn-export-photos" class="block w-full text-left px-3 py-2 rounded-lg hover:bg-[var(--accent)] text-[var(--foreground)]">
@@ -263,10 +271,10 @@
       <!-- View Selector Pills -->
       <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar max-w-full">
         <button class="pill-btn tree-mode-btn px-2.5 py-1 rounded-lg text-xs font-medium border border-[var(--border)] bg-[var(--content)] text-[var(--foreground)] whitespace-nowrap" data-mode="friedman_all" data-active="true">
-          All Friedman·Kornreich·Bloom·Grover (192)
+          Friedman · Kornreich · Bloom · Grover (277)
         </button>
         <button class="pill-btn tree-mode-btn px-2.5 py-1 rounded-lg text-xs font-medium border border-[var(--border)] bg-[var(--content)] text-[var(--foreground)] whitespace-nowrap" data-mode="unified_all" data-active="false">
-          EVERYONE Unified (422)
+          EVERYONE Unified (507)
         </button>
         <button class="pill-btn tree-mode-btn px-2.5 py-1 rounded-lg text-xs font-medium border border-[var(--border)] bg-[var(--content)] text-[var(--foreground)] whitespace-nowrap" data-mode="pedigree" data-active="false">
           Direct Pedigree (56)
@@ -278,7 +286,7 @@
           All Lawrence·Collins·Kemp UK (185)
         </button>
         <button class="pill-btn tree-mode-btn px-2.5 py-1 rounded-lg text-xs font-medium border border-[var(--border)] bg-[var(--content)] text-[var(--foreground)] whitespace-nowrap" data-mode="roster" data-active="false">
-          All 422 Roster
+          All 507 Roster
         </button>
       </div>
 
@@ -286,7 +294,7 @@
       <div class="flex items-center gap-2 flex-wrap sm:flex-nowrap ml-auto">
         <div class="relative">
           <input id="tree-search" type="search" autocomplete="off"
-            placeholder="Find anyone (Cindy, Zac, Kornrich, Liebman, Jones)…"
+            placeholder="Search names or surnames…"
             class="w-48 sm:w-64 px-3 py-1 rounded-lg text-xs bg-[var(--content)] border border-[var(--border)] text-[var(--foreground)] placeholder:text-[var(--placeholder)] focus:outline-none focus:border-[var(--primary)]" />
           <div id="search-results-pop" class="hidden absolute right-0 sm:left-0 mt-1 w-80 max-h-80 overflow-y-auto rounded-xl border border-[var(--border)] bg-[var(--card)] p-1 z-40 text-xs" style="box-shadow: var(--shadow-md);"></div>
         </div>
@@ -294,7 +302,7 @@
           Photos (83)
         </button>
         <select id="tree-branch-select" class="px-2 py-1 rounded-lg text-xs border border-[var(--border)] bg-[var(--content)] text-[var(--foreground)] focus:outline-none">
-          <option value="all">All 6 Lines (422)</option>
+          <option value="all">All 6 Lines (507)</option>
           <option value="friedman">Friedman</option>
           <option value="kornreich">Kornreich / Werner / Frank / Liebman</option>
           <option value="bloom">Bloom / Schechter / Molin</option>
@@ -437,7 +445,7 @@
     <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-4 sm:p-5 space-y-3" style="box-shadow: var(--shadow-sm);">
       <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2.5">
         <div class="flex flex-wrap items-center gap-2 flex-1 min-w-0">
-          <input id="rec-search" type="search" placeholder="Search 393 records (person, Barming, Matterdale, Kindertransport, Joutovsky, Eastern Pkwy)…"
+          <input id="rec-search" type="search" placeholder="Search 515 records (person, Barming, Matterdale, Kindertransport, Joutovsky, Eastern Pkwy)…"
             class="w-full sm:w-96 px-3.5 py-2 rounded-lg text-xs bg-[var(--content)] border border-[var(--border)] text-[var(--foreground)] placeholder:text-[var(--placeholder)] focus:outline-none focus:border-[var(--primary)]" />
           <select id="rec-archive-select" class="px-3 py-2 rounded-lg text-xs bg-[var(--content)] border border-[var(--border)] text-[var(--foreground)]">
             <option value="all">All Archives</option>
@@ -463,14 +471,14 @@
   </section>
 
   <!-- ====================================================================== -->
-  <!-- TAB 5: TIMELINE (1645–2027)                                            -->
+  <!-- TAB 5: TIMELINE (1645 onward)                                            -->
   <!-- ====================================================================== -->
   <section id="panel-timeline" class="hidden w-full max-w-4xl mx-auto p-3 sm:p-5 space-y-4">
     <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-4 sm:p-6 space-y-4" style="box-shadow: var(--shadow-sm);">
       <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3">
         <div>
-          <h2 class="font-display text-xl sm:text-2xl font-bold text-[var(--foreground)]">Four Centuries of Family History (1645–2027)</h2>
-          <p class="text-xs sm:text-sm text-[var(--muted-foreground)]">From Worcestershire &amp; Kent parishes and Galician shtetls to Brooklyn, Scranton, Chernivtsi, and the next generation in 2026–2027.</p>
+          <h2 class="font-display text-xl sm:text-2xl font-bold text-[var(--foreground)]">Four Centuries of Family History (1645 onward)</h2>
+          <p class="text-xs sm:text-sm text-[var(--muted-foreground)]">From Worcestershire &amp; Kent parishes and Galician shtetls to Brooklyn, Scranton, Chernivtsi, and the next generation.</p>
         </div>
       </div>
       <div id="timeline-branch-filters" class="flex flex-wrap items-center gap-1.5 text-xs"></div>
@@ -495,7 +503,7 @@
     <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-4 sm:p-6 space-y-3" style="box-shadow: var(--shadow-sm);">
       <div class="space-y-1">
         <h2 class="font-display text-xl font-bold text-[var(--foreground)]">Cross-Tree Forensic Audit (All 3 Ancestry Trees)</h2>
-        <p class="text-xs sm:text-sm text-[var(--muted-foreground)]">Duplicates and chronology conflicts caught across Michelle's, Barbara's, and Peter's Ancestry trees — already cleaned in this archive.</p>
+        <p class="text-xs sm:text-sm text-[var(--muted-foreground)]">Review uncertain dates, possible duplicates and conflicting family accounts.</p>
       </div>
       <div id="audits-list" class="space-y-2.5"></div>
     </div>
@@ -543,7 +551,7 @@
     // THEME & FULLSCREEN HELPERS
     // =========================================================================
     (function initTheme() {
-      const saved = localStorage.getItem("fbl_theme");
+      let saved=null;try{saved=localStorage.getItem("fbl_theme")}catch(e){}
       const theme = saved || (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
       document.documentElement.setAttribute("data-theme", theme);
       document.getElementById("theme-icon").textContent = theme === "dark" ? "☀️" : "🌙";
@@ -653,18 +661,18 @@
     const esc = s => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
     const trunc = (str, n) => !str ? "" : (str.length > n ? str.slice(0, n - 1) + "…" : str);
     const branchColor = b => (BRANCH_META[b] || BRANCH_META.self).color;
-    const isSecondaryStatus = s => ["GEDCOM Cited", "Family Chronicle", "Research Lead", "Ancestry Member Tree (Parish Era)"].includes(s);
+    const isSecondaryStatus = s => ["Family chart","Family history","Parentage disputed","Family tradition","GEDCOM Cited", "Family Chronicle", "Research Lead", "Ancestry Member Tree (Parish Era)"].includes(s);
     const genLabelShort = g => g === -1 ? "Next Gen (-1)" : `Gen ${g}`;
     function shortDates(p) {
       const b = (p.birth_date || "").replace(/\(.*?\)/g, "").trim();
-      if (b.startsWith("Due ")) return b.replace("2027-02-05", "Feb 5, 2027").replace("~2027-02", "~Feb 2027");
+      if (b.startsWith("Due ")) return "Date withheld";
       const d = (p.death_date || "").replace(/\(.*?\)/g, "").trim();
       const by = (b.match(/\d{4}/) || [""])[0] || b.slice(0, 12);
       const dy = (d.match(/\d{4}/) || [""])[0] || (d === "Deceased" ? "Dec." : d.slice(0, 10));
       if (by && dy) return `${by} – ${dy}`;
       if (by) return `b. ${by}`;
       if (dy) return `d. ${dy}`;
-      return p.living ? "Living" : "Dates open";
+      return p.living ? "Listed as living" : "Dates open";
     }
     function branchBadgeHtml(b) {
       const m = BRANCH_META[b] || BRANCH_META.self;
@@ -978,12 +986,12 @@
       const m = state.treeMode;
       if (m === "friedman_all") {
         renderHorizontalPedigree(svg, LAYOUTS.EXHAUSTIVE_FRIEDMAN_POS, [
-          "Next Gen (-1) · Kids, Zac & Feb 2027 Babies", "Gen 0 · Brett, Michelle & ALL Cousins", "Gen 1 · Parents, Aunts, Uncles & 2nd Cousins",
+          "Next generation", "Gen 0 · Brett and peers", "Gen 1 · Parents and their generation",
           "Gen 2 · Grandparents, Morty, Sid, Joan & 1st Cousins", "Gen 3 · Great-GPs, All Siblings & Spitzers", "Gen 4 · 2x Great-GPs & Frank/Schwartz Sibs",
           "Gen 5 · 3x Great-GPs (Ames, Frank, Grover, Glaser)", "Gen 6 · 4x Great-GPs (1810s–1850s Founders)"
         ], LAYOUTS.EXHAUSTIVE_FRIEDMAN_SPOUSES, {
           dashedPairs: [["P031", "P040"], ["P031", "P041"]],
-          footerNote: "Exhaustive 192-person connected tree: ALL Friedman, Kornreich/Frank Book (Kornrich/Liebman/Koch/Jurman), Werner/Ames, Bloom/Schechter/Molin, and Grover/Jones (GA)/Schwartz/Spitzer cousins & prior generations!"
+          footerNote: "Recorded families · Friedman, Kornreich/Frank Book (Kornrich/Liebman/Koch/Jurman), Werner/Ames, Bloom/Schechter/Molin, and Grover/Jones (GA)/Schwartz/Spitzer cousins & prior generations!"
         });
       } else if (m === "unified_all") {
         renderHorizontalPedigree(svg, LAYOUTS.UNIFIED_ALL_POS, [
@@ -993,7 +1001,7 @@
           "Gen 8 · 6x Great-GPs", "Gen 9 · 7x Great-GPs", "Gen 10 · 8x Great-GPs", "Gen 11 · 1645 Roots"
         ], LAYOUTS.UNIFIED_ALL_SPOUSES, {
           dashedPairs: [["P031", "P040"], ["P031", "P041"], ["P130", "P132"], ["P124", "P106"], ["P124", "P107"]],
-          footerNote: "ALL 422 relatives across Friedman, Kornreich/Frank, Bloom, Grover, Belfer/Skop/Pozdnyakov, and Lawrence UK unified on one continuous infinite canvas!"
+          footerNote: "Family profiles across Friedman, Kornreich/Frank, Bloom, Grover, Belfer/Skop/Pozdnyakov, and Lawrence UK unified on one continuous infinite canvas!"
         });
       } else if (m === "pedigree") {
         renderHorizontalPedigree(svg, LAYOUTS.PEDIGREE_POS, [
@@ -1003,15 +1011,15 @@
         ], [["P101", "P001"], ["P002", "P201"], ["P003", "P004"], ["P010", "P011"], ["P012", "P013"], ["P020", "P021"], ["P022", "P023"], ["P024", "P025"], ["P028", "P029"]]);
       } else if (m === "belfer_all") {
         renderHorizontalPedigree(svg, LAYOUTS.EXHAUSTIVE_BELFER_POS, [
-          "Next Gen (-1) · Kids", "Gen 0 · Esther, Roshelle & Cousins", "Gen 1 · Alexei, Rozalia, Gennedy & 1st Cousins",
-          "Gen 2 · Grandparents & Sibs", "Gen 3 · Great-Grandparents", "Gen 4 · Patriarch (Chaim Belfer)"
+          "Next Gen (-1) · Kids", "Gen 0 · Belfer family", "Gen 1 · Parents and their generation",
+          "Gen 2 · Grandparents & Sibs", "Gen 3 · Great-Grandparents", "Gen 4 · Chaim Belfer"
         ], LAYOUTS.EXHAUSTIVE_BELFER_SPOUSES, {
           dashedPairs: [["P130", "P132"], ["P124", "P106"], ["P124", "P107"]],
-          footerNote: "All 53 Belfer, Melman–Joutovsky, Skop–Lifshitz–Sendersky–Gandelman–Roitman & Pozdnyakov–Shanin–Losef relatives — 100% connected across every branch!"
+          footerNote: "All 53 Belfer, Melman–Joutovsky, Skop–Lifshitz–Sendersky–Gandelman–Roitman & Pozdnyakov–Shanin–Losef relatives — family profiles"
         });
       } else if (m === "lawrence_all") {
         renderHorizontalPedigree(svg, LAYOUTS.EXHAUSTIVE_LAWRENCE_POS, [
-          "Next Gen (-1) · Delilah, Chloe, Colin", "Gen 0 · Stephen, Michelle & 29 Cousins", "Gen 1 · Parents & 11 Collins Sibs",
+          "Next generation", "Gen 0 · Lawrence family", "Gen 1 · Parents & 11 Collins Sibs",
           "Gen 2 · UK Grandparents & Sibs", "Gen 3 · Great-GPs & Bayliss Sibs", "Gen 4 · Victorian Founders",
           "Gen 5 · 1800s Kent/Berks", "Gen 6 · 1760s–1810s", "Gen 7 · 1730s–1790s",
           "Gen 8 · 1700s Kent", "Gen 9 · 1670s", "Gen 10 · 1650s", "Gen 11 · 1645 Roots"
@@ -1119,6 +1127,8 @@
       const baseName = p.name.replace(/\(.*?\)/g, "").replace(/['"“”]/g, "").trim().split(/\s+/);
       const firstW = (baseName[0] || "").toLowerCase(), lastW = (baseName[baseName.length - 1] || "").toLowerCase();
       const recs = DATA.records.filter(r => {
+        if (r.profiles?.includes(p.id) || p.research?.includes(r.id)) return true;
+        if (r.key) return false;
         const hay = `${r.person} ${r.summary}`.toLowerCase();
         return firstW.length > 2 && lastW.length > 2 && hay.includes(firstW) && hay.includes(lastW);
       });
@@ -1192,13 +1202,13 @@
           ${recs.length ? `
             <div class="space-y-1.5 pt-2 border-t border-[var(--card-border)]">
               <div class="text-[11px] font-semibold uppercase tracking-wider text-[var(--muted-foreground)]">Matched Archive Records (${recs.length})</div>
-              ${recs.slice(0, 5).map(r => `
+              ${recs.slice(0, 12).map(r => `
                 <div class="p-2.5 rounded-xl border border-[var(--card-border)] bg-[var(--content)] text-xs space-y-0.5">
                   <div class="flex items-center justify-between gap-2">
                     <span class="font-semibold text-[var(--foreground)] truncate">${esc(r.archive)}</span>
                     <span class="font-mono text-[11px] text-[var(--muted-foreground)] shrink-0">${esc(r.date)}</span>
                   </div>
-                  <div class="text-[var(--muted-foreground)]">${esc(trunc(r.summary, 130))}</div>
+                  <div class="text-[var(--muted-foreground)]">${esc(trunc(r.summary, 225))}</div>${cite(r)}
                 </div>
               `).join("")}
             </div>
@@ -1629,9 +1639,9 @@
     function renderDocs() {
       const filters = [
         { id: "all", label: `All (${DATA.docs.length})` },
-        { id: "friedman", label: "Friedman (2)" },
+        { id: "friedman", label: "Friedman (4)" },
         { id: "kornreich", label: "Kornreich & Frank (7)" },
-        { id: "bloom", label: "Bloom (1)" },
+        { id: "bloom", label: "Bloom (3)" },
         { id: "grover", label: "Grover (2)" },
         { id: "belfer", label: "Belfer / Bukovina (2)" },
         { id: "lawrence", label: "Lawrence UK (2)" },
@@ -1697,6 +1707,11 @@
     // =========================================================================
     // TAB 4: RECORD VAULT (393 RECORDS)
     // =========================================================================
+    function cite(r){
+      const u=r.url||"";
+      if(!/^https?:\/\//i.test(u)) return "";
+      return `<a href="${esc(u)}" class="fbl-link" rel="noopener noreferrer" target="_blank">${r.certificate?"View index entry":"Open source"} ↗</a>`;
+    }
     function initRecordFilters() {
       const sel = document.getElementById("rec-archive-select");
       const archives = [...new Set(DATA.records.map(r => r.archive))].sort();
@@ -1708,7 +1723,7 @@
         if (state.recTier !== "all" && r.tier !== state.recTier) return false;
         if (state.recBranch !== "all" && r.branch !== state.recBranch) return false;
         if (state.recArchive !== "all" && r.archive !== state.recArchive) return false;
-        if (q && !`${r.person} ${r.place} ${r.summary} ${r.archive} ${r.type} ${r.date}`.toLowerCase().includes(q)) return false;
+        if (q && !`${r.id} ${r.citation} ${r.person} ${r.place} ${r.summary} ${r.archive} ${r.type} ${r.date}`.toLowerCase().includes(q)) return false;
         return true;
       });
     }
@@ -1716,6 +1731,9 @@
       const ct = DATA.meta.counts_by_tier || {};
       const tiers = [
         { id: "all", label: `All (${DATA.records.length})` },
+        {id:"Indexed record",label:`Indexes (${ct["Indexed record"]||0})`},
+        {id:"Probable / Contextual",label:`Candidates (${ct["Probable / Contextual"]||0})`},
+        {id:"Research guide",label:`Archive guides (${ct["Research guide"]||0})`},
         { id: "Direct Verified", label: `Direct Verified (${ct["Direct Verified"] || 0})` },
         { id: "Extended Clan", label: `Extended Clan (${ct["Extended Clan"] || 0})` },
         { id: "Community Archive / Lead", label: `Community Archive (${ct["Community Archive / Lead"] || 0})` },
@@ -1743,7 +1761,7 @@
           </div>
           <div class="font-semibold text-xs sm:text-sm text-[var(--foreground)]">${esc(r.person)}</div>
           <div class="text-[11px] text-[var(--muted-foreground)]">${esc(r.archive)} · ${esc(r.type)}${r.place ? ` · ${esc(r.place)}` : ""}</div>
-          <p class="text-xs text-[var(--foreground)] leading-relaxed">${esc(r.summary)}</p>
+          <p class="text-xs text-[var(--foreground)] leading-relaxed">${esc(r.summary)}</p>${cite(r)}
         </div>
       `).join("");
       document.getElementById("rec-load-more").classList.toggle("hidden", shown.length >= list.length);
@@ -1751,7 +1769,7 @@
     }
 
     // =========================================================================
-    // TAB 5: TIMELINE (1645–2027)
+    // TAB 5: TIMELINE (1645 onward)
     // =========================================================================
     function renderTimeline() {
       const branches = ["all","friedman","kornreich","bloom","grover","belfer","lawrence"];
@@ -1781,10 +1799,10 @@
     function renderGaps() {
       const m = DATA.meta;
       document.getElementById("story-kpis").innerHTML = [
-        { v: m.total_people, l: "Deduplicated Relatives", s: "12 generations (1645–2027)", c: "var(--primary)" },
-        { v: countAllPhotos(), l: "Verified Family Portraits", s: "From Michelle's & Peter's trees + public", c: "var(--chart-6)" },
+        { v: m.total_people, l: "Family profiles", s: "All six branches, including relatives by marriage", c: "var(--primary)" },
+        { v: countAllPhotos(), l: "Verified Family Portraits", s: "Family trees and public collections", c: "var(--chart-6)" },
         { v: m.total_places, l: "Visitable Heritage Places", s: "NYC, Scranton, 9 UK hubs, Europe & Russia", c: "var(--chart-2)" },
-        { v: m.total_records, l: "Audited Archive Records", s: "1950 Census, Draft Cards, Civil & Parish", c: "var(--chart-5)" },
+        { v: m.total_records, l: "Records and leads", s: "1950 Census, Draft Cards, Civil & Parish", c: "var(--chart-5)" },
       ].map(k => `
         <div class="p-4 rounded-2xl border border-[var(--border)] bg-[var(--card)] space-y-0.5" style="box-shadow: var(--shadow-sm); border-top: 3px solid ${k.c};">
           <div class="text-xs font-medium text-[var(--muted-foreground)]">${esc(k.l)}</div>
@@ -1794,12 +1812,12 @@
       `).join("");
 
       const scorecards = [
-        { title: "Paternal Grandfather — Murray Philip Friedman (1927–2023)", depth: "4 Generations Verified", color: "var(--chart-4)", summary: "Murray's May 9, 1946 Draft Card (430 W. 119th St, UN 4-0400, WWII vet age 19) unlocked Isidore (b. ~1891–92 Poland, Tailor Shop Proprietor, 66 hrs/wk) & Beatrice (b. ~1900–01 Russia) Friedman on the April 6, 1950 Census at standing 430 W. 119th St, Apt 8, Morningside Heights." },
-        { title: "Paternal Grandmother — Estelle (Kornreich) Friedman (b. 1932)", depth: "7 Generations (back to 1823 Galicia)", color: "var(--chart-1)", summary: "Verified 1950 Census at standing 1073 Eastern Pkwy, Brooklyn: Leo Kornreich (1896–1998, age 102) & Frieda Werner (1900–2001, age 100) -> Solomon Werner (Brzozowiec, Poland) & Holocaust survivor Regina Ames (1880–1956) -> David & Esther Ames -> Lizer (1823) & Chavid Ames (linking to Scranton's Frank Family Circle!)." },
-        { title: "Maternal Grandfather — David Bloom (1942–2005)", depth: "5 Generations (Russia & Pidhaitsi, Ukraine)", color: "var(--chart-2)", summary: "David (high-school portrait now embedded!) -> Meyer Bloom (1915–1993, Oil Burner Repairman at standing 964 Belmont Ave) & Golda 'Gussie' Schechter (d. 1990) -> Louis Bloom & Anna Broder + Isaac & Anna Schechter (Podhajec / Pidhaitsi, Ukraine)." },
-        { title: "Maternal Grandmother — Carole Joyce (Grover) Bloom (1943–2026)", depth: "7 Generations (back to 1848 Lviv)", color: "var(--chart-3)", summary: "Arthur 'Buddy' Grover (1912–1964, 785 E 4th St) -> Irving Grover (1885 Pinsk, Belarus, 430 Ocean Pkwy) & Minnie Cohen (~1898 childhood portrait embedded!) + Ruth Schwartz (1918–1990) -> Henry Schwartz & Jeanette Glaser (1918 wedding portrait embedded!) -> Bessie Weintraub (1848 Lviv) & Wolfe/Goldie Epstein (1850)." },
-        { title: "Wife Dr. Esther A. Belfer & Baby Boy Friedman (Due Feb 5, 2027)", depth: "6 Generations · 49 Relatives Mapped", color: "var(--chart-5)", summary: "Alexei Leib Belfer (Tyumen -> Chernivtsi Hospital -> Kurgan -> BALM Therapy) -> Leib Belfer & Ruhel Melman -> Eliyahu Chaimovich -> Chaim Belfer (+ half-brother Gennedy Joutovsky -> Dr. Mikhail, Leonid & Dr. Boris); Rozalia Getzel Belfer -> Getzel Skop & Fayina Pozdnyakov -> Uri Skop & Leah Lifshitz + Naftul Pozdnyakov & Ruhel Shanin." },
-        { title: "Sister Michelle's Kids (Delilah, Chloe & Colin Roy [2026]) & Stephen Lawrence", depth: "11 Generations (1645–2026) · 184 UK Relatives · 31 UK Portraits", color: "var(--chart-6)", summary: "Extracted 100% of Peter James Lawrence's 1,133-person Ancestry tree! Four generations of Barming Master Builders (R. Lawrence & Sons est. 1902), Philip & May Lawrence's 1938/39 Kindertransport rescue of 11-year-old Helene Ingrid Gassmann at Matterdale, Maternity Nurse Doris Bayliss of Swiss Cottage Solihull, East Malling researcher Jeanne Kemp, Roy Clifford Lawrence (1929–2025), baby Colin Roy Lawrence (Jul 16, 2026), all 11 Collins siblings & 27 first cousins, back to 1645!" },
+        { title: "Murray Friedman", depth: "4 generations recorded", color: "var(--chart-4)", summary: "The 1946 draft card and 1950 household agree on Isadore. Compare Bronx license 6577 with Manhattan marriage 1633 and a child’s record before assigning Beatrice a birth surname." },
+        { title: "Estelle Kornreich", depth: "7 generations recorded · 1823 in family tree", color: "var(--chart-1)", summary: "The Bukowsko indexes link Freida Werner and Leibe Kornreich. The older Ames connection through Esther is disputed. See the footnote in D13 and the separate line through David Ames." },
+        { title: "David Bloom", depth: "5 generations recorded", color: "var(--chart-2)", summary: "The 1934 Molin–Schechter marriage is a new lead on Gussie’s sister. Check Podhajce birth index 2651 for Herman before assigning a town to Gussie." },
+        { title: "Carole Grover", depth: "7 generations recorded", color: "var(--chart-3)", summary: "Irving Grover and Minnie Cohen appear together in two Manhattan marriage entries. Resolving their parent names is the next step toward the 1874 Pinsk lists." },
+        { title: "Belfer family", depth: "6 generations in the tree", color: "var(--chart-5)", summary: "The extended family includes relatives in Chernivtsi, Tyumen and Kurgan." },
+        { title: "Lawrence family", depth: "1645 in the extended tree", color: "var(--chart-6)", summary: "The English pedigree belongs to the family by marriage." },
       ];
       document.getElementById("scorecard-grid").innerHTML = scorecards.map(s => `
         <div class="p-4 rounded-xl border border-[var(--card-border)] bg-[var(--content)] space-y-1.5" style="border-left: 4px solid ${s.color};">
@@ -1836,7 +1854,7 @@
     }
 
     function downloadCsv(rows, filename) {
-      const cols = ["id","branch","tier","archive","type","date","person","place","summary","citation"];
+      const cols = ["id","branch","tier","archive","type","date","person","place","summary","citation","url","certificate","quality"];
       const csv = [cols.join(","), ...rows.map(r => cols.map(c => `"${String(r[c] ?? "").replace(/"/g, '""')}"`).join(","))].join("\n");
       const blob = new Blob([csv], { type: "text/csv;charset=utf-8;" });
       const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = filename;
@@ -1863,7 +1881,7 @@
     document.getElementById("rec-archive-select").addEventListener("change", e => { state.recArchive = e.target.value; state.recLimit = 40; renderRecords(); });
     document.getElementById("rec-load-more").addEventListener("click", () => { state.recLimit += 60; renderRecords(); });
     document.getElementById("rec-load-all").addEventListener("click", () => { state.recLimit = DATA.records.length; renderRecords(); });
-    document.getElementById("btn-export-csv").addEventListener("click", () => downloadCsv(DATA.records, "friedman_ancestry_403_records.csv"));
+    document.getElementById("btn-export-csv").addEventListener("click", () => downloadCsv(DATA.records, "friedman_ancestry_515_records.csv"));
     document.getElementById("btn-export-filtered").addEventListener("click", () => downloadCsv(getFilteredRecords(), "friedman_ancestry_filtered_records.csv"));
     document.getElementById("btn-export-photos").addEventListener("click", () => {
       const blob = new Blob([JSON.stringify(customPhotos, null, 2)], { type: "application/json" });
@@ -1885,21 +1903,43 @@
     document.getElementById("person-modal").addEventListener("click", e => { if (e.target.id === "person-modal") e.target.classList.add("hidden"); });
 
     // Load data/ancestry.json and boot!
-    fetch("data/ancestry.json")
-      .then(r => { if (!r.ok) throw new Error(`HTTP ${r.status}`); return r.json(); })
+    Promise.all(["data/ancestry.json","data/history.json?v=20261224"].map(u=>fetch(u).then(r=>{if(!r.ok)throw new Error("HTTP "+r.status);return r.json()})))
+      .then(([archive,hist])=>{
+          Object.assign(archive.meta,hist.meta);
+          Object.assign(archive.layouts,hist.layouts);
+          for(const person of archive.people){
+            const patch=hist.updates[person.id];if(!patch)continue;
+            const {append,...data}=patch;
+            Object.assign(person,data);if(append)person.bio+=append;
+          }
+          archive.people.push(...hist.persons);
+          archive.records.forEach(r=>Object.assign(r,hist.notes[r.id]||{}));
+          archive.records.unshift(...hist.citations);
+          archive.docs.forEach(r=>Object.assign(r,hist.captions[r.id]||{}));
+          archive.docs.push(...hist.images);
+          archive.audits.unshift(...hist.audit);
+          hist.research.forEach((why,i)=>archive.gaps[i].why=why);
+          archive.timeline=archive.timeline.filter(e=>!hist.replaceEvents.includes(e.year)).concat(hist.events).sort((a,b)=>a.year.localeCompare(b.year));
+          return archive;
+        })
       .then(json => {
         DATA = json;
         LAYOUTS = json.layouts;
         DATA.people.forEach(p => { peopleById[p.id] = p; });
-        document.getElementById("header-sub").textContent = `13 Generations (1645–2027) · ${DATA.people.length} People · ${countAllPhotos()} Portraits`;
+        document.getElementById("header-sub").textContent = `7 generations from Brett · ${DATA.people.length} People · ${countAllPhotos()} Portraits`;
         document.getElementById("nav-cnt-places").textContent = `(${DATA.places.length})`;
         document.getElementById("nav-cnt-docs").textContent = `(${(DATA.docs || []).length})`;
         document.getElementById("nav-cnt-recs").textContent = `(${DATA.records.length})`;
         updatePhotoBadge();
         initRecordFilters();
-        selectPerson("P001", false);
+        const params=new URLSearchParams(location.search);
+        const sel=Object.hasOwn(peopleById,params.get("person"))?params.get("person"):"P001";
+        const tab=params.get("view");
+        selectPerson(sel,!!params.get("person"));
+        if(!activePosMap()[sel])jumpToPersonInBestTree(sel);
         document.getElementById("loading-splash").remove();
-        setTimeout(() => centerOnPerson("P001", false), 60);
+        if(["records","docs","timeline","gaps","map"].includes(tab))switchTab(tab);
+        setTimeout(()=>centerOnPerson(sel,false),60);
       })
       .catch(err => {
         document.getElementById("loading-splash").innerHTML = `
