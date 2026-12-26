@@ -7,8 +7,12 @@ const bookButton=document.createElement('button');
 bookButton.id='book';bookButton.textContent='Family book';bookButton.hidden=true;
 bookButton.onclick=()=>go('chronicle.html');
 $('home').after(bookButton);
+const peopleButton=document.createElement('button');
+peopleButton.id='people';peopleButton.textContent='People';peopleButton.hidden=true;
+peopleButton.onclick=()=>go('people.html');
+$('home').after(peopleButton);
 const compactBar=document.createElement('style');
-compactBar.textContent='@media(max-width:480px){#bar:has(#book:not([hidden])){gap:3px;padding-inline:3px}#bar:has(#book:not([hidden])) button{padding-inline:clamp(3px,1.2vw,6px);font-size:clamp(11px,3vw,12px)}}';
+compactBar.textContent='#bar #lock{position:sticky;right:0}#bar button{flex-shrink:0}@media(max-width:455px){#bar:has(#people:not([hidden])) button{padding-inline:3px!important;font-size:clamp(9px,2.72vw,11px)!important}#bar:has(#people:not([hidden])){padding-inline:3px!important;gap:2px!important}}@media(max-width:480px){#bar:has(#book:not([hidden])){gap:3px;padding-inline:3px}#bar:has(#book:not([hidden])) button{padding-inline:clamp(3px,1.2vw,6px);font-size:clamp(11px,3vw,12px)}}';
 document.head.append(compactBar);
 let archive, remembered=false, embedded=$('archive-content');
 function volumeStore(mode,fn){
@@ -123,6 +127,7 @@ function go(h,push=true){
  frame.srcdoc=raw.replace('new URLSearchParams(location.search)','new URLSearchParams('+JSON.stringify(u.search).replaceAll('<','\\u003c')+')');
 }
 function lock(){
+ peopleButton.hidden=true;
  bookButton.hidden=true;
  flag++;watcher?.disconnect();monitor?.disconnect();frame.onload=null;
  frame.removeAttribute('srcdoc');frame.src='about:blank';$('photo').close();
@@ -156,7 +161,10 @@ $('unlock').onsubmit=async(e)=>{
   const hasBook=Object.hasOwn(library.pages,'chronicle.html');
   bookButton.hidden=!hasBook;
   const openBook=hasBook && location.search==='?view=chronicle';
-  const dest=openBook?'chronicle.html':library.routes[old]||'Family-tree.html';
+  const hasPeople=Object.hasOwn(library.pages,'people.html');
+  peopleButton.hidden=!hasPeople;
+  const openPeople=hasPeople && /^\?view=(people|stats|directory)$/.test(location.search);
+  const dest=openPeople?'people.html':openBook?'chronicle.html':library.routes[old]||'Family-tree.html';
   const safeQuery=/^\?(person=[a-z0-9_-]{1,18}|view=[a-z_]{1,18})$/i.test(location.search)?location.search:'';
   const safeHash=/^#[a-z0-9_-]{1,48}$/i.test(location.hash)?location.hash:'';
   routes=[dest+(openBook?'':safeQuery)+safeHash];active=0;history.replaceState({slot:0},'',location.pathname);
