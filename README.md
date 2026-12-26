@@ -13,3 +13,9 @@ This version of the website contains the reader only.
 ## People
 
 With a compatible family file, open [People](https://bgf419.github.io/friedman-belfer-lawrence-419/?view=people), [Directory](https://bgf419.github.io/friedman-belfer-lawrence-419/?view=directory) or [Statistics](https://bgf419.github.io/friedman-belfer-lawrence-419/?view=stats). The People button only appears when the selected file includes these views. Keep any unlocked exports private.
+
+## Blood relatives on the tree
+
+With a compatible family file, choose [Mine](https://bgf419.github.io/friedman-belfer-lawrence-419/?view=blood_me) or [My son’s](https://bgf419.github.io/friedman-belfer-lawrence-419/?view=blood_son) in the **Blood relatives** controls. Each opens the unified canvas with the starting person included in the count. Choose **Off** to restore the previous view.
+
+The filter follows recorded parent links to ancestors and their descendants, including half relatives. A marriage, step relationship, adoption or proposed parent link alone does not qualify. The results depend on the family records in your file.

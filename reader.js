@@ -114,6 +114,274 @@ function attach(doc,hash){
  },true);
  if(hash)requestAnimationFrame(()=>jump(doc,hash));
 }
+// The tree canvas lives inside the unlocked file. Install once inside its own document.
+function installBloodViews(requested) {
+  const get = id => document.getElementById(id);
+  const roots = DATA.people.find(p => p.family?.kin?.every(r => r.path?.length))?.family.kin.map(r => r.path[0]);
+  if (roots?.length !== 2 || !roots.every(k => peopleById[k]) || get('blood-controls')) return;
+
+  // Follow only recorded parent edges. An ancestor's other descendants qualify,
+  // but climbing back up from those descendants would also pull in in-laws.
+  const parents = new Map(), children = new Map();
+  for (const p of DATA.people) {
+    const type = p.parentType || p.bookData?.parentType || '';
+    const recorded = /adopt|step|foster/i.test(type) ? [] : (p.parents || []).filter(k =>
+      peopleById[k] && k !== p.stepParent && !p.possibleParents?.includes(k));
+    parents.set(p.id, recorded);
+    for (const k of recorded) {
+      if (!children.has(k)) children.set(k, []);
+      children.get(k).push(p.id);
+    }
+  }
+  function family(root) {
+    const ancestors = new Set([root]), depth = new Map([[root,0]]);
+    for (const k of ancestors) for (const p of parents.get(k)) {
+      if (!ancestors.has(p)) depth.set(p, depth.get(k)+1);
+      ancestors.add(p);
+    }
+    const members = new Set(ancestors);
+    for (const k of members) for (const c of children.get(k) || []) {
+      if (!members.has(c)) depth.set(c, depth.get(k)-1);
+      members.add(c);
+    }
+    return {root, members, ancestors, depth, cache:new WeakMap()};
+  }
+  const groups = roots.map(family);
+  let current = null, previous = null;
+
+  // Keep the direct family near the centre. Place each sibling's descendants
+  // on the same side in generation order so removed cards leave no empty rows.
+  function positions(group, map) {
+    if (group.cache.has(map)) return group.cache.get(map);
+    const {ancestors, members, depth} = group;
+    const main = new Map(), order = new Map(), side = new Map(), used = new Map();
+    const place = (id, row) => { order.set(id, row); side.set(id, Math.sign(row)); };
+    for (const k of ancestors) {
+      const g = depth.get(k);
+      if (!main.has(g)) main.set(g, []);
+      main.get(g).push(k);
+    }
+    for (const line of main.values()) line.forEach((k,i) => place(k,i-(line.length-1)/2));
+    const deepest = Math.max(...depth.values()), youngest = Math.min(...depth.values());
+    for (const top of main.values()) for (const k of top) {
+      let direction = side.get(k) || 1;
+      const kids = (children.get(k)||[]).filter(c => !order.has(c));
+      if (!kids.length) continue;
+      if (top.length === 1) direction = 1;
+      const g = depth.get(k)-1, base = (main.get(g)?.length||0)/2;
+      kids.forEach(c => {
+        const key = g+'/'+direction, count = used.get(key)||0;
+        place(c, direction*(base+0.5+count));
+        used.set(key,count+1);
+      });
+    }
+    // Children nearest the focal family stay closest to it in the next column.
+    for (let g = deepest; g > youngest; g--) {
+      const sources = [...order.keys()].filter(k => depth.get(k) === g && !ancestors.has(k));
+      sources.sort((a,b)=>Math.abs(order.get(a))-Math.abs(order.get(b)));
+      for (const k of sources) for (const c of children.get(k)||[]) {
+        if (order.has(c)) continue;
+        const dir = side.get(k) || 1, key = (g-1)+'/'+dir, count = used.get(key)||0;
+        place(c,dir*((main.get(g-1)?.length||0)/2+0.5+count));
+        used.set(key,count+1);
+      }
+    }
+    const pos = {}, labels = [];
+    for (let g=youngest; g<=deepest; g++) {
+      const inColumn = [...members].filter(k=>map[k] && depth.get(k)===g);
+      const sorted = inColumn.sort((a,b)=>order.get(a)-order.get(b));
+      const negative = sorted.filter(k=>order.get(k)<0).length;
+      const hasZero = sorted.some(k=>order.get(k)===0);
+      sorted.forEach((id,i) => {
+        pos[id]={col:g-youngest,row:(i-negative+(hasZero?0:0.5))*1.09};
+      });
+      const generation = g === 0 ? 'Same generation' : g === 1 ? 'Parents’ generation' :
+        g === 2 ? 'Grandparents’ generation' : g === -1 ? 'Children’s generation' :
+        Math.abs(g)+' generations '+(g>0?'back':'down');
+      labels.push(generation+' · '+sorted.length);
+    }
+    const low = Math.min(0,...Object.values(pos).map(x=>x.row));
+    for (const p of Object.values(pos)) p.row -= low;
+    const view = {pos,labels};
+    group.cache.set(map,view);
+    return view;
+  }
+
+  const ribbon = get('panel-tree').firstElementChild;
+  const controls = document.createElement('div');
+  controls.id='blood-controls';
+  controls.innerHTML =
+    '<div class="blood-picks" role="group" aria-label="Blood relatives">'+
+    '<strong>Blood relatives</strong><button type="button" data-blood="off" aria-label="All connections" aria-pressed="true">Off</button>'+
+    '<button type="button" data-blood="me" aria-pressed="false">Mine</button>'+
+    '<button type="button" data-blood="son" aria-pressed="false">My son’s</button></div>'+
+    '<output id="blood-count" aria-live="polite"></output>'+
+    '<details id="blood-help"><summary aria-label="How blood relatives are counted" title="How this works">?</summary>'+
+    '<div>Each view starts with the selected person, then follows recorded parents, their ancestors and everyone descended from them. Half relatives count. Marriage, step, adoption and proposed parent links alone do not qualify. This reflects the family tree, including family accounts. It does not verify DNA. Select Off to return to the previous view.</div></details>';
+  ribbon.insertBefore(controls,ribbon.lastElementChild);
+  const css = document.createElement('style');
+  css.textContent =
+    '#blood-controls{display:flex;align-items:center;position:relative;gap:9px;flex-wrap:wrap;color:var(--foreground);font-size:12px;max-width:100%}'+
+    '#blood-controls .blood-picks{display:inline-flex;align-items:center;gap:2px;border:1px solid var(--border);padding:2px;border-radius:10px;background:var(--content)}'+
+    '#blood-controls strong{padding:0 8px;font-size:11px;font-weight:650;white-space:nowrap}'+
+    '#blood-controls button{font:inherit;font-weight:550;cursor:pointer;padding:5px 11px;border-radius:7px;line-height:1.25;color:var(--foreground);white-space:nowrap}'+
+    '#blood-controls button:hover{background:var(--accent)}#blood-controls button[aria-pressed="true"]{color:var(--primary-foreground);background:var(--primary)}'+
+    '#blood-controls button:focus-visible,#blood-help summary:focus-visible{outline:2px solid var(--primary);outline-offset:2px}'+
+    '#blood-count{font-size:11px;font-variant-numeric:tabular-nums;color:var(--muted-foreground)}#blood-count:empty{display:none}'+
+    '#blood-help summary{list-style:none;cursor:pointer;display:grid;place-items:center;border:1px solid var(--border);width:21px;height:21px;font-size:12px;border-radius:50%;color:var(--muted-foreground)}'+
+    '#blood-help summary::-webkit-details-marker{display:none}#blood-help div{position:absolute;left:0;top:calc(100% + 5px);width:min(325px,89vw);background:var(--card);color:var(--foreground);box-shadow:var(--shadow-md);padding:14px;line-height:1.6;border:1px solid var(--border);border-radius:12px;z-index:45}'+
+    '#panel-tree .tree-workspace{min-height:295px;height:var(--canvas-available,calc(100dvh - 169px))}'+
+    '#panel-tree [data-jump-person]:disabled{opacity:0.58;cursor:default}'+
+    '@media(max-width:760px){#blood-controls{gap:5px 8px;width:100%}#blood-count{order:3}#blood-controls button{padding:6px 10px}#blood-controls+div{width:100%;margin:0;gap:6px;flex-wrap:wrap}#blood-controls+div>div:first-child{flex:1;min-width:128px}#tree-search{width:100%}#tree-branch-select{flex:1;max-width:100%;width:140px}#search-results-pop{right:auto;left:0;width:min(320px,90vw)}}'+
+    '@media(max-width:540px){#tree-branch-select{width:100%;flex:auto}#blood-controls strong{padding-inline:5px}#blood-controls button{padding-inline:8px}}';
+  document.head.append(css);
+  const help = get('blood-help');
+  document.addEventListener('click',e=>{if(!help.contains(e.target))help.open=false;});
+  document.addEventListener('keydown',e=>{if(e.key==='Escape')help.open=false;});
+  const fitHeight = () => {
+    if (state.activeTab !== 'tree') return;
+    const h = document.querySelector('body > header').offsetHeight + ribbon.offsetHeight;
+    get('panel-tree').style.setProperty('--canvas-available','calc(100dvh - '+h+'px)');
+  };
+  const resize = new ResizeObserver(fitHeight);
+  resize.observe(ribbon);
+  resize.observe(document.querySelector('body > header'));
+  fitHeight();
+
+  const oldMap = activePosMap, oldRender = renderHorizontalPedigree;
+  const oldMatch = personMatchesFilter, oldRoster = renderRoster, oldSwitch = switchTreeMode;
+  const oldJump = jumpToPersonInBestTree, oldSelect = selectPerson, oldCamera = centerOnPerson;
+  const viewNames = [...document.querySelectorAll('.tree-mode-btn')].map(b=>[b,b.textContent.trim()]);
+  const lineNames = [...get('tree-branch-select').options].map(o=>[o,o.textContent]);
+  function refreshCounts() {
+    const maps = {
+      friedman_all:LAYOUTS.EXHAUSTIVE_FRIEDMAN_POS, unified_all:LAYOUTS.UNIFIED_ALL_POS,
+      pedigree:LAYOUTS.PEDIGREE_POS, belfer_all:LAYOUTS.EXHAUSTIVE_BELFER_POS,
+      lawrence_all:LAYOUTS.EXHAUSTIVE_LAWRENCE_POS
+    };
+    for (const [button,original] of viewNames) {
+      const mode = button.dataset.mode;
+      if (!current) { button.textContent=original; continue; }
+      const map = maps[mode] || maps.unified_all;
+      const n = [...current.members].filter(k=>map[k]).length;
+      const label = mode==='roster'?'Roster':mode==='unified_all'?'Unified tree':
+        original.replace(/^All /,'').replace(/\s*\([^)]*\)$/,'');
+      button.textContent=label+' ('+n.toLocaleString()+')';
+    }
+    for (const [option,original] of lineNames) {
+      option.textContent=!current?original:option.value==='all'?'All lines':original.replace(/\s*\([\d,]+\)$/,'');
+    }
+    updatePhotoBadge();
+    const active = document.querySelector('.tree-mode-btn[data-active="true"]');
+    if (active) active.parentNode.scrollLeft=Math.max(0,active.offsetLeft-active.parentNode.offsetLeft-12);
+  }
+  const oldBadge = updatePhotoBadge;
+  updatePhotoBadge = function() {
+    oldBadge();
+    if (current) get('btn-photos-only').textContent='Photos ('+[...current.members].filter(k=>getPhoto(peopleById[k])).length+')';
+  };
+  const eligible = id => !current || current.members.has(id);
+  activePosMap = function() {
+    const base = oldMap();
+    return current ? positions(current,base).pos : base;
+  };
+  personMatchesFilter = p => eligible(p.id) && oldMatch(p);
+  function counter(n) {
+    get('blood-count').textContent = current ? n.toLocaleString()+' '+(n===1?'person':'people')+
+      (n===current.members.size ? (current===groups[0]?' incl. you':' incl. your son') : ' in view') : '';
+  }
+  renderHorizontalPedigree = function(svg,map,labels,spouses,opts) {
+    if (!current) { counter(0); return oldRender(svg,map,labels,spouses,opts); }
+    const view = positions(current,map), n=Object.keys(view.pos).length;
+    counter(n);
+    if (!n) {
+      lastRenderedCoords={};
+      svg.setAttribute('viewBox','0 0 420 90');
+      svg.setAttribute('width',420);svg.setAttribute('height',90);
+      svg.innerHTML='<text x="20" y="45" font-size="14" fill="var(--foreground)">No blood relatives in this view. Select the unified tree.</text>';
+      state.panX=0;state.panY=0;
+      return;
+    }
+    // Parent lines alone describe this view. No marriage or proposed edges.
+    return oldRender(svg,view.pos,view.labels,[],{});
+  };
+  renderRoster = function() {
+    oldRoster();
+    counter(get('tree-roster-wrap').querySelectorAll('[data-roster-id]').length);
+  };
+  centerOnPerson = function(id,smooth) {
+    if (!current) return oldCamera(id,smooth);
+    const vp=get('tree-viewport'), card=lastRenderedCoords[id];
+    if (!card || !vp) return;
+    const left=vp.clientWidth>555 ? Math.min(vp.clientWidth*0.37, (card.x+card.w/2)*state.zoom+8) :
+      (id===current.root && state.zoom<=0.79 ? Math.min(vp.clientWidth/2,12+card.w*state.zoom/2) : vp.clientWidth/2);
+    state.panX=left-(card.x+card.w/2)*state.zoom;
+    state.panY=vp.clientHeight/2-(card.y+card.h/2)*state.zoom;
+    applyCamera(smooth);
+  };
+  selectPerson = function(id,open) {
+    oldSelect(id,open);
+    if (current) document.querySelectorAll('[data-jump-person]').forEach(b=>{
+      if (!eligible(b.dataset.jumpPerson)) {
+        b.disabled=true;
+        b.title='Outside this filter. Choose Off to show all connections.';
+      }
+    });
+  };
+  jumpToPersonInBestTree = function(id) {
+    if (!eligible(id)) return;
+    if (current && state.treeMode!=='roster' && !activePosMap()[id]) switchTreeMode('unified_all',id);
+    oldJump(id);
+  };
+  switchTreeMode = function(mode,focus) {
+    oldSwitch(mode,focus);
+    if (!current || mode==='roster') return;
+    const map=activePosMap();
+    if (!map[state.selectedPersonId]) {
+      const id=map[focus]?focus:map[current.root]?current.root:Object.keys(map)[0];
+      if (id) {selectPerson(id,false);requestAnimationFrame(()=>centerOnPerson(id,false));}
+    }
+  };
+  function change(value) {
+    const next=value==='me'?groups[0]:value==='son'?groups[1]:null;
+    if (current===next) return;
+    if (!current) previous={mode:state.treeMode,selected:state.selectedPersonId,zoom:state.zoom,panX:state.panX,panY:state.panY,scroll:get('tree-roster-wrap').scrollTop};
+    current=next;
+    controls.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.blood===value)));
+    state.bloodMembers=current?.members;
+    searchPop.classList.add('hidden');
+    state.treeSearch='';searchInp.value='';
+    const id=current?current.root:previous.selected;
+    const mode=current?(state.treeMode==='roster'?'roster':'unified_all'):previous.mode;
+    state.treeMode=mode;
+    document.querySelectorAll('.tree-mode-btn').forEach(b=>b.dataset.active=String(b.dataset.mode===mode));
+    refreshCounts();
+    const available = get('tree-workspace-grid').clientWidth;
+    state.zoom=current && available<=555 ? Math.max(0.5,Math.min(0.78,(available-24)/560)) :
+      (mode==='unified_all'?0.78:0.76);
+    selectPerson(id,false);
+    get('person-detail-desktop').scrollTop=0;
+    get('tree-roster-wrap').scrollTop=current?0:previous.scroll;
+    if (!current) {
+      state.zoom=previous.zoom;state.panX=previous.panX;state.panY=previous.panY;
+      applyCamera();
+    } else if (mode!=='roster') requestAnimationFrame(()=>centerOnPerson(activePosMap()[id]?id:Object.keys(activePosMap())[0],false));
+  }
+  for (const b of controls.querySelectorAll('button')) b.onclick=()=>change(b.dataset.blood);
+  if (requested==='blood_me'||requested==='blood_son') change(requested.slice(6));
+}
+
+// v20 files already have both reference paths, so remembered copies work too.
+function treeWithBloodFilters(raw) {
+  const boot='setTimeout(()=>centerOnPerson(sel,false),60);';
+  const hits='const hits = DATA.people.filter(p => ';
+  if (raw.includes('function installBloodViews(') || !raw.includes(boot) || !raw.includes(hits)
+    || !raw.includes('function renderHorizontalPedigree(') || !raw.includes('function familyDetails(')) return raw;
+  return raw.replace(hits,()=>hits+'(!state.bloodMembers || state.bloodMembers.has(p.id)) && ')
+    .replace('const pars = (p.possibleParents || p.parents || [])','const pars = (state.bloodMembers ? (p.parents || []) : (p.possibleParents || p.parents || []))')
+    .replace(boot,()=>'\n'+installBloodViews.toString()+'\ninstallBloodViews(tab);\nif (!state.bloodMembers) '+boot);
+}
+
 function go(h,push=true){
  if(!key)return;
  const u=new URL(h,'https://local.invalid/'), name=u.pathname.slice(1);
@@ -121,6 +389,7 @@ function go(h,push=true){
  if(push){routes=routes.slice(0,active+1);active=routes.push(h)-1;history.pushState({slot:active},'',location.pathname)}
  watcher?.disconnect();monitor?.disconnect();
  let raw=library.pages[name];
+ if(name==='Family-tree.html' && library.pages['people.html'])raw=treeWithBloodFilters(raw);
  for(const [k,v] of links)if(k.endsWith('.js')||k.endsWith('.css'))raw=raw.replaceAll('"'+k+'"','"'+v+'"');
  const batch=++flag;
  frame.onload=()=>{if(key&&flag===batch)attach(frame.contentDocument,u.hash)};
@@ -164,7 +433,8 @@ $('unlock').onsubmit=async(e)=>{
   const hasPeople=Object.hasOwn(library.pages,'people.html');
   peopleButton.hidden=!hasPeople;
   const openPeople=hasPeople && /^\?view=(people|stats|directory)$/.test(location.search);
-  const dest=openPeople?'people.html':openBook?'chronicle.html':library.routes[old]||'Family-tree.html';
+  const bloodView=hasPeople && /^\?view=blood_(me|son)$/.test(location.search);
+  const dest=bloodView?'Family-tree.html':openPeople?'people.html':openBook?'chronicle.html':library.routes[old]||'Family-tree.html';
   const safeQuery=/^\?(person=[a-z0-9_-]{1,18}|view=[a-z_]{1,18})$/i.test(location.search)?location.search:'';
   const safeHash=/^#[a-z0-9_-]{1,48}$/i.test(location.hash)?location.hash:'';
   routes=[dest+(openBook?'':safeQuery)+safeHash];active=0;history.replaceState({slot:0},'',location.pathname);
