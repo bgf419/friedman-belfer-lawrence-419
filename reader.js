@@ -2,6 +2,14 @@
 'use strict';
 const $=id=>document.getElementById(id), text=new TextEncoder(), frame=$('view'), phrase=$('phrase');
 let key=null, library=null, packs=new Map(), urls=new Map(), links=new Map(), routes=[], active=0, flag=0, watcher, monitor;
+// Some older family files predate the book viewer.
+const bookButton=document.createElement('button');
+bookButton.id='book';bookButton.textContent='Family book';bookButton.hidden=true;
+bookButton.onclick=()=>go('chronicle.html');
+$('home').after(bookButton);
+const compactBar=document.createElement('style');
+compactBar.textContent='@media(max-width:480px){#bar:has(#book:not([hidden])){gap:3px;padding-inline:3px}#bar:has(#book:not([hidden])) button{padding-inline:clamp(3px,1.2vw,6px);font-size:clamp(11px,3vw,12px)}}';
+document.head.append(compactBar);
 let archive, remembered=false, embedded=$('archive-content');
 function volumeStore(mode,fn){
  return new Promise((resolve,reject)=>{
@@ -34,7 +42,10 @@ $('volume').onchange=async()=>{
  const f=$('volume').files[0];if(!f)return;
  $('go').disabled=true;$('status').textContent='Reading the file on this device…';
  try{
-  if(f.size>140000000)throw Error();
+  if(f.size>200000000){
+   $('status').textContent='Choose a family file smaller than 200 MB.';
+   $('volume').value='';return;
+  }
   const txt=await f.text(), tag='<script type="application/json" id="archive-content">';
   const start=txt.indexOf(tag),end=txt.indexOf('<'+'/script>',start);
   if(start<0||end<0)throw Error();
@@ -112,6 +123,7 @@ function go(h,push=true){
  frame.srcdoc=raw.replace('new URLSearchParams(location.search)','new URLSearchParams('+JSON.stringify(u.search).replaceAll('<','\\u003c')+')');
 }
 function lock(){
+ bookButton.hidden=true;
  flag++;watcher?.disconnect();monitor?.disconnect();frame.onload=null;
  frame.removeAttribute('srcdoc');frame.src='about:blank';$('photo').close();
  $('img').removeAttribute('src');$('save').removeAttribute('href');
@@ -141,10 +153,13 @@ $('unlock').onsubmit=async(e)=>{
   for(const [file,[mime,bytes]] of Object.entries(library.files))links.set(file,url(decoded(bytes),mime));
   $('entry').hidden=true;$('reader').hidden=false;
   const old=location.pathname.split('/').pop();
-  const dest=library.routes[old]||'Family-tree.html';
+  const hasBook=Object.hasOwn(library.pages,'chronicle.html');
+  bookButton.hidden=!hasBook;
+  const openBook=hasBook && location.search==='?view=chronicle';
+  const dest=openBook?'chronicle.html':library.routes[old]||'Family-tree.html';
   const safeQuery=/^\?(person=[a-z0-9_-]{1,18}|view=[a-z_]{1,18})$/i.test(location.search)?location.search:'';
   const safeHash=/^#[a-z0-9_-]{1,48}$/i.test(location.hash)?location.hash:'';
-  routes=[dest+safeQuery+safeHash];active=0;history.replaceState({slot:0},'',location.pathname);
+  routes=[dest+(openBook?'':safeQuery)+safeHash];active=0;history.replaceState({slot:0},'',location.pathname);
   go(routes[0],false);
  }catch(e){
   lock();$('status').textContent=e.name==='OperationError'?'That passphrase didn’t unlock the archive. Check it and try again.':'The archive could not load. Check your connection and refresh.';
