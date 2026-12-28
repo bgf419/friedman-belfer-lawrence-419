@@ -440,6 +440,33 @@ function treeWithBloodFilters(raw) {
     .replace(boot,()=>'\n'+installBloodViews.toString()+'\ninstallBloodViews(tab);\nif (!state.bloodMembers) '+boot);
 }
 
+function alignYoungestFamilies(archive) {
+  // A late insertion in an ancestor column can otherwise split a household.
+  // Use only the recorded parent list. Leave every relationship untouched.
+  const index = new Map(archive.people.map(person => [person.id, person]));
+  for(const [name,points] of Object.entries(archive.layouts)){
+    if(!/^(?:EXHAUSTIVE_.+|UNIFIED_ALL)_POS$/.test(name))continue;
+    const groups=new Map(),reserved=[];
+    for(const [id,pt] of Object.entries(points)){
+      if(pt.col!==0)continue;
+      const ids=[...(index.get(id)?.parents||[])].sort();
+      const parents=ids.map(k=>points[k]).filter(p=>p?.col===1 && Number.isFinite(p.row));
+      if(!parents.length){reserved.push(pt.row);continue}
+      const key=JSON.stringify(ids);
+      if(!groups.has(key))groups.set(key,{target:parents.reduce((s,p)=>s+p.row,0)/parents.length,children:[]});
+      groups.get(key).children.push(pt);
+    }
+    const step=1.28;
+    let start=0.4;
+    for(const {target,children} of [...groups.values()].sort((a,b)=>a.target-b.target)){
+      const span=(children.length-1)*step;
+      let y=Math.max(start,target-span/2);
+      for (const row of reserved.sort((a,b)=>a-b)) if(row>y-step && row<y+span+step)y=row+step;
+      children.sort((a,b)=>a.row-b.row).forEach((pt,i)=>{pt.row=y+i*step});
+      start=y+span+step;
+    }
+  }
+}
 function go(h,push=true){
  if(!key)return;
  const u=new URL(h,'https://local.invalid/'), name=u.pathname.slice(1);
@@ -447,6 +474,10 @@ function go(h,push=true){
  if(push){routes=routes.slice(0,active+1);active=routes.push(h)-1;history.pushState({slot:active},'',location.pathname)}
  watcher?.disconnect();monitor?.disconnect();
  let raw=library.pages[name];
+ // Apply the layout repair to older, locally saved editions too.
+ if(name==='Family-tree.html' && !raw.includes('function alignYoungestFamilies(')){
+  raw=raw.replace('LAYOUTS = json.layouts;',()=>alignYoungestFamilies.toString()+'\nalignYoungestFamilies(json);\nLAYOUTS = json.layouts;');
+ }
  if(name==='Family-tree.html' && library.pages['people.html'])raw=treeWithBloodFilters(raw);
  for(const [k,v] of links)if(k.endsWith('.js')||k.endsWith('.css'))raw=raw.replaceAll('"'+k+'"','"'+v+'"');
  const batch=++flag;
