@@ -1,21 +1,9 @@
 # Family archive reader
 
-[Open the reader](https://bgf419.github.io/friedman-belfer-lawrence-419/)
+[Open the reader](https://bgf419.github.io/friedman-belfer-lawrence-419/) in a recent browser.
 
-Choose your copy of Family-Archive.html and enter the passphrase supplied separately by the family. The reader opens the file on your device. If you use a shared computer, leave the remember option off and lock the reader when finished.
+On a personal device, choose the private HTML archive once and leave **Save the encrypted file in this browser for next time** checked. Enter the family passphrase. Subsequent visits in the same browser need only the passphrase, while site data remains available. If storage is full or private browsing is enabled, the browser may not keep your copy.
 
-This version of the website contains the reader only.
+Use **Lock** when finished. The reader also locks after 15 minutes of inactivity. Use **Forget saved file or choose another** on the lock screen to remove the browser copy or change editions. Keep downloaded records private.
 
-## Family book
-
-[Open the family book](https://bgf419.github.io/friedman-belfer-lawrence-419/?view=chronicle) with a family file that includes it. After unlocking, use **Family book** to browse the pages and follow the links to people in the tree. Older files open their original tree. To switch from a remembered copy, lock the reader and choose **Use another file**.
-
-## People
-
-With a compatible family file, open [People](https://bgf419.github.io/friedman-belfer-lawrence-419/?view=people), [Directory](https://bgf419.github.io/friedman-belfer-lawrence-419/?view=directory) or [Statistics](https://bgf419.github.io/friedman-belfer-lawrence-419/?view=stats). The People button only appears when the selected file includes these views. Keep any unlocked exports private.
-
-## Blood relatives on the tree
-
-With a compatible family file, choose [Mine](https://bgf419.github.io/friedman-belfer-lawrence-419/?view=blood_me) or [My son’s](https://bgf419.github.io/friedman-belfer-lawrence-419/?view=blood_son) in the **Blood relatives** controls. Each opens the unified canvas with the starting person included in the count. Choose **Off** to restore the previous view.
-
-The filter follows recorded parent links to ancestors and their descendants, including half relatives. A marriage, step relationship, adoption or proposed parent link alone does not qualify. The results depend on the family records in your file.
+The published reader opens a local file. The file and passphrase stay on the device. Optional views, including the family book and people directory, depend on the edition of the file.
