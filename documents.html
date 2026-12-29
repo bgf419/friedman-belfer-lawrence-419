@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow,noarchive,nosnippet,noimageindex"><meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' blob: data: https://server.arcgisonline.com; connect-src 'none'; script-src 'self' blob: 'unsafe-inline'; style-src 'self' blob: 'unsafe-inline'; font-src 'self' data:; frame-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Family archive · Private access</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f7f2e8;color:#193e34;font:16px/1.55 system-ui,-apple-system,sans-serif}
+[hidden]{display:none!important}
+#entry{min-height:100vh;min-height:100dvh;display:grid;place-items:center;padding:25px 19px;background:radial-gradient(ellipse farthest-corner at center,#fffcf6 0%,#f2ead9 100%)}
+main{max-width:480px;width:100%;text-align:center;position:relative}
+h1{font:normal clamp(44px,7vw,61px)/1.08 Georgia,serif;letter-spacing:-.047em;margin:16px 0 22px}p{margin:12px 0 22px;color:#53665c}
+.mark{display:flex;align-items:center;gap:15px;justify-content:center;color:#955431;font:600 12px/1.5 ui-monospace,monospace;letter-spacing:.15em;text-transform:uppercase}
+.mark:before,.mark:after{content:'';width:49px;height:1px;background:#cdb99e}
+svg{width:112px;height:98px;margin-bottom:20px}
+form{margin:25px auto 18px;max-width:405px;text-align:left}
+label{font-size:14px;font-weight:650}.input{background:#fffcf7;border:1px solid #b6ad99;display:flex;border-radius:8px;margin:8px 0 14px;align-items:center;overflow:hidden}
+.input:focus-within{outline:2px solid #975a3d;outline-offset:3px}
+input,button,a{font:inherit}input{width:100%;min-width:0;border:none;background:none;color:#18382d;outline:none;padding:15px 14px;font-size:17px}
+button,a{cursor:pointer;font-weight:600}button{background:none;color:inherit;border:none}
+#show{color:#864428;font-size:14px;padding:15px}
+#go{color:#fffaf0;background:#164436;padding:15px;border-radius:8px;width:100%;transition:background .12s}
+#go:hover{background:#275c47}#go:disabled{opacity:.7}small{display:block;color:#5a685f;font-size:13px;line-height:1.5}#status{margin:12px 0 0;line-height:1.3;font-size:14px;color:#8c3520;text-align:center}
+#bar{height:45px;background:#153c32;color:#fff8e9;display:flex;align-items:center;gap:5px;padding:4px 12px;font-size:13px;overflow:auto;white-space:nowrap}
+#bar button,#photo button,#photo a{border:1px solid #faf8ec50;padding:6px 12px;border-radius:5px;text-decoration:none;color:#fff}#bar button:hover,#photo button:hover{background:#ffffff22}#bar #lock{margin-left:auto;background:#fffbef;color:#193e34}
+#view{width:100%;height:calc(100vh - 45px);height:calc(100dvh - 45px);border:0;display:block;background:#f8f4ec}
+dialog{border:0;background:#142820;color:#faf6ed;width:98vw;max-width:none;height:98dvh;max-height:none;padding:12px;border-radius:8px}dialog::backdrop{background:#000b}
+#photo nav{display:flex;gap:12px;justify-content:flex-end;align-items:center;font-size:14px}#sheet{overflow:auto;height:calc(100% - 48px);margin-top:10px}#sheet img{width:100%;height:100%;object-fit:contain;cursor:zoom-in}#sheet img.big{max-width:none;width:auto;height:auto;cursor:zoom-out}#prompt{position:fixed;bottom:14px;left:14px;right:14px;margin:auto;max-width:500px;text-align:center;color:white;background:#633621;border-radius:8px;padding:14px;z-index:9}
+@media(max-width:480px){#bar{padding:4px 6px}#bar button{padding:6px 8px;font-size:12px} #bar span{display:none}svg{width:88px;height:82px}h1{margin:12px 0 15px}#entry{padding:19px}}
+#volume,#saved{display:block;background:#fffcf7;border:1px solid #b6ad99;border-radius:8px;padding:11px;font-size:14px;margin:7px 0 10px}#volume::file-selector-button{background:#ede5d4;padding:7px 12px;border:0;border-radius:5px;color:#234238;font-weight:600}#forget{color:#864428;text-decoration:underline}.remember{display:flex;align-items:center;gap:8px;font:13px/1.45 system-ui;margin:0 0 16px}.remember input{width:16px;height:16px;margin:0;accent-color:#164436}#guide{max-width:400px;margin:0 auto}svg{height:80px;margin-bottom:10px}#entry{padding-top:18px;padding-bottom:18px}.mark{font-size:11px}h1{margin:12px 0}form{margin-top:13px}#go{padding:13px}@media(max-width:450px){svg{height:56px}h1{font-size:40px}#guide{font-size:15px}#volume{padding:9px}#phrase{font-size:16px}}@media(max-height:700px){svg{display:none}h1{font-size:37px}main p{font-size:14px}}
+</style>
+<link rel="stylesheet" href="collection.css?v=1">
+</head><body>
+<section id="entry"><main>
+<svg aria-hidden="true" viewBox="0 0 115 100" fill="none" stroke="#235043" stroke-width="2" stroke-linecap="round">
+<path d="M58 8v80m-14 2q14-2 14-17 0 15 13 17M57 72Q19 61 14 37m43 35q40-14 44-36M57 57Q32 42 35 21m23 36Q83 42 80 21M7 58q11 7 33 6m36 0q18 0 32-6M24 32l13 4m41 0 13-5"/>
+<g fill="#a45f36" stroke="none"><circle cx="58" cy="8" r="6"/><circle cx="34" cy="19" r="5"/><circle cx="81" cy="19" r="5"/><circle cx="13" cy="35" r="4"/><circle cx="102" cy="35" r="4"/><circle cx="23" cy="30" r="3"/><circle cx="92" cy="30" r="3"/><circle cx="6" cy="58" r="4"/><circle cx="109" cy="58" r="4"/></g>
+<path d="M48 25l10 10 10-10M37 96h41" stroke="#a88053"/></svg>
+<div class="mark">Private collection</div><h1>Family archive</h1>
+<p id="guide">Checking this browser for your encrypted file…</p>
+<form id="unlock"><div id="chooser" hidden><label for="volume">Family file</label><input type="file" accept=".html,text/html" id="volume"><div id="saved" hidden><span>New file selected</span> <button type="button" id="different">Change</button></div>
+<label class="remember"><input type="checkbox" id="keep">Save the encrypted file in this browser for next time</label></div><label for="phrase">Family passphrase</label><div class="input"><input id="phrase" type="password" required autocomplete="off" autocapitalize="off" spellcheck="false" aria-describedby="status" placeholder="Paste or type the passphrase"><button id="show" type="button" aria-pressed="false">Show</button></div>
+<button type="submit" id="go">Open the archive &nbsp; →</button><div id="status" role="status" aria-live="polite"></div></form>
+<small>Your passphrase stays on this device.</small>
+<div id="fileActions">
+ <button type="button" id="switch" hidden>Choose a newer file</button>
+ <button type="button" id="restore" hidden>Use saved file</button>
+ <button type="button" id="forget" hidden>Remove saved copy</button>
+</div>
+<small id="available"></small>
+</main></section>
+<div hidden id="reader">
+ <nav id="bar" aria-label="Archive">
+  <div id="tabs"><button id="home">Tree</button><button id="documents">Documents</button><button id="latest">Research</button><button id="relatives">Cousins</button></div>
+  <button id="edition" aria-haspopup="dialog">Update file</button><button id="lock">Lock</button>
+ </nav>
+ <iframe id="view" title="Family research" referrerpolicy="no-referrer"></iframe>
+ <section id="collection" hidden aria-label="Documents">
+  <header class="shelf">
+   <div class="kicker" id="shelfEdition"></div>
+   <h1>Documents</h1>
+   <p>Browse files kept in this edition, or search the source index for citations and research notes.</p>
+   <div class="choices" role="group" aria-label="Collection">
+    <button id="filesMode" aria-pressed="true">Files</button>
+    <button id="recordsMode" aria-pressed="false">Source index</button>
+    <button id="scans">Original scan gallery</button>
+   </div>
+   <div class="filters">
+    <input type="search" id="findDoc" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Search documents" placeholder="Search names, places, years or IDs">
+    <select id="docType" aria-label="File type"></select>
+    <select id="docSide" aria-label="Family branch"></select>
+    <button id="clearDoc">Clear</button>
+   </div>
+   <div class="line"><output id="matchCount" aria-live="polite"></output><button id="listMode" aria-pressed="false">List view</button></div>
+  </header>
+  <div id="results"></div>
+  <footer id="turn"><button id="previous">← Previous</button><span id="pageNum"></span><button id="following">Next →</button></footer>
+ </section>
+</div>
+<dialog id="paper" aria-labelledby="paperTitle">
+ <nav class="paperActions">
+  <button id="backDoc" aria-label="Previous document">Prev</button>
+  <button id="nextDoc" aria-label="Next document">Next</button>
+  <span id="paperNumber"></span>
+  <button id="zoomDoc" hidden>Zoom</button>
+  <a id="downloadDoc" download hidden>Save</a>
+  <button id="doneDoc" autofocus>Close</button>
+ </nav>
+ <div id="split"><div id="preview"></div>
+  <section id="information"><div id="paperLabel" class="kicker"></div><h2 id="paperTitle"></h2><div id="details"></div></section>
+ </div>
+</dialog>
+<dialog id="updatePanel" aria-labelledby="updateTitle">
+ <div class="kicker">On this device</div><h2 id="updateTitle">Your family file</h2>
+ <p id="editionInfo"></p><p id="editionNote"></p>
+ <p>Save the latest encrypted <strong>Family-Archive.html</strong> to your device, then select it here. Enter the passphrase again to open it. Your saved copy stays in place until the new file opens.</p>
+ <button id="chooseUpdate">Choose a newer file</button>
+ <button id="dismissUpdate">Go back</button>
+</dialog>
+<dialog id="photo"><nav><a id="save" download>Download</a><button id="fit">Zoom</button><button id="close">Close</button></nav><div id="sheet"><img alt="Full-size archival record" id="img"></div></dialog>
+<button hidden id="prompt" aria-live="polite"></button>
+<script src="edition.js"></script>
+<script src="catalog.js?v=1"></script>
+<script src="documents.js?v=1"></script>
+<script src="device.js?v=docs1"></script></body></html>
+
