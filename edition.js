@@ -1,1 +1,1 @@
-window.archiveEdition = 58;
+window.archiveEdition = 59;
