@@ -1,23 +1,24 @@
 # Family archive reader
 
-[Open the tree](./) or [go directly to Documents](./documents.html) in a recent browser.
+[Open the tree](./) · [See updates](./?view=updates) · [Browse documents](./documents.html)
 
-## Open the latest edition
+Enter the family passphrase in a recent version of Safari, Chrome or Firefox. Each online unlock checks for the latest edition. The tree loads first and scans download when you open them. To refresh an open session, select the edition, then **Lock and check for updates**.
 
-1. Save the latest encrypted **Family-Archive.html** to your device. On a phone, save it to Files.
-2. Choose it in the reader and enter your family passphrase. Only leave **Save the encrypted file in this browser** checked on a private device.
-3. Check the edition beside **Update file**. If you already have a saved copy, select **Choose a newer file** on the lock screen or **Update file** after unlocking. Choose the new file on each device.
+## What changed
 
-The reader checks the edition announced by the site against your local file. It cannot retrieve a private archive for you. Opening an older edition does not overwrite a saved file with a known newer edition. If local storage is full or unavailable, keep the downloaded file for next time.
+- **Updates → Change log** shows the available research notes, newest first. Expand an entry for the full account and follow its evidence to the sources.
+- **Queue** shows the current edition’s open questions in priority order. Older plans stay with the release in which they appeared.
+- **Evidence** lists the numbered records, including those that predate the change log. Search names, places or a record ID, then open the citation in **Documents**. A source may describe a lead, correction or excluded match.
+- **Notes** opens the collection of earlier research reports. Use **Updates** for the current edition.
 
-## Browse documents
+**Documents** has separate views for files and the source index. Use **Files** for scans, PDFs, notes and exports. Select a scan to enlarge it. Some sources have only an index or an external citation.
 
-Use **Files** for scans, details, PDFs, original files, research notes and data exports. Use **Source index** for the separate set of citations. Search by name, place, date, file name or record ID. Filter by branch or file type. A source entry can link to a file, to an external source, or to neither.
+## Offline backup
 
-Select a scan to enlarge it. For PDFs, use **Open full PDF** or **Save** if your browser cannot display every page. Related scans are offered when available. External sources open separately and may have access restrictions.
+If the online edition is unavailable, choose your complete encrypted family file or use a saved copy and enter the same passphrase. Check the edition in the navigation bar. Local copies remain at the edition you saved. Save an encrypted copy only on a private device. **Remove saved copy** removes only this browser’s copy.
 
 ## Privacy
 
-The public site contains the reader and a numeric edition notice. The encrypted file and passphrase stay on your device. The reader saves neither your passphrase nor the decrypted catalogue. Optional pages depend on the contents of your edition.
+The public repository holds the reader and a numeric edition notice. The online reader retrieves encrypted data from a separate service. It checks each downloaded object and decrypts it on the device. It never sends the passphrase. Keep the passphrase separate from the reader link.
 
-Use **Lock** when finished. The reader also locks after 15 minutes of inactivity. Close separately opened files and keep any downloads private. **Remove saved copy** removes the browser copy only.
+Use **Lock** when finished. The reader also locks after 15 minutes of inactivity. Close separately opened files and protect any downloads. The browser does not save the passphrase, decrypted catalogue, searches or online access token in the reader’s storage.

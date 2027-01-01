@@ -12,6 +12,11 @@ peopleButton.id='people';peopleButton.textContent='People';peopleButton.hidden=t
 peopleButton.onclick=()=>go('people.html');
 $('home').after(peopleButton);
 const documentsView=createDocuments({image,links,go,touch});
+const updatesView=createUpdates({go,openRecord(id){
+ go('documents.html');
+ if(!documentsView.openRecord(id))warn('That record is missing from this edition’s index.');
+}});
+let online=true, remote=null, generation=0;
 const latestEdition=Number(window.archiveEdition)||0;
 let archive, remembered=false, savedEdition=0, selected=false;
 function volumeStore(mode,fn){
@@ -77,13 +82,24 @@ async function selectFile(file){
  selectVolume(indexed);
 }
 function controls(disabled) {
- for (const id of ['switch','restore','forget','volume','different','go','keep']) $(id).disabled=disabled;
+ for (const id of ['online','switch','restore','forget','volume','different','go','keep']) $(id).disabled=disabled;
 }
 function fileHint() {
  const info=remembered && savedEdition ? 'Saved edition '+savedEdition+' · ' : '';
- $('available').textContent=info+(latestEdition ? 'Latest announced edition '+latestEdition : 'Updates require a new file');
+ $('available').textContent=info+(latestEdition ? 'Latest announced edition '+latestEdition : 'Enter the passphrase to check for updates.');
+}
+function stateOnline(){
+ resetChoice();online=true;
+ $('chooser').hidden=true;$('online').hidden=true;$('switch').hidden=false;
+ $('restore').hidden=!remembered;$('forget').hidden=!remembered;
+ $('guide').textContent=location.search==='?view=updates' ?
+   'Enter the family passphrase to see what changed and which questions are still open.' :
+   'Enter the family passphrase to see the latest tree, documents and research updates.';
+ document.querySelector('main small').textContent='Your passphrase stays on this device. Scans load as you open them.';
+ fileHint();
 }
 function stateSaved(){
+ online=false;$('online').hidden=false;
  selected=false;
  $('guide').textContent=latestEdition && savedEdition && savedEdition<latestEdition ?
    'A newer edition is available. Choose the new file below, or open your saved copy.' :
@@ -93,7 +109,8 @@ function stateSaved(){
  fileHint();
 }
 function stateNew(){
- $('chooser').hidden=false;$('switch').hidden=true;$('keep').checked=true;
+ online=false;$('online').hidden=false;
+ $('chooser').hidden=false;$('switch').hidden=true;$('keep').checked=false;
  $('forget').hidden=!remembered;$('restore').hidden=!remembered;
  $('volume').hidden=false;$('saved').hidden=true;$('guide').textContent=defaultGuide;
  document.querySelector('main small').textContent=remembered ?
@@ -120,7 +137,17 @@ async function loadRemembered() {
   if(remembered)$('status').textContent='The saved copy could not be read. Choose a complete family file.';
  } finally {controls(false)}
 }
-loadRemembered();
+stateOnline();
+// Discover a saved copy without reading it into memory before the visitor chooses it.
+Promise.all([volumeStore('readonly',s=>s.getKey('current')),volumeStore('readonly',s=>s.get('edition'))])
+.then(([id,version])=>{
+ if(online && !key && id){
+  remembered=true;savedEdition=Number(version)||0;
+  $('restore').hidden=$('forget').hidden=false;fileHint();
+ }
+}).catch(()=>{});
+$('online').onclick=()=>{stateOnline();phrase.focus()};
+$('reopen').onclick=()=>{lock();stateOnline();phrase.focus()};
 function pick() {
  $('volume').value='';
  $('volume').click();
@@ -132,14 +159,14 @@ $('forget').onclick=async()=>{
  controls(true);
  try{
   await volumeStore('readwrite',s=>{s.delete('edition');return s.delete('current')});
-  resetChoice();remembered=false;savedEdition=0;stateNew();
+  resetChoice();remembered=false;savedEdition=0;stateOnline();
  }catch{$('status').textContent='Could not remove the saved copy. Check browser storage.'}
  finally{controls(false)}
 };
 $('volume').onchange=async()=>{
  const f=$('volume').files[0];if(!f)return;
  if(key)lock();
- controls(true);$('status').textContent='Reading the family file…';
+ resetChoice();stateNew();controls(true);$('status').textContent='Reading the family file…';
  try{
   const indexed=await indexFile(f);
   stateNew();selectVolume(indexed);selected=true;
@@ -185,13 +212,14 @@ async function rememberFile(edition) {
 function showEdition({edition,people}){
  const name=edition?'Edition '+edition:'Family file';
  const older=edition && latestEdition>edition;
- $('edition').textContent=name+(older?' · Update to '+latestEdition:' · Update file');
+ $('edition').textContent=name+(older?' · Newer available':online?' · Online':' · File');
  $('edition').classList.toggle('older',Boolean(older));
  $('editionInfo').textContent=name+(people?' · '+people.toLocaleString()+' people':'');
  $('editionNote').textContent=older?'Edition '+latestEdition+' is available. This browser is still using an earlier file.':
-  edition && latestEdition ? 'This file is up to date with the latest announced edition.' : 'New research arrives in an updated family file.';
+  online ? 'This was the latest edition when you unlocked the archive. See Updates for changes and open questions.' : 'You are reading a local backup. Open online to check for updates.';
 }
 async function fetchPart(n){
+ if(online)return remote.part(n);
  if(!localFile)return decoded(archive.pieces[n]);
  const [start,end]=offsets.get(n);
  return decoded(await readSlice(localFile,start,end));
@@ -552,14 +580,19 @@ function alignYoungestFamilies(archive) {
 function go(h,push=true){
  if(!key)return;
  const u=new URL(h,'https://local.invalid/'), name=u.pathname.slice(1);
- const docs=name==='documents.html';
- if(!docs && !Object.hasOwn(library.pages,name))return;
- if(push){routes=routes.slice(0,active+1);active=routes.push(h)-1;history.pushState({slot:active},'',location.pathname+(docs?'?view=documents':''))}
- const tab=docs?'documents':({'latest.html':'latest','chronicle.html':'book','people.html':'people','branches.html':'relatives'})[name]||'home';
+ const docs=name==='documents.html', news=name==='updates.html';
+ if(!docs && !news && !Object.hasOwn(library.pages,name))return;
+ if(push){routes=routes.slice(0,active+1);active=routes.push(h)-1;history.pushState({slot:active},'',location.pathname+(news?'?view=updates':docs?'?view=documents':location.pathname.endsWith('/documents.html')?'?view=tree':''))}
+ const tab=news?'updates':docs?'documents':({'latest.html':'latest','chronicle.html':'book','people.html':'people','branches.html':'relatives'})[name]||'home';
  for(const b of $('tabs').querySelectorAll('button')){
   if (b.id===tab)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current');
  }
- frame.hidden=docs;
+ frame.hidden=docs||news;
+ if(!news)updatesView.close();
+ if(news||docs){flag++;watcher?.disconnect();monitor?.disconnect();frame.onload=null;}
+ if(news){
+  documentsView.hide();updatesView.open(library);return;
+ }
  if(docs){
   if(!documentsView)return;
   documentsView.open(library);return;
@@ -588,9 +621,11 @@ function track(doc){
 track(document);
 document.addEventListener('visibilitychange',()=>{if(key&&!document.hidden&&Date.now()-lastUse>=900000)lock()});
 function lock(){
+ generation++;remote?.close();remote=null;
+ updatesView.reset();
  clearTimeout(timer);lastUse=0;
  documentsView.clear();
- $('edition').textContent='Update file';$('editionInfo').textContent='';$('editionNote').textContent='';
+ $('edition').textContent='Edition';$('editionInfo').textContent='';$('editionNote').textContent='';
  $('updatePanel').close();$('save').removeAttribute('download');$('prompt').textContent='';
  peopleButton.hidden=true;
  bookButton.hidden=true;
@@ -605,22 +640,37 @@ function lock(){
 $('unlock').onsubmit=async(e)=>{
  e.preventDefault();
  if(!crypto.subtle||!window.DecompressionStream){$('status').textContent='Open the family reader in a recent version of Safari, Chrome or Firefox.';return}
- if(!archive){$('status').textContent='Choose Family-Archive.html first.';return}
- const salt=decoded(archive.salt);
+ if($('go').disabled)return;
+ if(!online && !archive){$('status').textContent='Choose Family-Archive.html first.';return}
+ const attempt=++generation;
  const normalized=phrase.value.toUpperCase().replace(/[\s-]+/g,'');
  if(!normalized)return;
+ phrase.value='';
  controls(true);$('status').textContent='Unlocking…';
  try{
   const seed=await crypto.subtle.importKey('raw',text.encode(normalized),'PBKDF2',false,['deriveKey']);
+  if(attempt!==generation)return;
+  let published;
+  if(online){
+   $('status').textContent='Checking for the latest edition…';
+   remote=createEditionReader();
+   published=await remote.open(seed);
+   if(attempt!==generation)return;
+   $('status').textContent='Opening edition '+published.edition+'…';
+  }
+  const salt=decoded(online?published.salt:archive.salt);
   const [k,b]=await Promise.all([crypto.subtle.deriveKey({name:'PBKDF2',hash:'SHA-256',salt,iterations:600000},seed,{name:'AES-GCM',length:256},false,['decrypt']),fetchPart('library')]);
   const data=await readPart('library',b,k);
   const unpacked=await new Response(new Blob([data]).stream().pipeThrough(new DecompressionStream('gzip'))).json();
   if (!unpacked?.pages?.['Family-tree.html'] || !unpacked.files || !unpacked.media || !unpacked.routes)throw Error('format');
   if(localFile && Object.values(unpacked.media).some(([part])=>!offsets.has(part)))throw Error('missing scans');
+  if(attempt!==generation)return;
   const info=getEditionInfo(unpacked);
+  if(online && (info.edition!==published.edition || Object.values(unpacked.media).some(([part])=>!remote.has(part))))throw Error('incomplete');
   showEdition(info);
-  try{await rememberFile(info.edition)}
+  try{if(!online)await rememberFile(info.edition)}
   catch{warn('Browser storage is unavailable. This file is open for this visit only.')}
+  if(attempt!==generation)return;
   library=unpacked;key=k;touch();phrase.value='';$('status').textContent='';
   for(const [file,[mime,bytes]] of Object.entries(library.files))links.set(file,url(decoded(bytes),mime));
   $('entry').hidden=true;$('reader').hidden=false;
@@ -633,13 +683,15 @@ $('unlock').onsubmit=async(e)=>{
   const openPeople=hasPeople && /^\?view=(people|stats|directory)$/.test(location.search);
   const bloodView=hasPeople && /^\?view=blood_(me|son)$/.test(location.search);
   const openDocs=/^\?view=(documents|docs)$/.test(location.search) || (old==='documents.html' && !location.search);
-  const dest=openDocs?'documents.html':bloodView?'Family-tree.html':openPeople?'people.html':openBook?'chronicle.html':library.routes[old]||'Family-tree.html';
+  const openUpdates=location.search==='?view=updates';
+  const dest=openUpdates?'updates.html':openDocs?'documents.html':location.search==='?view=tree'?'Family-tree.html':bloodView?'Family-tree.html':openPeople?'people.html':openBook?'chronicle.html':library.routes[old]||'Family-tree.html';
   const safeQuery=/^\?(person=[a-z0-9_-]{1,18}|view=[a-z_]{1,18})$/i.test(location.search)?location.search:'';
   const safeHash=/^#[a-z0-9_-]{1,48}$/i.test(location.hash)?location.hash:'';
-  routes=[dest+(openBook||openDocs?'':safeQuery)+safeHash];active=0;history.replaceState({slot:0},'',location.pathname+(openDocs?'?view=documents':''));
+  routes=[dest+(openBook||openDocs||openUpdates?'':safeQuery)+safeHash];active=0;history.replaceState({slot:0},'',location.pathname+(openUpdates?'?view=updates':openDocs?'?view=documents':old==='documents.html'?'?view=tree':''));
   go(routes[0],false);
  }catch(e){
-  lock();$('status').textContent=e.name==='OperationError'?'That passphrase didn’t unlock the archive. Check it and try again.':'The file could not be opened. Choose a complete copy of the family archive.';
+  if(attempt!==generation)return;
+  lock();$('status').textContent=e.name==='OperationError'?'That passphrase didn’t unlock the archive. Check it and try again.':online?'Couldn’t load the online edition. Retry, use a saved copy or choose your encrypted family file.':'The file could not be opened. Choose a complete copy of the family archive.';
   phrase.focus();
  }finally{controls(false)}
 };
@@ -649,6 +701,7 @@ $('img').onclick=$('fit').onclick=()=>$('img').classList.toggle('big');
 $('home').onclick=()=>go('Family-tree.html');$('latest').onclick=()=>go('latest.html');
 $('relatives').onclick=()=>go('branches.html#cousins');$('scans').onclick=()=>go('Family-tree.html?view=docs');
 $('documents').onclick=()=>go('documents.html');
+$('updates').onclick=()=>go('updates.html');
 $('lock').onclick=lock;
 addEventListener('popstate',e=>{const n=e.state?.slot;if(key && Number.isInteger(n)&&routes[n]){active=n;go(routes[n],false)}});
 addEventListener('pagehide',lock);

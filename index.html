@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex,nofollow,noarchive,nosnippet,noimageindex"><meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' blob: data: https://server.arcgisonline.com; connect-src 'none'; script-src 'self' blob: 'unsafe-inline'; style-src 'self' blob: 'unsafe-inline'; font-src 'self' data:; frame-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' blob: data: https://server.arcgisonline.com; connect-src https://edition-relay.metacreativestrategy.chatgpt.site; script-src 'self' blob: 'unsafe-inline'; style-src 'self' blob: 'unsafe-inline'; font-src 'self' data:; frame-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'none'">
 <title>Family archive · Private access</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f7f2e8;color:#193e34;font:16px/1.55 system-ui,-apple-system,sans-serif}
@@ -29,6 +29,22 @@ dialog{border:0;background:#142820;color:#faf6ed;width:98vw;max-width:none;heigh
 #volume,#saved{display:block;background:#fffcf7;border:1px solid #b6ad99;border-radius:8px;padding:11px;font-size:14px;margin:7px 0 10px}#volume::file-selector-button{background:#ede5d4;padding:7px 12px;border:0;border-radius:5px;color:#234238;font-weight:600}#forget{color:#864428;text-decoration:underline}.remember{display:flex;align-items:center;gap:8px;font:13px/1.45 system-ui;margin:0 0 16px}.remember input{width:16px;height:16px;margin:0;accent-color:#164436}#guide{max-width:400px;margin:0 auto}svg{height:80px;margin-bottom:10px}#entry{padding-top:18px;padding-bottom:18px}.mark{font-size:11px}h1{margin:12px 0}form{margin-top:13px}#go{padding:13px}@media(max-width:450px){svg{height:56px}h1{font-size:40px}#guide{font-size:15px}#volume{padding:9px}#phrase{font-size:16px}}@media(max-height:700px){svg{display:none}h1{font-size:37px}main p{font-size:14px}}
 </style>
 <link rel="stylesheet" href="collection.css?v=1">
+<link rel="stylesheet" href="updates.css?v=2">
+<style>
+#bar #tabs {flex-wrap:wrap}
+#bar #edition {max-width:185px}
+#fileActions button[hidden] {display:none}
+#fileActions #online {font-weight:700}
+#go:focus-visible,#phrase:focus-visible {outline-offset:-3px}
+#guide {max-width:360px}
+#switch,#restore,#online,#forget {min-height:40px}
+@media(max-width:550px){
+ #reader #tabs{display:flex;flex-wrap:wrap;gap:1px}
+ #reader #tabs button{min-width:0;flex:1 1 auto;padding:9px 3px;font-size:clamp(11px,3.25vw,14px)}
+ #reader #tabs #book {flex-basis:88px}
+ #bar #edition{max-width:100%}
+}
+</style>
 </head><body>
 <section id="entry"><main>
 <svg aria-hidden="true" viewBox="0 0 115 100" fill="none" stroke="#235043" stroke-width="2" stroke-linecap="round">
@@ -36,13 +52,14 @@ dialog{border:0;background:#142820;color:#faf6ed;width:98vw;max-width:none;heigh
 <g fill="#a45f36" stroke="none"><circle cx="58" cy="8" r="6"/><circle cx="34" cy="19" r="5"/><circle cx="81" cy="19" r="5"/><circle cx="13" cy="35" r="4"/><circle cx="102" cy="35" r="4"/><circle cx="23" cy="30" r="3"/><circle cx="92" cy="30" r="3"/><circle cx="6" cy="58" r="4"/><circle cx="109" cy="58" r="4"/></g>
 <path d="M48 25l10 10 10-10M37 96h41" stroke="#a88053"/></svg>
 <div class="mark">Private collection</div><h1>Family archive</h1>
-<p id="guide">Checking this browser for your encrypted file…</p>
+<p id="guide">Enter the family passphrase to see the latest tree, documents and research updates.</p>
 <form id="unlock"><div id="chooser" hidden><label for="volume">Family file</label><input type="file" accept=".html,text/html" id="volume"><div id="saved" hidden><span>New file selected</span> <button type="button" id="different">Change</button></div>
 <label class="remember"><input type="checkbox" id="keep">Save the encrypted file in this browser for next time</label></div><label for="phrase">Family passphrase</label><div class="input"><input id="phrase" type="password" required autocomplete="off" autocapitalize="off" spellcheck="false" aria-describedby="status" placeholder="Paste or type the passphrase"><button id="show" type="button" aria-pressed="false">Show</button></div>
 <button type="submit" id="go">Open the archive &nbsp; →</button><div id="status" role="status" aria-live="polite"></div></form>
 <small>Your passphrase stays on this device.</small>
 <div id="fileActions">
- <button type="button" id="switch" hidden>Choose a newer file</button>
+ <button type="button" id="online" hidden>Open latest online</button>
+ <button type="button" id="switch">Choose a family file</button>
  <button type="button" id="restore" hidden>Use saved file</button>
  <button type="button" id="forget" hidden>Remove saved copy</button>
 </div>
@@ -50,10 +67,11 @@ dialog{border:0;background:#142820;color:#faf6ed;width:98vw;max-width:none;heigh
 </main></section>
 <div hidden id="reader">
  <nav id="bar" aria-label="Archive">
-  <div id="tabs"><button id="home">Tree</button><button id="documents">Documents</button><button id="latest">Research</button><button id="relatives">Cousins</button></div>
-  <button id="edition" aria-haspopup="dialog">Update file</button><button id="lock">Lock</button>
+  <div id="tabs"><button id="home">Tree</button><button id="updates">Updates</button><button id="documents">Documents</button><button id="latest">Notes</button><button id="relatives">Cousins</button></div>
+  <button id="edition" aria-haspopup="dialog">Edition</button><button id="lock">Lock</button>
  </nav>
  <iframe id="view" title="Family research" referrerpolicy="no-referrer"></iframe>
+ <section id="updatesView" aria-label="Research updates" hidden></section>
  <section id="collection" hidden aria-label="Documents">
   <header class="shelf">
    <div class="kicker" id="shelfEdition"></div>
@@ -90,16 +108,19 @@ dialog{border:0;background:#142820;color:#faf6ed;width:98vw;max-width:none;heigh
  </div>
 </dialog>
 <dialog id="updatePanel" aria-labelledby="updateTitle">
- <div class="kicker">On this device</div><h2 id="updateTitle">Your family file</h2>
+ <div class="kicker">Family archive</div><h2 id="updateTitle">Your edition</h2>
  <p id="editionInfo"></p><p id="editionNote"></p>
- <p>Save the latest encrypted <strong>Family-Archive.html</strong> to your device, then select it here. Enter the passphrase again to open it. Your saved copy stays in place until the new file opens.</p>
- <button id="chooseUpdate">Choose a newer file</button>
+ <p>Open the latest edition again to check for changes. Your passphrase will be required. You can also open an encrypted backup from this device.</p>
+ <button id="reopen">Lock and check for updates</button>
+ <button id="chooseUpdate">Choose a family file</button>
  <button id="dismissUpdate">Go back</button>
 </dialog>
 <dialog id="photo"><nav><a id="save" download>Download</a><button id="fit">Zoom</button><button id="close">Close</button></nav><div id="sheet"><img alt="Full-size archival record" id="img"></div></dialog>
 <button hidden id="prompt" aria-live="polite"></button>
 <script src="edition.js"></script>
-<script src="catalog.js?v=1"></script>
-<script src="documents.js?v=1"></script>
-<script src="device.js?v=docs1"></script></body></html>
+<script src="reader-sync.js?v=2"></script>
+<script src="updates.js?v=2"></script>
+<script src="catalog.js?v=2"></script>
+<script src="documents.js?v=2"></script>
+<script src="device.js?v=2"></script></body></html>
 

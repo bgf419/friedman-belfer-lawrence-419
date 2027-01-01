@@ -98,7 +98,9 @@ function createDocuments({image, links, go, touch}) {
     if (!db) return;
     const terms=words($('findDoc').value).split(' ').filter(Boolean);
     const type=records?'':$('docType').value, branch=$('docSide').value;
-    visible=(records?db.records:pages).filter(d=>(!type || type===d.kind) && (!branch || branch===d.branch) && terms.every(term=>d.search.includes(term)));
+    const exact = records && terms.length === 1 && byRecord.get(terms[0].toUpperCase());
+    const source = exact ? [exact] : records ? db.records : pages;
+    visible=source.filter(d=>(!type || type===d.kind) && (!branch || branch===d.branch) && terms.every(term=>d.search.includes(term)));
     if(terms.length===1 && /^[rd]\d+$/i.test(terms[0])) {
       const query=terms[0];
       visible.sort((a,b)=>Number(words(b.id)===query)-Number(words(a.id)===query));
@@ -232,6 +234,7 @@ function createDocuments({image, links, go, touch}) {
     if (item.description) details.append(element('p','',item.description));
     if (item.citation) details.append(element('p','cite',item.citation));
     if (/^https?:\/\//i.test(item.link)) link('Visit source ↗',item.link);
+    if (item.scanLink && item.scanLink !== item.link) link('View scan at source ↗', item.scanLink);
     related(item,i);
     if(item.kind==='Record') {
       const refs=new Set((item.description+' '+item.citation).match(/\bR\d{2,}\b/g)||[]);
@@ -267,6 +270,16 @@ function createDocuments({image, links, go, touch}) {
     open(library) {
       area.hidden=false;
       if (!db) { init(library); mode(false) }
+    },
+    openRecord(id) {
+      const item = byRecord?.get(words(id).toUpperCase());
+      if (!item) return false;
+      clearTimeout(pending);
+      $('docType').value = $('docSide').value = '';
+      $('findDoc').value = item.id;
+      mode(true);
+      show(item, 0);
+      return true;
     },
     hide() {
       if (modal.open) modal.close();

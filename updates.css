@@ -1,0 +1,108 @@
+/* Scoped to the unlocked reader. Match the document shelf's paper and ink. */
+#updatesView {
+  flex: 1 1 0;
+  min-height: 0;
+  height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 30px clamp(15px, 4vw, 64px) max(36px, env(safe-area-inset-bottom));
+  background: #f8f5ed;
+  color: var(--ink);
+  overflow-wrap: anywhere;
+}
+#updatesView > * {max-width: 1020px; margin: auto}
+#updatesView h1 {font: normal clamp(36px, 5vw, 50px)/1.1 Georgia, serif; margin: 7px 0 14px}
+#updatesView p {color: #334e43; font-size: 15px; margin: 7px 0; white-space: pre-line}
+#updatesView button {min-height: 40px; padding: 6px 9px; font-size: 14px}
+#updatesView :focus-visible {outline: 2px solid #ad6436; outline-offset: 2px}
+#updatesView .up-switch {display: flex; gap: clamp(10px, 3vw, 28px); border-bottom: 1px solid var(--line)}
+#updatesView .up-switch button {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--sub);
+  border-bottom: 3px solid transparent;
+  margin-bottom: -1px;
+  padding: 9px 0;
+}
+#updatesView .up-switch button[aria-pressed=true] {color: var(--ink); border-color: var(--warm)}
+#updatesView .up-switch span {
+  font-variant-numeric: tabular-nums;
+  font-size: 12px;
+  border-radius: 5px;
+  padding: 1px 6px;
+  background: #eee7d8;
+  color: #674830;
+}
+#updatesView .up-switch [aria-pressed=true] span {background: var(--ink); color: white}
+#updatesView .up-search {display: flex; gap: 10px; margin-top: 14px; align-items: stretch}
+#updatesView .up-search input, #updatesView select, #updatesView .up-pager button {
+  border: 1px solid var(--line);
+  background: var(--paper);
+  color: var(--ink);
+  border-radius: 7px;
+  padding: 10px 12px;
+  font-size: 16px;
+  min-width: 0;
+}
+#updatesView .up-search input {flex: 1}
+#updatesView .up-search button {color: var(--warm)}
+#updatesView output {display: block; margin: 10px 0; font-size: 13px; color: var(--sub); font-variant-numeric: tabular-nums}
+#updatesView article {
+  background: var(--paper);
+  border: 1px solid #ded6c7;
+  border-radius: 9px;
+  display: grid;
+  align-items: start;
+  grid-template-columns: 150px minmax(0, 1fr);
+  gap: 8px 18px;
+  padding: clamp(16px, 2.5vw, 24px);
+  margin-bottom: 12px;
+}
+#updatesView .up-stamp {display: flex; flex-wrap: wrap; flex-direction: column; gap: 4px; align-items: start}
+#updatesView .up-stamp strong {font: 600 15px/1.5 system-ui; color: var(--warm)}
+#updatesView .up-stamp span {color: var(--sub); font-size: 13px; font-variant-numeric: tabular-nums}
+#updatesView h2 {font: normal clamp(21px, 3vw, 26px)/1.25 Georgia, serif; margin: 0; letter-spacing: -.025em; text-wrap: pretty}
+#updatesView article p:last-child {margin-bottom: 0}
+#updatesView .up-tags {font-size: 13px; color: var(--sub); font-weight: 500; margin-bottom: 6px}
+#updatesView .up-spots {display: flex; align-items: center; gap: 5px 9px; margin-top: 12px; flex-wrap: wrap}
+#updatesView .up-spots button {
+  border-radius: 6px;
+  background: #edf1e8;
+  color: var(--ink);
+  min-height: 38px;
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+  padding: 7px 12px;
+}
+#updatesView .up-spots button:hover, #updatesView .up-pager button:enabled:hover {background: #dce8da}
+#updatesView details {margin-top: 10px; font-size: 14px}
+#updatesView summary {cursor: pointer; padding: 6px 0; font-weight: 600; color: var(--warm)}
+#updatesView details p {font-size: 14px; color: var(--sub)}
+#updatesView .up-pager {display: flex; justify-content: center; align-items: center; gap: 14px; margin-top: 18px; font-size: 14px}
+#updatesView .up-pager button {font-size: 14px}
+#reader #bar #tabs {flex-wrap: wrap}
+@media (min-width: 801px) and (max-width: 950px) {
+  #reader #bar #tabs button {font-size: 12px; padding-inline: 6px}
+  #reader #bar {padding-inline: 9px}
+}
+@media (max-width: 670px) {
+  #updatesView {padding-top: 16px}
+  #updatesView article {grid-template-columns: minmax(0, 1fr)}
+  #updatesView .up-stamp {flex-direction: row; align-items: baseline; gap: 4px 10px}
+  #updatesView .up-stamp strong, #updatesView p {font-size: 14px}
+  #updatesView .up-search {flex-wrap: wrap; gap: 6px}
+  #updatesView .up-search:has(select:not([hidden])) input {flex: 1 1 100%}
+  #updatesView select {flex: 1; padding-block: 7px}
+}
+@media (max-width: 440px) {
+  #updatesView .up-switch {justify-content: space-between; gap: 6px}
+  #updatesView .up-switch button {font-size: 13px; gap: 4px; flex-wrap: wrap; justify-content: center}
+  #updatesView .up-switch span {font-size: 11px; padding-inline: 4px}
+  #updatesView .up-pager {gap: 8px}
+  #updatesView .up-pager button {padding-inline: 8px}
+}
+
+#updatesView .up-samples {list-style:none;margin:10px 0 8px;padding:0}
+#updatesView .up-samples button {text-align:left;padding:4px 0;min-height:32px;color:var(--ink);line-height:1.4;font-size:14px;font-weight:500;text-decoration:underline;text-decoration-color:#bbbaaa;text-underline-offset:3px}
+#updatesView .up-samples button:hover {color:var(--warm);text-decoration-color:currentColor}
